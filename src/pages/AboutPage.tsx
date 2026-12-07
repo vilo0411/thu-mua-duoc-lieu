@@ -44,7 +44,7 @@ export const AboutPage: React.FC = () => {
           </aside>
 
           <p>
-            Website được xây dựng <strong>độc lập</strong> — tôi không đại diện cho bất kỳ đơn vị thu mua nào. Thông tin giá và kênh tiêu thụ là tổng hợp từ nhiều nguồn tham khảo, không thiên vị đầu mối nào. Khi tôi giới thiệu một đơn vị thu mua cụ thể, tôi nói rõ đó là một trong nhiều lựa chọn và bà con nên so sánh, xác minh trước khi quyết định.
+            Website được xây dựng <strong>độc lập</strong> — tôi không đại diện cho bất kỳ đơn vị thu mua nào. Khoảng giá trên trang hiện là số ước tính, chưa đối chiếu với đơn vị thu mua. Khi tôi giới thiệu một đơn vị thu mua cụ thể, tôi nói rõ đó là một trong nhiều lựa chọn và bà con nên so sánh, xác minh trước khi quyết định.
           </p>
 
           <p>

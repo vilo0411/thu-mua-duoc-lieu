@@ -42,7 +42,7 @@ export const Footer: React.FC = () => {
             <ul role="list" className="space-y-2 text-sm text-gray-300">
               <li>
                 <Link to={paths.pillar()} className="hover:text-white transition-colors cursor-pointer text-left">
-                  • Bảng giá thua mua dược liệu cập nhật
+                  • Bảng giá thu mua dược liệu
                 </Link>
               </li>
               {HERBS_DATA.slice(0, 5).map((h) => (

@@ -1,14 +1,11 @@
-import type { WikiHub } from "../../types";
+import { hubs } from "virtual:content-index";
+import type { HubSummary } from "./summary";
 
-const modules = import.meta.glob<{ default: WikiHub }>(
-  "../../../content/wiki-hub/*.json",
-  { eager: true },
-);
+// Bản TÓM TẮT của mọi hub kỹ thuật; nội dung đầy đủ tải lười qua useHubDetail() ở ./detail.
+export const WIKI_HUBS: HubSummary[] = hubs;
 
-export const WIKI_HUBS: WikiHub[] = Object.values(modules).map((m) => m.default);
-
-export const getHubByHerbSlug = (herbSlug: string): WikiHub | undefined =>
+export const getHubByHerbSlug = (herbSlug: string): HubSummary | undefined =>
   WIKI_HUBS.find((h) => h.herbSlug === herbSlug);
 
-export const getHubById = (id: string): WikiHub | undefined =>
+export const getHubById = (id: string): HubSummary | undefined =>
   WIKI_HUBS.find((h) => h.id === id);

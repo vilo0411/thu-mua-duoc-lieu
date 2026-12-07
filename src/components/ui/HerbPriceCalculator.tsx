@@ -25,7 +25,7 @@ interface HerbPriceCalculatorProps {
 
 /**
  * Máy tính "Lô hàng bán được bao nhiêu tiền?" — nhập số kg, chọn loại,
- * hiện ngay khoảng tiền ước tính rồi hướng bà con xuống mục các kênh tiêu thụ.
+ * hiện khoảng tiền tính từ giá ước tính rồi hướng bà con xuống mục các kênh tiêu thụ.
  * Trang chỉ tổng hợp thông tin, không trực tiếp thu mua.
  */
 export const HerbPriceCalculator: React.FC<HerbPriceCalculatorProps> = ({ prices, herbName, ctaHref }) => {
@@ -127,11 +127,11 @@ export const HerbPriceCalculator: React.FC<HerbPriceCalculatorProps> = ({ prices
             onClick={handleCta}
             className="inline-flex items-center gap-2 bg-[#B85037] hover:bg-[#9d4230] text-white font-sans font-bold text-[15px] px-5 py-3 rounded-xl shadow-sm transition-colors"
           >
-            Xem nơi bán {herbName} được giá này
+            Xem các kênh bán {herbName}
             <ArrowDown className="w-4 h-4" />
           </a>
           <p className="text-xs text-gray-500 font-sans italic">
-            Con số chỉ mang tính tham khảo theo bảng giá tuần này. Giá thực tế do bên thu mua và bà con thỏa thuận, tùy chất lượng lô hàng.
+            Con số tính từ khoảng giá ước tính, chưa xác minh, nên chỉ để hình dung. Giá thực tế do bên thu mua và bà con thỏa thuận, tùy chất lượng lô hàng.
           </p>
         </div>
       )}

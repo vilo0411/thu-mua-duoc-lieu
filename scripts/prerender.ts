@@ -129,9 +129,18 @@ async function main() {
   async function worker() {
     const page = await browser.newPage();
     page.setDefaultNavigationTimeout(NAV_TIMEOUT);
+    // Chunk JS mà route tải thêm lúc chạy (nội dung cây/hub/bài tách khỏi bundle chính,
+    // xem src/lib/data/detail.ts) → bake thành <link rel="modulepreload"> để trình duyệt
+    // tải song song với bundle chính thay vì đợi bundle chạy xong mới biết cần tải.
+    let lazyChunks: string[] = [];
+    page.on("request", (req) => {
+      const url = new URL(req.url());
+      if (req.resourceType() === "script" && url.pathname.startsWith("/assets/")) lazyChunks.push(url.pathname);
+    });
     for (;;) {
       const path = queue.shift();
       if (!path) break;
+      lazyChunks = [];
       try {
         await page.goto(`http://localhost:${PORT}${path}`, {
           waitUntil: "networkidle0",
@@ -144,7 +153,20 @@ async function main() {
           { timeout: NAV_TIMEOUT },
         );
         const html = (
-          await page.evaluate(() => {
+          await page.evaluate((chunks: string[]) => {
+            const have = new Set(
+              [...document.querySelectorAll<HTMLScriptElement | HTMLLinkElement>("script[src], link[rel=modulepreload]")].map(
+                (el) => new URL((el as HTMLScriptElement).src || (el as HTMLLinkElement).href).pathname,
+              ),
+            );
+            for (const href of new Set(chunks)) {
+              if (have.has(href)) continue;
+              const link = document.createElement("link");
+              link.rel = "modulepreload";
+              link.crossOrigin = "";
+              link.href = href;
+              document.head.appendChild(link);
+            }
             // Đánh dấu thẻ SEO đã bake vào HTML tĩnh để main.tsx gỡ chúng trước khi
             // React mount. Không đánh dấu thì client render sẽ bơm thêm một bộ nữa
             // (React 19 không dedupe thẻ metadata tĩnh) → 2 canonical/description.
@@ -161,7 +183,7 @@ async function main() {
               .querySelectorAll(managed)
               .forEach((el) => el.setAttribute("data-ssg", ""));
             return "<!doctype html>\n" + document.documentElement.outerHTML;
-          })
+          }, lazyChunks)
         )
           // onload="this.media='all'" đã chạy trong lúc render → media bị bake thành
           // "all" (chặn render). Trả về "print" để bảng font nạp bất đồng bộ trên trang tĩnh.

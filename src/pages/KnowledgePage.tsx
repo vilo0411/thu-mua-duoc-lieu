@@ -1,12 +1,12 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { Sprout, ArrowRight, Search, X } from "lucide-react";
-import { WIKI_ARTICLES, WIKI_HUBS, getHerbBySlug } from "../lib/data";
+import { WIKI_ARTICLES, WIKI_HUBS, getHerbBySlug, type ArticleSummary } from "../lib/data";
 import { ArticleCard, Breadcrumb, CtaBanner, Pagination } from "../components/ui";
 import { paths, asset } from "../lib/paths";
 import { norm, matchesFields } from "../lib/search";
 import { Seo, knowledgeSeo } from "../lib/seo";
-import type { HerbGroup, WikiArticle } from "../types";
+import type { HerbGroup } from "../types";
 
 const GROUP_LABEL: Record<HerbGroup, string> = {
   "cu-re": "Củ, rễ",
@@ -101,7 +101,7 @@ export const KnowledgePage: React.FC = () => {
 
   // Gộp bài viết theo chuyên mục; WIKI_ARTICLES đã sắp theo DISPLAY_ORDER nên cụm nền tảng lên đầu.
   const articlesByCategory = React.useMemo(() => {
-    const map = new Map<string, WikiArticle[]>();
+    const map = new Map<string, ArticleSummary[]>();
     for (const a of WIKI_ARTICLES) {
       const list = map.get(a.category) ?? [];
       list.push(a);
@@ -230,7 +230,7 @@ export const KnowledgePage: React.FC = () => {
                           {hub.herbName}
                         </Link>
                       </h3>
-                      <p className="text-gray-500 text-sm leading-relaxed line-clamp-2 flex-1">{herb?.shortDesc ?? hub.intro}</p>
+                      <p className="text-gray-500 text-sm leading-relaxed line-clamp-2 flex-1">{herb?.shortDesc ?? hub.title}</p>
                       <span className="inline-flex items-center gap-1.5 text-sm font-bold text-terracotta mt-1">
                         Xem cẩm nang
                         <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />

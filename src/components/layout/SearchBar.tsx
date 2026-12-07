@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Search, X } from "lucide-react";
 import { Link } from "react-router-dom";
 import { HERBS_DATA } from "../../lib/data";
-import { HerbalMedicine } from "../../types";
+import type { HerbSummary } from "../../lib/data/summary";
 import { paths } from "../../lib/paths";
 
 interface SearchBarProps {
@@ -14,7 +14,7 @@ interface SearchBarProps {
 export const SearchBar: React.FC<SearchBarProps> = ({ variant = "desktop", onNavigate }) => {
   const [query, setQuery] = useState("");
   const [showDropdown, setShowDropdown] = useState(false);
-  const [results, setResults] = useState<HerbalMedicine[]>([]);
+  const [results, setResults] = useState<HerbSummary[]>([]);
 
   useEffect(() => {
     const q = query.trim().toLowerCase();

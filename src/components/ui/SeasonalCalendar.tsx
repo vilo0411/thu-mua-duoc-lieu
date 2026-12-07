@@ -1,11 +1,11 @@
 import React from "react";
 import { Sprout, Wheat, ArrowRight } from "lucide-react";
-import type { HerbalMedicine } from "../../types";
+import type { HerbSummary } from "../../lib/data/summary";
 
 const MONTHS = Array.from({ length: 12 }, (_, i) => i + 1);
 
 interface SeasonalCalendarProps {
-  herbs: HerbalMedicine[];
+  herbs: HerbSummary[];
   onPickHerb?: (slug: string) => void;
 }
 
@@ -21,7 +21,7 @@ export const SeasonalCalendar: React.FC<SeasonalCalendarProps> = ({ herbs, onPic
   const sow = rows.filter((h) => h.seasonCalendar!.sow.includes(month));
   const harvest = rows.filter((h) => h.seasonCalendar!.harvest.includes(month));
 
-  const HerbChips: React.FC<{ list: HerbalMedicine[]; empty: string }> = ({ list, empty }) =>
+  const HerbChips: React.FC<{ list: HerbSummary[]; empty: string }> = ({ list, empty }) =>
     list.length ? (
       <div className="flex flex-wrap gap-2">
         {list.map((h) => (

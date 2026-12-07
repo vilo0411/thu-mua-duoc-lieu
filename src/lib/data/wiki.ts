@@ -1,9 +1,7 @@
-import type { WikiArticle } from "../../types";
+import { articles } from "virtual:content-index";
+import type { ArticleSummary } from "./summary";
 
-const modules = import.meta.glob<{ default: WikiArticle }>(
-  "../../../content/wiki/*.json",
-  { eager: true },
-);
+// Bản TÓM TẮT của mọi bài wiki; nội dung đầy đủ tải lười qua useArticleDetail() ở ./detail.
 
 /**
  * Thứ tự hiển thị trong thư viện Kiến thức. Bài đầu tiên của mỗi chuyên mục cũng quyết định
@@ -62,9 +60,7 @@ const orderOf = (id: string) => {
   return i === -1 ? DISPLAY_ORDER.length : i;
 };
 
-export const WIKI_ARTICLES: WikiArticle[] = Object.values(modules)
-  .map((m) => m.default)
-  .sort((a, b) => orderOf(a.id) - orderOf(b.id) || a.id.localeCompare(b.id));
+export const WIKI_ARTICLES: ArticleSummary[] = [...articles].sort((a, b) => orderOf(a.id) - orderOf(b.id) || a.id.localeCompare(b.id));
 
-export const getArticleById = (id: string): WikiArticle | undefined =>
+export const getArticleById = (id: string): ArticleSummary | undefined =>
   WIKI_ARTICLES.find((a) => a.id === id);

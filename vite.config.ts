@@ -2,13 +2,14 @@ import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import path from 'path';
 import {defineConfig} from 'vite';
+import {contentIndexPlugin} from './scripts/vite-plugin-content-index';
 
 export default defineConfig(() => {
   return {
     // Served from the custom domain https://duoclieu.nguyenvietloc.com/ (root).
     // base '/' cả khi build lẫn dev — canonical/sitemap/basename đều khớp origin.
     base: '/',
-    plugins: [react(), tailwindcss()],
+    plugins: [react(), tailwindcss(), contentIndexPlugin(path.resolve(__dirname, 'content'))],
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),

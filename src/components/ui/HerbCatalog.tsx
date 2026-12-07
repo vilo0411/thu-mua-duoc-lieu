@@ -1,9 +1,9 @@
 import React from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { ArrowRight, TrendingUp, TrendingDown, Minus, Search, ChevronLeft, ChevronRight, ChevronDown, X, BookOpen, SlidersHorizontal } from "lucide-react";
-import { HERBS_DATA, REGIONS_DATA, getHubByHerbSlug } from "../../lib/data";
+import { ArrowRight, Search, ChevronLeft, ChevronRight, ChevronDown, X, BookOpen, SlidersHorizontal } from "lucide-react";
+import { HERBS_DATA, REGIONS_DATA, getHubByHerbSlug, type HerbSummary } from "../../lib/data";
 import { paths } from "../../lib/paths";
-import type { HerbGroup, HerbalMedicine } from "../../types";
+import type { HerbGroup } from "../../types";
 import { RegionMap, type RegionNode } from "./RegionMap";
 
 const GROUP_LABEL: Record<HerbGroup, string> = {
@@ -14,9 +14,6 @@ const GROUP_LABEL: Record<HerbGroup, string> = {
   than: "Thân, cành",
 };
 
-const TREND_ICON = { up: TrendingUp, down: TrendingDown, stable: Minus } as const;
-// Màu mũi tên xu hướng giá theo chiều: tăng = xanh (lợi cho người bán), giảm = terracotta, ổn định = xám.
-const TREND_STYLE = { up: "text-[#1F7A46]", down: "text-[#B85037]", stable: "text-gray-400" } as const;
 const PAGE_SIZE = 8;
 
 /** Bỏ dấu tiếng Việt + hạ chữ thường để tìm kể cả khi gõ không dấu. */
@@ -30,7 +27,7 @@ const words = (s: string) => norm(s).split(/[\s-]+/).filter(Boolean);
  * Khớp từ khoá kiểu tiếng Việt. 1 từ → so khớp theo ĐẦU TỪ (để "hà" ra "hà thủ ô"
  * chứ không lọt "chẩu"→"chau"); nhiều từ → so khớp cả cụm. Dò trong tên, tên khác, slug.
  */
-const matchesQuery = (h: HerbalMedicine, nq: string): boolean => {
+const matchesQuery = (h: HerbSummary, nq: string): boolean => {
   if (!nq) return true;
   const fields = [h.name, ...h.otherNames, h.slug];
   if (nq.includes(" ")) return fields.some((f) => norm(f).replace(/-/g, " ").includes(nq));
@@ -139,7 +136,7 @@ export const HerbCatalog: React.FC = () => {
 
   // Đường dẫn tới trang cây — bộ lọc vùng chỉ để duyệt, không còn trang cấp vùng riêng
   // (nội dung vùng đã gộp vào chính trang cây).
-  const herbHref = (h: HerbalMedicine) => paths.herb(h.slug);
+  const herbHref = (h: HerbSummary) => paths.herb(h.slug);
 
   // Enter trong ô tìm → nhảy thẳng tới cây khớp đầu tiên (lối tắt cho người biết rõ cây cần).
   const onSubmit = (e: React.FormEvent) => {
@@ -177,7 +174,7 @@ export const HerbCatalog: React.FC = () => {
             )}
           </div>
           <p className="text-sm text-gray-500 font-sans">
-            Gõ tên cây để lọc nhanh, xem giá thu mua, tiêu chuẩn & nơi bán. Đang cần bán <strong className="text-[#4F433A]">{HERBS_DATA.length}</strong> loại dược liệu.
+            Gõ tên cây để lọc nhanh, xem giá thu mua, tiêu chuẩn & nơi bán. Đang cần bán <strong className="text-[#4F433A]">{HERBS_DATA.length}</strong> loại dược liệu. Giá hiển thị là khoảng ước tính, chưa xác minh.
           </p>
         </form>
 
@@ -273,7 +270,6 @@ export const HerbCatalog: React.FC = () => {
               <ul role="list" className="grid grid-cols-1 sm:grid-cols-2 gap-4 list-none m-0 p-0">
                 {pageItems.map((h) => {
                   const price = h.prices[0];
-                  const TrendI = price ? TREND_ICON[price.trend] : Minus;
                   const hot = h.priorityLevel === "hot";
                   const hasHub = !!getHubByHerbSlug(h.slug);
                   return (
@@ -303,7 +299,6 @@ export const HerbCatalog: React.FC = () => {
                           <div className="flex items-baseline gap-1.5 mt-2">
                             <span className="font-mono font-extrabold text-[1.35rem] leading-none text-[#1F7A46]">{price.priceRange}</span>
                             <span className="font-sans text-sm text-gray-500">đ/{price.unit}</span>
-                            <TrendI className={`w-4 h-4 ml-auto ${TREND_STYLE[price.trend]}`} />
                           </div>
                         ) : (
                           <div className="mt-2 text-sm text-gray-400 font-sans italic">Giá theo thoả thuận</div>

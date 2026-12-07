@@ -1,4 +1,4 @@
-import React from "react";
+import React, { Suspense } from "react";
 import { Outlet } from "react-router-dom";
 import { Header } from "./Header";
 import { Footer } from "./Footer";
@@ -22,7 +22,10 @@ export const Layout: React.FC = () => {
 
       {/* tabIndex={-1} để skip-link ở trên thật sự chuyển được focus vào đây. */}
       <main id="noi-dung" tabIndex={-1} className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 md:py-10 focus:outline-none">
-        <Outlet />
+        {/* Trang chi tiết suspend khi chunk nội dung chưa về (chuyển trang trong app). */}
+        <Suspense fallback={null}>
+          <Outlet />
+        </Suspense>
       </main>
 
       <Footer />

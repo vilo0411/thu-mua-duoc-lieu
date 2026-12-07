@@ -4,7 +4,8 @@ import { HERBS_DATA, WIKI_HUBS, WIKI_ARTICLES } from "../lib/data";
 import { paths } from "../lib/paths";
 import { Seo, sitemapSeo } from "../lib/seo";
 import { Breadcrumb } from "../components/ui";
-import type { HerbGroup, HerbalMedicine } from "../types";
+import type { HerbGroup } from "../types";
+import type { HerbSummary } from "../lib/data/summary";
 
 const GROUP_LABELS: Record<HerbGroup, string> = {
   "cu-re": "Củ & rễ",
@@ -15,7 +16,7 @@ const GROUP_LABELS: Record<HerbGroup, string> = {
 };
 const GROUP_ORDER: HerbGroup[] = ["cu-re", "hoa-la", "than", "vo", "nam"];
 
-const byName = (a: HerbalMedicine, b: HerbalMedicine) =>
+const byName = (a: HerbSummary, b: HerbSummary) =>
   a.name.localeCompare(b.name, "vi");
 
 /** Tiêu đề khối lớn: eyebrow + tiêu đề serif, kèm số lượng trang trong khối. */

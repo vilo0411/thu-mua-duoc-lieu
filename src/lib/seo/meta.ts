@@ -93,7 +93,7 @@ export const PILLAR_FAQ: { question: string; answer: string }[] = [
   {
     question: "Làm thế nào biết giá mình đang bán có bị ép thấp không?",
     answer:
-      "Bà con tham khảo bảng giá theo từng cây trên trang này (cập nhật theo vụ), sau đó so sánh với giá thương lái đang trả. Nếu chênh lệch lớn hơn 15–20%, đáng cân nhắc gom hàng theo HTX để bán thẳng nhà máy. Yếu tố khác cũng ảnh hưởng giá: độ ẩm, phân hạng chất lượng, thời điểm bán trong vụ.",
+      "Bà con xem khoảng giá ước tính theo từng cây trên trang này, hỏi thêm vài đầu mối, rồi so sánh với giá thương lái đang trả. Nếu chênh lệch lớn hơn 15–20%, đáng cân nhắc gom hàng theo HTX để bán thẳng nhà máy. Yếu tố khác cũng ảnh hưởng giá: độ ẩm, phân hạng chất lượng, thời điểm bán trong vụ.",
   },
   {
     question: "Đâu là đầu mối, công ty thu mua dược liệu uy tín?",
@@ -116,7 +116,7 @@ export function pillarSeo(): SeoProps {
   const path = paths.pillar();
   const title = `Thu mua dược liệu ${YEAR}: giá & đầu mối uy tín`;
   const description =
-    "Bảng giá thu mua dược liệu mới nhất, đầu mối và công ty thu mua uy tín, nơi bán tại Hà Nội, miền Bắc và toàn quốc - giúp nông hộ, HTX bán đúng giá, tránh bị ép.";
+    "Bảng giá thu mua dược liệu ước tính, đầu mối và công ty thu mua uy tín, nơi bán tại Hà Nội, miền Bắc và toàn quốc - giúp nông hộ, HTX bán đúng giá, tránh bị ép.";
   // ListItem trỏ thẳng vào node Taxon của trang cây (cùng @id với node đầy đủ phát ở
   // đó và ở hub kỹ thuật) → Pillar trở thành trang tổng hợp của chính các thực thể cây.
   const items = HERBS_DATA.map((h) => {

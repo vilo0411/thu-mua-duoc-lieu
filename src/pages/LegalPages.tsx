@@ -18,7 +18,7 @@ import {
  */
 
 /** Ngày cập nhật hiển thị trên mọi trang chính sách. */
-const LAST_UPDATED = "07/07/2026";
+const LAST_UPDATED = "04/11/2026";
 
 interface LegalSection {
   heading: string;
@@ -280,9 +280,9 @@ export const DisclaimerPage: React.FC = () => (
         body: (
           <p>
             Bảng giá thu mua thay đổi liên tục theo mùa vụ, chất lượng và cung cầu thị trường. Các
-            con số trên trang là <strong>mức tham khảo tại thời điểm tổng hợp</strong>, không phải
-            cam kết giá mua. Bà con cần hỏi giá trực tiếp đơn vị thu mua trước khi thu hoạch, vận
-            chuyển hay chốt bán.
+            con số trên trang hiện là <strong>khoảng giá ước tính, chưa xác minh</strong> với đơn vị
+            thu mua và chưa có ngày lấy giá, không phải cam kết giá mua. Bà con cần hỏi giá trực tiếp
+            đơn vị thu mua trước khi thu hoạch, vận chuyển hay chốt bán.
           </p>
         ),
       },
@@ -345,7 +345,7 @@ export const EditorialPage: React.FC = () => (
               <li>Tài liệu, hướng dẫn kỹ thuật của cơ quan khuyến nông và viện dược liệu.</li>
               <li>Tiêu chuẩn canh tác được công bố (ví dụ định hướng GACP-WHO).</li>
               <li>Kinh nghiệm thực tế của bà con và HTX tại các vùng trồng.</li>
-              <li>Thông tin giá và kênh tiêu thụ đối chiếu từ nhiều đầu mối, không thiên vị.</li>
+              <li>Khoảng giá trên trang hiện là số ước tính, chưa đối chiếu với đơn vị thu mua.</li>
             </ul>
           </>
         ),

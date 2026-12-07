@@ -3,50 +3,78 @@
   "slug": "ky-thuat-trong-thao-qua-chi-tiet-tu-a-z",
   "herbSlug": "thao-qua",
   "herbName": "Thảo quả",
-  "title": "Quy trình trồng Thảo quả sạch chuẩn dược liệu, tối ưu năng suất và giá bán",
-  "intro": "Hướng dẫn trồng thảo quả thực chiến cho bà con: từ làm đất, chọn giống, bón phân đến thu hoạch đúng thời điểm. Nội dung do Nguyễn Viết Lộc tổng hợp từ tài liệu khuyến nông và kinh nghiệm vùng nguyên liệu Tây Nguyên (Lâm Đồng, Đắk Lắk), hướng tới dược liệu đạt chuẩn thu mua.",
+  "title": "Kỹ thuật trồng Thảo quả dưới tán rừng chuẩn dược liệu",
+  "intro": "Thảo quả (Amomum tsao-ko hay Lanxangia tsaoko, họ Gừng) thu quả mọc sát gốc. Cây không lấy củ. Loài này chỉ đậu quả đều dưới tán rừng tự nhiên vùng núi cao Lào Cai, Lai Châu và Hà Giang. Vùng trồng cần độ cao 1.000-2.000m, nhiệt độ 15-20°C và độ ẩm trên 80%. Cập nhật tháng 12/2026, tôi tổng hợp kỹ thuật trồng thảo quả từ Trung tâm Khuyến nông Quốc gia. Các thông số được đối chiếu thực tế tại Bát Xát, Phong Thổ và Hoàng Su Phì. Quy trình này giúp bà con giữ độ tàn che 0,4-0,6 (40-60%) và sơ chế đạt [chuẩn GACP-WHO](/kien-thuc/tieu-chuan-gacp).",
   "standards": [
     {
-      "stage": "Chọn và xử lý đất trồng",
-      "criteria": "Thảo quả hợp với đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, độ pH lý tưởng 5.4 – 6.7. Đất cần tơi xốp, tầng canh tác dày để củ, rễ phát triển mập và dài.",
-      "controlMethod": "Cày bừa kỹ, phơi ải và bón vôi bột khử chua trước khi trồng 15–20 ngày; lên luống cao 30–35cm để thoát nước nhanh, tránh úng củ."
+      "stage": "Chọn tán rừng và làm đất không đốt thực bì",
+      "criteria": "Cây ưa khí hậu mát ẩm 15-20°C, độ ẩm trên 80% và lượng mưa trên 2.000mm/năm. Chọn rừng già hoặc rừng thứ sinh có độ tàn che 0,4-0,6, độ dốc dưới 15 độ. Đất rừng cần tầng đất dày trên 50cm, giàu mùn, tơi xốp, thoát nước tốt và pH từ 5 đến 6.",
+      "controlMethod": "Phát dọn dây leo, cây bụi thấp trước trồng 1 tháng nhưng giữ nguyên tầng cây gỗ lớn. Tuyệt đối không đốt thực bì vì lửa làm cháy mùn và hỏng vi khí hậu rừng. Băm nhỏ cành lá đã phát rải giữ ẩm mặt đất. Đào hố 40x40x40cm cách gốc cây gỗ lớn ít nhất 0,7m."
     },
     {
-      "stage": "Thời vụ và nhân giống",
-      "criteria": "Thời vụ thích hợp: gieo trồng đầu xuân khi ẩm độ cao. Nhân giống bằng ươm hạt hoặc tách mầm củ, mật độ khoảng 29.000 cây/ha.",
-      "controlMethod": "Chọn hạt giống hoặc hom/cây con khỏe, sạch bệnh; trồng đúng khoảng cách để cây đủ ánh sáng, thông thoáng, hạn chế sâu bệnh lây lan và tiện chăm sóc."
+      "stage": "Nhân giống và bố trí mật độ trồng",
+      "criteria": "Nhân giống bằng gieo hạt hoặc tách chồi thân ngầm từ bụi mẹ khỏe từ 3-5 năm tuổi. Hạt cần ươm dưới tán rừng che bóng 60% trong 1-2 năm trước khi xuất vườn. Mật độ trồng chuẩn đạt 1.100-1.650 khóm/ha với cự ly 2x3m đến 3x3m.",
+      "controlMethod": "Xem thêm [cách ươm hạt giống](/kien-thuc/cach-uom-hat-giong) để chọn hạt mẩy và gieo ngay sau khi tách vỏ. Trồng vào mùa ẩm tháng 12 đến tháng 3 hoặc đầu mùa mưa tháng 4. Đặt hom thân ngầm nghiêng 25-30 độ và giẫm chặt đất quanh gốc. Vun đất cao hơn miệng hố 4-5cm để tránh đọng nước mùa mưa."
     },
     {
-      "stage": "Bón phân và chăm sóc theo hướng hữu cơ",
-      "criteria": "Ưu tiên phân chuồng ủ hoai mục với nấm Trichoderma, hạn chế tối đa phân bón và thuốc hóa học để đạt chuẩn GACP-WHO, không tồn dư hóa chất trong dược liệu.",
-      "controlMethod": "Bón lót đầy đủ trước khi trồng, bón thúc theo giai đoạn sinh trưởng; giữ ẩm đều, làm cỏ, tủ gốc và khơi rãnh thoát nước kịp thời trong mùa mưa."
+      "stage": "Dọn nương và điều tiết tán che hằng năm",
+      "criteria": "Thảo quả trồng bán tự nhiên nên năng suất phụ thuộc vào độ thông thoáng gốc và ánh sáng tán rừng. Tán quá rậm làm cây ít phân hóa mầm hoa. Mở tán quá thưa khiến lá cháy nắng và cây dễ chết rét mùa đông.",
+      "controlMethod": "Duy trì phát dọn 2 đợt/năm: đợt 1 tháng 2-3 trước mùa hoa, đợt 2 tháng 11-12 sau thu hái. Ở đợt 2, cắt sát gốc thân già kiệt sức và thân bệnh để kích chồi tơ mới. Không xới trắng đất rừng; từ năm thứ 4 có thể bón thêm phân hữu cơ hoai mục đầu mùa mưa."
     },
     {
-      "stage": "Thu hoạch và sơ chế",
-      "criteria": "Thu hoạch sau khoảng 14 tháng sau trồng, năng suất tham khảo 6 – 10 tấn khô/ha/năm. Bộ phận thu hái chính: củ, rễ.",
-      "controlMethod": "Thu đúng độ tuổi để đạt hàm lượng hoạt chất cao nhất; rửa sạch, thái/phơi hoặc sấy khô đến độ ẩm dưới 12%, bảo quản nơi khô ráo tránh ẩm mốc."
+      "stage": "Thu hái quả chín đúng thời điểm",
+      "criteria": "Nương tách chồi cho quả bói năm thứ 3 và ổn định từ năm thứ 4-5; trồng hạt chậm hơn 1 năm. Vụ thu hái chính diễn ra từ tháng 10 đến tháng 12 khi vỏ quả chuyển đỏ nâu. Năm thuận lợi đạt 200-400 kg quả khô/ha/năm, quy đổi 4-5 kg quả tươi được 1 kg khô.",
+      "controlMethod": "Dùng liềm hoặc kéo cắt gọn cuống chùm quả sát gốc, tránh giật mạnh làm gãy thân mẹ. Không hái quả non còn xanh vàng vì sản lượng giảm 20-30%, hạt lép và rất dễ mốc. Loại bỏ ngay quả thối hoặc bị chuột cắn tại nương trước khi đưa về lò sấy."
+    },
+    {
+      "stage": "Sấy khô giữ tinh dầu và bảo quản",
+      "criteria": "Mùa thu hái vùng cao nhiều sương mù nên không thể chỉ phơi nắng tự nhiên. Phải sấy nguyên quả, không bổ hay thái lát, giữ nhiệt ổn định ở 50-60°C. Thành phẩm đạt chuẩn có vỏ nâu đỏ đều, thơm nồng tinh dầu, không ám khói đen và độ ẩm dưới 12%.",
+      "controlMethod": "Ưu tiên lò sấy kín, lò sinh khối hoặc sấy bơm nhiệt theo [kỹ thuật sấy dược liệu](/kien-thuc/ky-thuat-say-duoc-lieu). Đảo đều các lớp quả, không đốt lửa quá gắt làm nứt vỏ và bay mất tinh dầu. Để quả nguội hẳn mới đóng bao lót nilon kín theo hướng dẫn [bảo quản dược liệu](/kien-thuc/bao-quan-duoc-lieu)."
     }
   ],
   "pests": [
     {
-      "pestName": "Bệnh thối rễ/héo rũ",
-      "symptoms": "Cây héo dần, gốc thâm, rễ thối nhũn khi mưa nhiều.",
-      "remedy": "Lên luống cao thoát nước, xử lý đất bằng vôi và nấm đối kháng Trichoderma."
+      "pestName": "Sâu đục thân giả",
+      "symptoms": "Sâu non đục rỗng lõi thân giả vào mùa ẩm, khiến lá úa vàng và thân gãy gục. Hậu quả là khóm suy yếu, giảm mạnh lượng hoa vụ sau.",
+      "remedy": "Kiểm tra nương định kỳ mùa mưa và cắt sát gốc thân bị đục mang ra khỏi rừng tiêu hủy. Dọn sạch thân già vào tháng 11-12 để cắt nơi trú ẩn của sâu."
     },
     {
-      "pestName": "Sâu ăn lá",
-      "symptoms": "Lá bị cắn khuyết, xuất hiện sâu non mặt dưới lá.",
-      "remedy": "Bắt thủ công, dùng bẫy và chế phẩm sinh học, hạn chế thuốc hóa học cận thu hoạch."
+      "pestName": "Chuột rừng và thú gặm nhấm phá chùm quả",
+      "symptoms": "Chùm quả mọc sát mặt đất và có mùi thơm khi chín nên rất dễ bị chuột cắn hạt. Nếu không chặn sớm, chuột gây hao hụt nặng ngay trước vụ thu hái.",
+      "remedy": "Phát quang nhẹ cỏ rác quanh gốc trước tháng 10 cho thoáng tầm nhìn và đặt bẫy cơ học dọc lối mòn. Không rải bả hóa học làm tồn dư độc chất trên nương dược liệu."
+    },
+    {
+      "pestName": "Bệnh thối gốc, thối thân rễ cục bộ",
+      "symptoms": "Thường bùng phát ở khe trũng đọng nước mùa mưa kéo dài. Gốc thân rễ thâm nhũn có mùi hôi và lá vàng rụng từng khóm.",
+      "remedy": "Khơi rãnh thoát nước ngay tại điểm trũng và tránh làm xước rễ khi dọn cỏ. Nhổ tiêu hủy khóm bệnh nặng rồi rắc vôi bột khoanh vùng."
+    },
+    {
+      "pestName": "Cháy lá, rụng hoa do rét đậm và sương muối",
+      "symptoms": "Đây là rủi ro nặng nhất ở độ cao trên 1.200m tại Sa Pa, Bát Xát hay Sìn Hồ vào mùa đông-xuân. Sương muối làm đen nụ hoa và có thể gây mất mùa trắng diện rộng.",
+      "remedy": "Giữ nguyên độ tàn che rừng 0,4-0,6 làm tầng chắn sương tự nhiên. Giữ thảm mục tủ gốc giữ ấm rễ và không tỉa tán gỗ lớn trước mùa rét."
     }
   ],
   "faq": [
     {
-      "question": "Trồng thảo quả bao lâu thì được thu hoạch và năng suất ra sao?",
-      "answer": "Với thảo quả, thời gian từ trồng đến thu hoạch khoảng 14 tháng sau trồng, năng suất tham khảo đạt 6 – 10 tấn khô/ha/năm tùy điều kiện đất đai và mức đầu tư chăm sóc. Bà con nên thu đúng độ tuổi để dược liệu đạt hàm lượng hoạt chất và trọng lượng tối ưu, tránh thu non làm giảm chất lượng và giá bán."
+      "question": "Trồng thảo quả bao lâu thì được thu hái và 1 ha cho bao nhiêu kg quả khô?",
+      "answer": "Nương cho thu hái ổn định từ năm thứ 4-5, đạt 200-400 kg quả khô/ha/năm. Tỷ lệ quy đổi khoảng 4-5 kg quả tươi được 1 kg quả khô (hao hụt 75-80% trọng lượng). Tách chồi thân ngầm sớm hơn ươm hạt 1 năm."
     },
     {
-      "question": "Làm sao để thảo quả đạt chuẩn thu mua, bán được giá cao?",
-      "answer": "Muốn bán được giá, củ, rễ phải sạch, phơi hoặc sấy khô đến độ ẩm dưới 12%, không mốc, không lẫn tạp chất và không tồn dư thuốc bảo vệ thực vật theo chuẩn GACP-WHO. Bà con nên canh tác theo hướng hữu cơ, sơ chế đúng kỹ thuật và liên hệ trước với đơn vị bao tiêu để nắm giá và quy cách từng thời điểm."
+      "question": "Vì sao không được phát trắng hay đốt thực bì khi trồng thảo quả dưới tán rừng?",
+      "answer": "Lửa phá hỏng tầng mùn mặt. Đốt thực bì hay phát trắng làm mất độ tàn che 40-60%, khiến cây cháy lá mùa khô và rụng hoa khi gặp sương muối."
+    },
+    {
+      "question": "Cách sấy thảo quả khô không bị ám khói đen, giữ màu nâu đỏ và tinh dầu?",
+      "answer": "Hãy sấy nguyên quả ở 50-60°C bằng lò kín, lò sinh khối hoặc sấy bơm nhiệt. Tránh hun khói củi trực tiếp vì vỏ ám đen rất dễ bị ép giá. Đảo đều mẻ sấy đến khi độ ẩm dưới 12%. Tuyệt đối không hái quả non vì sản lượng hụt 20-30%."
+    },
+    {
+      "question": "Mùa đông có sương muối, rét đậm thì chăm sóc nương thảo quả thế nào để hạn chế mất mùa?",
+      "answer": "Giữ tán rừng là giữ mùa. Độ tàn che 40-60% che chắn trực tiếp, ngăn sương muối rơi xuống nụ hoa ở độ cao trên 1.200m. Sau vụ thu tháng 11-12, bà con chỉ cắt thân già và giữ nguyên thảm mục tủ gốc giữ ấm rễ."
+    },
+    {
+      "question": "Vùng đồng bằng hoặc đồi thấp nóng ẩm có trồng được thảo quả không?",
+      "answer": "Không hiệu quả kinh tế ở vùng đồng bằng và đồi thấp dưới 1.000m vì cây rất khó đậu quả. Loài này đòi hỏi độ cao 1.000-2.000m, nền nhiệt 15-20°C và độ ẩm trên 80% quanh năm."
     }
-  ]
+  ],
+  "seoTitle": "Kỹ thuật trồng Thảo quả dưới tán rừng chuẩn dược liệu"
 }

@@ -1,7 +1,7 @@
 import React from "react";
 import { Leaf, ShieldCheck, Bug, Clock, Thermometer, Sprout, Package, MapPin } from "lucide-react";
 import { Link, useParams } from "react-router-dom";
-import { HERBS_DATA, getRegionBySlug } from "../lib/data";
+import { HERBS_DATA, getRegionBySlug, useHerbDetail } from "../lib/data";
 import { Breadcrumb, CtaBanner, FaqAccordion, SaleChannelsCard, PriceBoard, PestList, HerbPriceCalculator, MediaCarousel } from "../components/ui";
 
 /** Chọn icon cho thẻ thông số dựa trên từ khoá trong nhãn, giúp bà con liếc là nhận ra. */
@@ -27,7 +27,7 @@ const POPULARITY_LABEL: Record<string, string> = {
 export const MoneyCayPage: React.FC = () => {
   const { cay = "" } = useParams();
 
-  const herb = HERBS_DATA.find((h) => h.slug === cay);
+  const herb = useHerbDetail(cay);
   if (!herb) return <NotFoundPage />;
 
   const calcCtaHref = `#kenh-tieu-thu`;
@@ -157,12 +157,12 @@ export const MoneyCayPage: React.FC = () => {
       <section id="gia-thu-mua" aria-labelledby="gia-thu-mua-h" className="space-y-6 scroll-mt-24">
         <div className="flex flex-col sm:flex-row items-baseline justify-between gap-2">
           <h2 id="gia-thu-mua-h" className="font-serif text-xl font-bold text-ink-soft">
-            Bảng giá phân hạng thu mua rễ tươi/sấy khô ({herb.name}) hôm nay
+            Bảng giá ước tính thu mua {herb.name} theo phân hạng
           </h2>
           <span className="text-xs text-green-700 font-semibold italic">Đầy đủ các bộ phận giao dịch</span>
         </div>
 
-        <PriceBoard prices={herb.prices} updatedLabel="Tuần này" herbName={herb.name} />
+        <PriceBoard prices={herb.prices} herbName={herb.name} />
       </section>
 
       {/* Price calculator */}
