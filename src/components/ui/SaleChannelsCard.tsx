@@ -1,6 +1,5 @@
 import React from "react";
 import { Factory, Users, ShoppingBag, AlertTriangle, CheckCircle2 } from "lucide-react";
-import { FEATURED_PARTNER, buildLandingUrl } from "../../lib/data";
 
 interface SaleChannelsCardProps {
   herbName?: string;
@@ -20,7 +19,7 @@ const channels = [
       "Hỗ trợ tiêu chuẩn chất lượng và kỹ thuật sơ chế.",
     ],
     caveats: "Yêu cầu: sản lượng ổn định (thường từ vài tấn/vụ), dược liệu đạt tiêu chuẩn khô, có thể cần HTX đứng ra ký hợp đồng nếu nông hộ nhỏ lẻ.",
-    showVietmec: true,
+    highlight: true,
   },
   {
     icon: Users,
@@ -33,7 +32,7 @@ const channels = [
       "Thường hỗ trợ vận chuyển chung, tiết kiệm chi phí.",
     ],
     caveats: "Giá thường thấp hơn bán trực tiếp một chút (HTX hưởng phí dịch vụ), nhưng phù hợp với hộ canh tác dưới 1ha.",
-    showVietmec: false,
+    highlight: false,
   },
   {
     icon: ShoppingBag,
@@ -45,17 +44,11 @@ const channels = [
       "Linh hoạt về số lượng, phù hợp khi cần bán nhanh.",
     ],
     caveats: "Giá biến động theo ngày, có thể ép giá khi thị trường thừa cung. Nên chỉ dùng kênh này cho lượng nhỏ hoặc hàng không đủ tiêu chuẩn nhà máy.",
-    showVietmec: false,
+    highlight: false,
   },
 ];
 
-export const SaleChannelsCard: React.FC<SaleChannelsCardProps> = ({
-  herbName,
-  cay,
-  pageType = "money_cay",
-}) => {
-  const partner = FEATURED_PARTNER;
-  const partnerLink = buildLandingUrl(partner, { cay, pageType, ctaPosition: "channels_card" });
+export const SaleChannelsCard: React.FC<SaleChannelsCardProps> = () => {
 
   return (
     <div className="space-y-4">
@@ -65,7 +58,7 @@ export const SaleChannelsCard: React.FC<SaleChannelsCardProps> = ({
           <div
             key={ch.label}
             className={`bg-white rounded-xl p-5 md:p-6 space-y-3 ${
-              ch.showVietmec
+              ch.highlight
                 ? "border-2 border-terracotta ring-1 ring-terracotta/20 shadow-md shadow-terracotta/10"
                 : "border border-line"
             }`}
@@ -92,23 +85,6 @@ export const SaleChannelsCard: React.FC<SaleChannelsCardProps> = ({
               <span>{ch.caveats}</span>
             </div>
 
-            {ch.showVietmec && (
-              <div className="border-t border-line pt-3 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
-                <p className="text-sm text-gray-600">
-                  Đơn vị tham khảo:{" "}
-                  <strong className="text-ink-soft">{partner.fullName}</strong>
-                  {" "}— Thu mua dược liệu toàn quốc, có hợp đồng văn bản.
-                </p>
-                <a
-                  href={partnerLink}
-                  target="_blank"
-                  rel="noopener"
-                  className="shrink-0 border border-terracotta text-terracotta hover:bg-terracotta hover:text-white font-sans font-semibold text-sm px-4 py-2 rounded-lg transition-colors"
-                >
-                  Xem thông tin {partner.name} →
-                </a>
-              </div>
-            )}
           </div>
         );
       })}

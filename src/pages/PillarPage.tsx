@@ -1,7 +1,7 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
 import { HERBS_DATA } from "../lib/data";
-import { Breadcrumb, CtaBanner, FaqAccordion, SaleChannelsCard, HerbCatalog, SeasonalCalendar, FeaturedPartnerCard, InfoBox } from "../components/ui";
+import { Breadcrumb, CtaBanner, FaqAccordion, SaleChannelsCard, HerbCatalog, SeasonalCalendar, InfoBox } from "../components/ui";
 import { ShieldCheck } from "lucide-react";
 import { paths } from "../lib/paths";
 import { Seo, pillarSeo, PILLAR_FAQ } from "../lib/seo";
@@ -96,12 +96,6 @@ export const PillarPage: React.FC = () => {
                 <li><strong>Cam kết bao tiêu bằng văn bản:</strong> có hợp đồng, cọc hoặc thỏa thuận sản lượng cho vụ sau.</li>
               </ul>
             </InfoBox>
-
-            <p className="max-w-3xl text-[15px] text-gray-700 font-sans leading-relaxed">
-              Dưới đây là đơn vị bao tiêu tôi ưu tiên giới thiệu vì đáp ứng các tiêu chí trên. Đây là kênh gợi ý để bà con so sánh, không phải nơi tôi trực tiếp thu mua — bà con vẫn nên tự xác minh trước khi giao hàng.
-            </p>
-
-            <FeaturedPartnerCard herbName="dược liệu" pageType="pillar" />
           </div>
         </section>
 

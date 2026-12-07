@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Bug, ChevronDown, Coins, Droplets, HelpCircle, Leaf, Package, Sprout } from "lucide-react";
 import { Link } from "react-router-dom";
 import { HERBS_DATA, WIKI_HUBS } from "../lib/data";
-import { Breadcrumb, FaqAccordion, GrowthTimeline, LandingLink, PestList, ProcessSteps, SourceList, StickyToc, TechConditionCards } from "../components/ui";
+import { Breadcrumb, FaqAccordion, GrowthTimeline, PestList, ProcessSteps, SourceList, StickyToc, TechConditionCards } from "../components/ui";
 import { paths, asset } from "../lib/paths";
 import { lastModified, formatVnDate } from "../lib/data/lastmod";
 import { Seo, hubSeo } from "../lib/seo";
@@ -341,12 +341,6 @@ export const HubWikiPage: React.FC<{ herbSlug: string }> = ({ herbSlug }) => {
                 >
                   Xem bảng giá thu mua {herb.name} →
                 </Link>
-                <LandingLink
-                  cay={herb.slug}
-                  pageType="hub_wiki"
-                  ctaPosition="hub_mention"
-                  className="bg-white border border-terracotta hover:bg-terracotta hover:text-white text-terracotta font-sans font-bold text-sm px-5 py-3 rounded-lg transition-all inline-flex items-center justify-center gap-1"
-                />
               </div>
             </div>
           </AccordionSection>

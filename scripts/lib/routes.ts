@@ -60,7 +60,9 @@ export function collectRoutes(): SiteRoutes {
     { from: "/thu-mua-duoc-lieu/duong-quy-n/tay-nguyen", to: "/thu-mua-duoc-lieu/duong-quy" },
     { from: "/thu-mua-duoc-lieu/duong-quy-n/bac-trung-bo", to: "/thu-mua-duoc-lieu/duong-quy" },
     { from: "/kien-thuc/ky-thuat-trong-duong-quy-b", to: "/kien-thuc/ky-thuat-trong-duong-quy" },
-    { from: "/kien-thuc/ky-thuat-trong-duong-quy-n", to: "/kien-thuc/ky-thuat-trong-duong-quy" }
+    { from: "/kien-thuc/ky-thuat-trong-duong-quy-n", to: "/kien-thuc/ky-thuat-trong-duong-quy" },
+    // Bài "liên kết ba bên" (quảng bá VIETMEC) đã gỡ → dồn về Pillar, nơi có mục đầu mối & HTX.
+    { from: "/kien-thuc/lien-ket-ba-ben-vietmec", to: "/thu-mua-duoc-lieu" }
   );
 
   const wiki = ["/kien-thuc"];

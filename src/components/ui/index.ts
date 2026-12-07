@@ -9,8 +9,6 @@ export { HerbCompare } from "./HerbCompare";
 export { HerbCatalog } from "./HerbCatalog";
 export { InfoBox } from "./InfoBox";
 export { CtaBanner } from "./CtaBanner";
-export { LandingLink } from "./LandingLink";
-export { FeaturedPartnerCard } from "./FeaturedPartnerCard";
 export { NeutralPartnerCard } from "./NeutralPartnerCard";
 export { SaleChannelsCard } from "./SaleChannelsCard";
 export { MediaCarousel } from "./MediaCarousel";

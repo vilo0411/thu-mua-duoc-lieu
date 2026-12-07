@@ -42,6 +42,7 @@ export default function App() {
         <Route path="/thu-mua-duoc-lieu/duong-quy-n" element={<Navigate to="/thu-mua-duoc-lieu/duong-quy" replace />} />
         <Route path="/kien-thuc/ky-thuat-trong-duong-quy-b" element={<Navigate to="/kien-thuc/ky-thuat-trong-duong-quy" replace />} />
         <Route path="/kien-thuc/ky-thuat-trong-duong-quy-n" element={<Navigate to="/kien-thuc/ky-thuat-trong-duong-quy" replace />} />
+        <Route path="/kien-thuc/lien-ket-ba-ben-vietmec" element={<Navigate to="/thu-mua-duoc-lieu" replace />} />
         <Route path="/thu-mua-duoc-lieu" element={<PillarPage />} />
         <Route path="/thu-mua-duoc-lieu/:cay" element={<MoneyCayPage />} />
         <Route path="/thu-mua-duoc-lieu/:cay/:vung" element={<RedirectToHerb />} />

@@ -54,7 +54,6 @@ const DISPLAY_ORDER = [
   "tieu-chuan-gmp",
   "kiem-dinh-duoc-lieu",
   // Các bài chuyên đề khác.
-  "lien-ket-ba-ben-vietmec",
   "phan-biet-cay-duoc-lieu-gia",
 ];
 

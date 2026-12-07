@@ -196,21 +196,6 @@ export const wikiHubSchema = z.object({
   faq: z.array(faqItem),
 });
 
-export const partnerSchema = z.object({
-  slug: z.string().regex(/^[a-z0-9-]+$/),
-  name: z.string().min(1),
-  fullName: z.string().min(1),
-  isFeatured: z.boolean(),
-  stockCode: z.string().min(1),
-  facility: z.string().min(1),
-  experience: z.string().min(1),
-  desc: z.string().min(1),
-  bullets: z.array(z.string().min(1)).min(1),
-  trustSignals: z.array(z.string().min(1)).min(1),
-  landingUrl: z.string().url(),
-  utmTemplate: z.string().min(1),
-});
-
 export const siteSchema = z.object({
   owner: z.string().min(1),
   email: z.string().min(1),

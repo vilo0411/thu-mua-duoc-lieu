@@ -9,7 +9,6 @@ import { fileURLToPath } from "node:url";
 import type { ZodTypeAny } from "zod";
 import {
   contentSchemas,
-  partnerSchema,
   siteSchema,
 } from "../src/lib/data/schema";
 
@@ -48,18 +47,7 @@ for (const [dir, schema] of Object.entries(contentSchemas)) {
   }
 }
 
-// partners.json (mảng) + site.json (object).
-const partners = readJson(join(CONTENT, "partners.json"));
-if (Array.isArray(partners)) {
-  partners.forEach((p, i) => validate(`content/partners.json[${i}]`, partnerSchema, p));
-  if (!partners.some((p) => p?.isFeatured)) {
-    console.error("✗ content/partners.json: cần ít nhất 1 partner có isFeatured=true");
-    errors++;
-  }
-} else {
-  console.error("✗ content/partners.json phải là một mảng");
-  errors++;
-}
+// site.json (object).
 validate("content/site.json", siteSchema, readJson(join(CONTENT, "site.json")));
 
 // Bài wiki dùng thẳng title làm <title>: quá dài thì Google cắt/viết lại (title
