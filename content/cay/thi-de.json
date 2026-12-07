@@ -13,9 +13,9 @@
     "gbif": "3032984"
   },
   "priceRange": "9.000 - 64.000 VNĐ/kg",
-  "shortDesc": "Thị đế — dược liệu đang được thu mua, thu toàn cây trên mặt đất, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Thị đế — dược liệu thu toàn cây trên mặt đất, thu hoạch 12 tháng sau trồng.",
   "image": "/images/cay/thi-de.webp",
-  "description": "Thị đế hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Thị đế (Diospyros kaki) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 12 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 5.0 – 6.3; năng suất khoảng 2 – 4 tấn khô/ha/năm.",
   "bioCharacteristics": "Thị đế (núm quả hồng hay tai hồng) Có hình đĩa hoặc hình cái chuông nhỏ, đường kính 2 - 3 cm. Khi còn tươi, đài có màu xanh lục nhạt đến xanh đậm, phần cuống có thể hơi ngả vàng hoặc nâu nhạt. Cứng, giòn, bề mặt nhẵn bóng hoặc có lớp lông tơ mịn ở mặt ngoài.",
   "usageValue": "Toàn cây trên mặt đất của Thị đế được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -24,8 +24,8 @@
       "value": "Toàn cây trên mặt đất"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất phù sa giàu mùn, ẩm vừa"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -121,6 +121,5 @@
     "fresh": "Thị đế (núm quả hồng hay tai hồng) Có hình đĩa hoặc hình cái chuông nhỏ, đường kính 2 - 3 cm. Khi còn tươi, đài có màu xanh lục nhạt đến xanh đậm, phần cuống có thể hơi ngả vàng hoặc nâu nhạt. Cứng, giòn, bề mặt nhẵn bóng hoặc có lớp lông tơ mịn ở mặt ngoài.",
     "dry": "Dược liệu hình tròn dẹt, đường kính 1,5 - 2,5 cm, ở giữa hơi dày, hơi nhô lên, có sẹo tròn của cuống quả đã rụng, mép tương đối mỏng, xẻ tư, phiến xẻ thường uốn cong lên, dễ gãy nát. Phần đáy còn cuống quả hoặc chỉ còn vết cuống quả, dạng lỗ tròn. Mặt ngoài màu vàng nâu hoặc nâu đỏ, mặt trong màu nâu vàng, phủ đầy lông nhung nhỏ. Chất cứng và giòn."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

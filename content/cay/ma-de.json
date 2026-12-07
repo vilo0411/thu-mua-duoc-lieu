@@ -13,9 +13,9 @@
     "gbif": "3189767"
   },
   "priceRange": "10.000 - 55.000 VNĐ/kg",
-  "shortDesc": "Mã đề — dược liệu đang được thu mua, thu toàn cây trên mặt đất, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Mã đề — dược liệu thu toàn cây trên mặt đất, thu hoạch 11 tháng sau trồng.",
   "image": "/images/cay/ma-de.webp",
-  "description": "Mã đề hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Mã đề (Plantago major) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 11 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 6.1 – 7.4; năng suất khoảng 3 – 11 tấn khô/ha/năm.",
   "bioCharacteristics": "Lá dài từ 5 - 12 cm, rộng 6 - 8 cm. Lá có màu xanh đậm, bề mặt nhẵn.",
   "usageValue": "Toàn cây trên mặt đất của Mã đề được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -24,8 +24,8 @@
       "value": "Toàn cây trên mặt đất"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -121,6 +121,5 @@
     "fresh": "Lá dài từ 5 - 12 cm, rộng 6 - 8 cm. Lá có màu xanh đậm, bề mặt nhẵn.",
     "dry": "Lá nhăn nheo dài 7 – 10 cm, rộng 5 – 7 cm. Mặt trên lá màu lục sẫm, mặt dưới màu lục nhạt. Phiến lá dày, nhẵn. Mép nguyên có 3 – 5 gân hình cung, lồi nhiều về phía mặt dưới lá. Cuống dài 5 – 10 cm, rộng ra về phía gốc."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

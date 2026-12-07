@@ -13,9 +13,9 @@
     "gbif": "5371724"
   },
   "priceRange": "18.000 - 82.000 VNĐ/kg",
-  "shortDesc": "Hoàng đằng — dược liệu đang được thu mua, thu thân, cành, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Hoàng đằng — dược liệu thu thân, cành, thu hoạch 12 tháng sau trồng.",
   "image": "/images/cay/hoang-dang.webp",
-  "description": "Hoàng đằng hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Hoàng đằng (Fibraurea tinctoria) là dược liệu thu thân, cành, thường thu hoạch 12 tháng sau trồng. Cây hợp đất đồi feralit thoát nước nhanh, pH 5.8 – 6.2; năng suất khoảng 4 – 10 tấn khô/ha/năm.",
   "bioCharacteristics": "Thân to, cứng, có hình trụ với đường kính từ 5 - 10 cm, dài 10-30 cm. Vỏ ngoài thường có màu nâu, sần sùi và có thể bị nứt nẻ. Khi cắt ngang thân hoặc rễ, bên trong có màu vàng.",
   "usageValue": "Thân, cành của Hoàng đằng được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -24,8 +24,8 @@
       "value": "Thân, cành"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất đồi feralit thoát nước nhanh"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -121,6 +121,5 @@
     "fresh": "Thân to, cứng, có hình trụ với đường kính từ 5 - 10 cm, dài 10-30 cm. Vỏ ngoài thường có màu nâu, sần sùi và có thể bị nứt nẻ. Khi cắt ngang thân hoặc rễ, bên trong có màu vàng.",
     "dry": "Đoạn thân và rễ hình trụ thẳng hoặc hơi cong, dài 10 - 30 cm, đường kính 0,6 - 3 cm. Mặt ngoài màu nâu. Mặt cắt ngang có màu vàng, thể chất cứng, khó bẻ gãy, vị đắng"
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

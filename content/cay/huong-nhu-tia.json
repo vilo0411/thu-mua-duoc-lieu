@@ -13,9 +13,9 @@
     "gbif": "2927100"
   },
   "priceRange": "9.000 - 59.000 VNĐ/kg",
-  "shortDesc": "Hương nhu tía — dược liệu đang được thu mua, thu toàn cây trên mặt đất, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Hương nhu tía — dược liệu thu toàn cây trên mặt đất, thu hoạch 6 tháng sau trồng.",
   "image": "/images/cay/huong-nhu-tia.webp",
-  "description": "Hương nhu tía hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Hương nhu tía (Ocimum tenuiflorum) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 6 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 5.2 – 6.5; năng suất khoảng 4 – 8 tấn khô/ha/năm.",
   "bioCharacteristics": "Thân, cành và gân lá màu đỏ tía đặc trưng. Chiều cao khoảng 0.5 - 1 mét, thân hình vuông, phân nhánh nhiều, phần thân non thường có lông mịn, tính ấm. Lá có lông.",
   "usageValue": "Toàn cây trên mặt đất của Hương nhu tía được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -24,8 +24,8 @@
       "value": "Toàn cây trên mặt đất"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -121,6 +121,5 @@
     "fresh": "Thân, cành và gân lá màu đỏ tía đặc trưng. Chiều cao khoảng 0.5 - 1 mét, thân hình vuông, phân nhánh nhiều, phần thân non thường có lông mịn, tính ấm. Lá có lông.",
     "dry": "Đoạn đầu thân và cành có thiết diện vuông, mặt ngoài màu nâu tím, có nhiều lông. Lá mọc đối chéo chữ thập, cuống dài 1 - 2 cm. Phiến lá hình trứng, đầu thuôn nhọn, dài 2 - 4 cm, rộng 1,5 – 3,5 cm, mép có răng cưa, màu xanh lục ở mặt trên, tím đậm hoặc phớt tím ở mặt dưới, có lông. Dược liệu khô thường có một số lá và hoa đã rụng."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

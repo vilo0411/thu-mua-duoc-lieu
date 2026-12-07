@@ -13,9 +13,9 @@
     "gbif": "3190172"
   },
   "priceRange": "13.000 - 77.000 VNĐ/kg",
-  "shortDesc": "Trần bì — dược liệu đang được thu mua, thu vỏ, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Trần bì — dược liệu thu vỏ, thu hoạch 12 tháng sau trồng.",
   "image": "/images/cay/tran-bi.webp",
-  "description": "Trần bì hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Trần bì (Citrus reticulata) là dược liệu thu vỏ, thường thu hoạch 12 tháng sau trồng. Cây hợp đất đồi feralit thoát nước nhanh, pH 5.8 – 6.2; năng suất khoảng 4 – 4 tấn khô/ha/năm.",
   "bioCharacteristics": "Trần bì tươi (vỏ quýt tươi) là lớp vỏ ngoài của quả quýt chín, dày 0,1 - 0,2 cm. Mặt ngoài có màu xanh bóng hoặc vàng ươm (tùy độ chín của quýt). Mặt trong xốp, màu trắng ngà hoặc vàng nhạt.",
   "usageValue": "Vỏ của Trần bì được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -24,8 +24,8 @@
       "value": "Vỏ"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất đồi feralit thoát nước nhanh"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -121,6 +121,5 @@
     "fresh": "Trần bì tươi (vỏ quýt tươi) là lớp vỏ ngoài của quả quýt chín, dày 0,1 - 0,2 cm. Mặt ngoài có màu xanh bóng hoặc vàng ươm (tùy độ chín của quýt). Mặt trong xốp, màu trắng ngà hoặc vàng nhạt.",
     "dry": "Vỏ cuốn lại hoặc quăn, dày 0,1 – 0,15 cm, có mảnh còn vết tích của cuống quả. Mặt ngoài màu vàng nâu hay nâu nhạt, có nhiều chấm màu sẫm hơn và lõm xuống (túi tiết). Mặt trong xốp, màu trắng ngà hoặc hồng nhạt, thường lộn ra ngoài. Vỏ nhẹ, giòn, dễ bẻ gãy. Mùi thơm, vị hơi đắng, hơi cay."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

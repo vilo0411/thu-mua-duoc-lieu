@@ -27,8 +27,8 @@
       "value": "Hạt, vỏ quả"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất pha cát ven đồi, tầng canh tác dày"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -152,6 +152,5 @@
     "fresh": "Hạt cau (binh lang): Hạt hình nón cụt hoặc hơi dẹt, dài khoảng 2 - 4 cm, đường kính khoảng 2 - 4 cm, bề mặt màu nâu nhạt xen lẫn các vân màu trắng cẩm thạch. Khi tươi hạt rất chắc, nhiều nước và có vị chát Vỏ quả cau (đại phúc bì): Phần vỏ ngoài và vỏ giữa của quả cau chưa chín, vỏ quả màu xanh hoặc hơi vàng (nếu gần chín), thon dài, dài 5-8 cm, dày 0,3-0,7 cm, cứng và lõm cong, vị cay.",
     "dry": "Hạt cau (binh lang): Khối cứng, hình trứng hoặc hình cầu dẹt, dài khoảng 1,5 cm đến 3,5 cm; đường kính khoảng 1,5 cm đến 3,5 cm. Mặt ngoài màu nâu vàng nhạt hoặc màu nâu đỏ nhạt với những nếp nhăn hình mạng lưới. Cắt ngang thấy vỏ hạt ăn sâu vào nội nhũ tạo thành những nếp màu nâu xen kẽ với màu trắng nhạt. Phôi nhỏ nằm ở đáy hạt. Vị chát và hơi đắng. Vỏ quả cau (đại phúc bì): Là vỏ quả cau chưa chín, bỏ vỏ ngoài. Vỏ quả cứng, lõm cong, dài 4 cm đến 7 cm, rộng 2 cm đến 3,5 cm, vỏ dày 0,2 cm đến 0,5 cm. Vỏ qủa trong  hình vỏ sò, màu nâu tới nâu sẫm, bóng mịn và cứng, chắc. Thể nhẹ, chất rắn, có thể xé theo chiều dọc. Khi xé dọc có thể thấy sợi vỏ quả giữa."
   },
-  "demandQuantity": "50 kg/tháng mỗi loại",
   "priorityLevel": "hot"
 }

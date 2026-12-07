@@ -29,8 +29,8 @@
       "value": "Lá sen, hạt sen, tâm sen"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng mỗi loại"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất phù sa giàu mùn, ẩm, ruộng nước nông"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -172,6 +172,5 @@
     "fresh": "Lá sen tròn to 30–60 cm, xanh lục đậm, mặt trên nhẵn bóng. Hạt sen hình trái xoan dài 1,1–1,3 cm, vỏ xanh nhạt, bên trong hai lá mầm dày ôm lấy tâm sen. Tâm sen là chồi nhỏ màu xanh lục sẫm dài 0,8–1,2 cm.",
     "dry": "Lá sen khô nhàu, màu lục tro, 17–23 gân toả tròn, mùi thơm. Hạt sen khô hình trái xoan, màu trắng ngà đến hơi vàng, vị hơi ngọt. Tâm sen khô dài khoảng 1 cm, chồi mầm màu lục sẫm, mặt cắt có nhiều lỗ hổng."
   },
-  "demandQuantity": "50 kg/tháng mỗi loại",
   "priorityLevel": "hot"
 }

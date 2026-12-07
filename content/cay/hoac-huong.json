@@ -13,9 +13,9 @@
     "gbif": "2926672"
   },
   "priceRange": "10.000 - 68.000 VNĐ/kg",
-  "shortDesc": "Hoắc hương — dược liệu đang được thu mua, thu toàn cây trên mặt đất, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Hoắc hương — dược liệu thu toàn cây trên mặt đất, thu hoạch 15 tháng sau trồng.",
   "image": "/images/cay/hoac-huong.webp",
-  "description": "Hoắc hương hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Hoắc hương (Pogostemon cablin) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 15 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 6.3 – 7.6; năng suất khoảng 5 – 5 tấn khô/ha/năm.",
   "bioCharacteristics": "Thân hình vuông, có lông, dài 30 cm - 100 cm. Lá có phủ một lớp lông mềm, đặc biệt mặt dưới nhiều lông hơn.  Hoa nhỏ mọc thành từng cụm ở kẽ lá hoặc đầu cành.",
   "usageValue": "Toàn cây trên mặt đất của Hoắc hương được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -24,8 +24,8 @@
       "value": "Toàn cây trên mặt đất"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -121,6 +121,5 @@
     "fresh": "Thân hình vuông, có lông, dài 30 cm - 100 cm. Lá có phủ một lớp lông mềm, đặc biệt mặt dưới nhiều lông hơn.  Hoa nhỏ mọc thành từng cụm ở kẽ lá hoặc đầu cành.",
     "dry": "Thân hình trụ vuông, phân nhiều cành, cành hơi cong, dài 30 - 60 cm, đường kính 2 - 7 mm, có lông tơ. Chất giòn, dễ gãy, ở mặt gãy thấy tuỷ rõ. Thân già gần hình trụ, đường kính 10 - 12 mm, màu nâu xám. Lá mọc đối, thường là một khối nhàu nát; lá nguyên hình trứng hoặc hình elip, dài 4 - 9 cm, rộng 3 - 7 cm, cả hai mặt lá màu lục xám có lông mượt như nhung, chóp lá hơi nhọn hoặc tròn, gốc lá vát nhọn hoặc tròn, mép lá có răng cưa không đều, cuống lá thon nhỏ dài 2 – 5 cm, có lông. Mùi thơm đặc trưng, vị hơi đắng."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

@@ -8,9 +8,9 @@
   ],
   "group": "hoa-la",
   "priceRange": "9.000 - 68.000 VNĐ/kg",
-  "shortDesc": "Ngưu tất — dược liệu đang được thu mua, thu hoa, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Ngưu tất — dược liệu thu hoa, thu hoạch 13 tháng sau trồng.",
   "image": "/images/cay/nguu-tat.webp",
-  "description": "Ngưu tất hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Ngưu tất () là dược liệu thu hoa, thường thu hoạch 13 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 6.7 – 7.1; năng suất khoảng 3 – 9 tấn khô/ha/năm.",
   "bioCharacteristics": "Ngưu tất nam tươi hình trụ dài, nhỏ dần về chóp, phân nhánh nhiều. Rễ tươi có màu vàng nhạt, dẻo dai và tỏa mùi thơm đặc trưng.",
   "usageValue": "Hoa của Ngưu tất được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -19,8 +19,8 @@
       "value": "Hoa"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -116,6 +116,5 @@
     "fresh": "Ngưu tất nam tươi hình trụ dài, nhỏ dần về chóp, phân nhánh nhiều. Rễ tươi có màu vàng nhạt, dẻo dai và tỏa mùi thơm đặc trưng.",
     "dry": "Rễ hình trụ, dài 20 - 30 cm, đường kính 0,5 - 1,0 cm. Đầu trên mang vết tích của gốc thân, đầu dưới thuôn nhỏ. Mặt ngoài màu vàng nâu, có nhiều nếp nhăn dọc nhỏ và vết tích của rễ con."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

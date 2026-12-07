@@ -13,9 +13,9 @@
     "gbif": "2874581"
   },
   "priceRange": "9.000 - 61.000 VNĐ/kg",
-  "shortDesc": "Khổ qua — dược liệu đang được thu mua, thu toàn cây trên mặt đất, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Khổ qua — dược liệu thu toàn cây trên mặt đất, thu hoạch 8 tháng sau trồng.",
   "image": "/images/cay/kho-qua.webp",
-  "description": "Khổ qua hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Khổ qua (Momordica charantia) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 8 tháng sau trồng. Cây hợp đất đồi feralit thoát nước nhanh, pH 5.1 – 6.4; năng suất khoảng 6 – 10 tấn khô/ha/năm.",
   "bioCharacteristics": "Quả thuôn dài, kích thước dao động từ 15 - 20 cm, đường kính từ 4-6cm. Vỏ có nhiều nếp nhăn, sần sùi với các u gai. Lớp thịt quả bao quanh một khoang rỗng chứa hạt dẹt, xốp và có màu trắng hoặc vàng nhạt khi còn tươi.",
   "usageValue": "Toàn cây trên mặt đất của Khổ qua được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -24,8 +24,8 @@
       "value": "Toàn cây trên mặt đất"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất đồi feralit thoát nước nhanh"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -121,6 +121,5 @@
     "fresh": "Quả thuôn dài, kích thước dao động từ 15 - 20 cm, đường kính từ 4-6cm. Vỏ có nhiều nếp nhăn, sần sùi với các u gai. Lớp thịt quả bao quanh một khoang rỗng chứa hạt dẹt, xốp và có màu trắng hoặc vàng nhạt khi còn tươi.",
     "dry": "Quả hình thoi dài 12 cm đến 18 cm, đường kính 3 cm đến 5 cm, gốc và đầu quả thuôn nhọn, mặt ngoài màu xanh có nhiều gai tù, thịt quả dày, vị đắng.\nPhiến: Phiến mỏng hình lưỡi liềm, hình gần tròn, thường rỗng ở giữa, có viền màu vàng nâu bên ngoài vỏ quả, màu trắng hơi vàng bên trong (thịt quả), phiến dày từ 3 mm đến 5 mm, rộng 0,7 cm – 1,5 cm, dài 5 – 8 cm. Mùi thơm nhẹ."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

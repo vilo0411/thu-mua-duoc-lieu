@@ -13,9 +13,9 @@
     "gbif": "5349581"
   },
   "priceRange": "8.000 - 60.000 VNĐ/kg",
-  "shortDesc": "Vông nem — dược liệu đang được thu mua, thu toàn cây trên mặt đất, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Vông nem — dược liệu thu toàn cây trên mặt đất, thu hoạch 9 tháng sau trồng.",
   "image": "/images/cay/vong-nem.webp",
-  "description": "Vông nem hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Vông nem (Erythrina variegata) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 9 tháng sau trồng. Cây hợp đất đồi feralit thoát nước nhanh, pH 6.3 – 7.6; năng suất khoảng 5 – 5 tấn khô/ha/năm.",
   "bioCharacteristics": "Vông nem tươi là loại lá  3 lá chét lá chét ở giữa to nhất, có hình tam giác hoặc hình trứng rộng, hai lá chét hai bên nhỏ hơn. Lá nhẵn bóng, màu xanh mướt. vị đắng nhẹ, hơi chát.",
   "usageValue": "Toàn cây trên mặt đất của Vông nem được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -24,8 +24,8 @@
       "value": "Toàn cây trên mặt đất"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất đồi feralit thoát nước nhanh"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -121,6 +121,5 @@
     "fresh": "Vông nem tươi là loại lá  3 lá chét lá chét ở giữa to nhất, có hình tam giác hoặc hình trứng rộng, hai lá chét hai bên nhỏ hơn. Lá nhẵn bóng, màu xanh mướt. vị đắng nhẹ, hơi chát.",
     "dry": "Lá có cuống dài gồm ba lá chét. Mỗi lá chét hình gần như ba cạnh, đầu lá thuôn nhọn, đáy vát tròn, mép lá nguyên, mặt lá nhẵn. Mỗi lá chét dài 6 - 13 cm, rộng 6 - 15 cm. Lá chét giữa thường có chiều rộng lớn hơn chiều dài, lá khô có màu lục xám, nhăn nheo, nhàu nát. Thường được cắt bỏ cuống hoặc để cuống dài dưới 1 cm."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

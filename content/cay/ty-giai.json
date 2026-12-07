@@ -6,9 +6,9 @@
   "otherNames": [],
   "group": "hoa-la",
   "priceRange": "11.000 - 70.000 VNĐ/kg",
-  "shortDesc": "Tỳ giải — dược liệu đang được thu mua, thu toàn cây trên mặt đất, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Tỳ giải — dược liệu thu toàn cây trên mặt đất, thu hoạch 7 tháng sau trồng.",
   "image": "/images/cay/ty-giai.webp",
-  "description": "Tỳ giải hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Tỳ giải () là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 7 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 6.2 – 7.5; năng suất khoảng 7 – 7 tấn khô/ha/năm.",
   "bioCharacteristics": "Rễ củ phình to, không đều nhau, bề mặt củ thô ráp và thường có nhiều rễ con. Vỏ ngoài có màu vàng nâu hoặc nâu sẫm, phần thịt củ bên trong có màu trắng ngà hoặc vàng nhạt. Củ nặng tay, khá cứng và đặc dù ở trạng thái tươi.",
   "usageValue": "Toàn cây trên mặt đất của Tỳ giải được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -17,8 +17,8 @@
       "value": "Toàn cây trên mặt đất"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất phù sa giàu mùn, ẩm vừa"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -114,6 +114,5 @@
     "fresh": "Rễ củ phình to, không đều nhau, bề mặt củ thô ráp và thường có nhiều rễ con. Vỏ ngoài có màu vàng nâu hoặc nâu sẫm, phần thịt củ bên trong có màu trắng ngà hoặc vàng nhạt. Củ nặng tay, khá cứng và đặc dù ở trạng thái tươi.",
     "dry": "Phiến vát không đều, cạnh không đều, kích thước thay đổi, dày 2 - 5 mm. Mặt ngoài màu nâu hơi vàng hoặc đen hơi nâu, có rải rác vết của các rễ nhỏ, dạng hình nón nhô lên. Mặt cắt màu trắng hơi xám đến màu nâu hơi xám, các đốm màu nâu hơi vàng của các bó mạch rải rác. Chất xốp hơi có dạng bọt biển."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

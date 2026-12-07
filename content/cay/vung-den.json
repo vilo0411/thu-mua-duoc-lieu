@@ -13,9 +13,9 @@
     "gbif": "3172622"
   },
   "priceRange": "12.000 - 74.000 VNĐ/kg",
-  "shortDesc": "Vừng đen — dược liệu đang được thu mua, thu toàn cây trên mặt đất, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Vừng đen — dược liệu thu toàn cây trên mặt đất, thu hoạch 10 tháng sau trồng.",
   "image": "/images/cay/vung-den.webp",
-  "description": "Vừng đen hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Vừng đen (Sesamum indicum) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 10 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 5.2 – 6.5; năng suất khoảng 4 – 10 tấn khô/ha/năm.",
   "bioCharacteristics": "Vừng đen tươi (mè đen) là hạt nhỏ, mẩy, dẹt, kích thước đều nhau, vỏ ngoài có màu đen tuyền hoặc đen sẫm và bóng. Khi cắn đôi hạt hoặc dùng móng tay bấm nhẹ, bên trong nhân hạt có màu trắng sữa hoặc trắng ngà, không bị lép và chứa nhiều tinh dầu. Mùi thơm nhẹ.",
   "usageValue": "Toàn cây trên mặt đất của Vừng đen được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -24,8 +24,8 @@
       "value": "Toàn cây trên mặt đất"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất phù sa giàu mùn, ẩm vừa"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -121,6 +121,5 @@
     "fresh": "Vừng đen tươi (mè đen) là hạt nhỏ, mẩy, dẹt, kích thước đều nhau, vỏ ngoài có màu đen tuyền hoặc đen sẫm và bóng. Khi cắn đôi hạt hoặc dùng móng tay bấm nhẹ, bên trong nhân hạt có màu trắng sữa hoặc trắng ngà, không bị lép và chứa nhiều tinh dầu. Mùi thơm nhẹ.",
     "dry": "Hạt dẹt, hình trứng dài, 1 đầu nhọn, 1 đầu tròn, dài chừng 3 mm (có khi tới 5 mm), rộng 2 mm. Mặt ngoài màu đen, nhẵn bóng hoặc hơi có vân lưới. Có hạt noãn màu nâu ở đỉnh quả (đầu nhọn). Vỏ hạt mỏng, 2 lá mầm màu trắng có dầu. Mùi thơm, vị hơi ngọt."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

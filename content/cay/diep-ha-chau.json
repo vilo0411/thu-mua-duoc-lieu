@@ -13,9 +13,9 @@
     "gbif": "5382780"
   },
   "priceRange": "10.000 - 66.000 VNĐ/kg",
-  "shortDesc": "Diệp hạ châu — dược liệu đang được thu mua, thu lá, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Diệp hạ châu — dược liệu thu lá, thu hoạch 6 tháng sau trồng.",
   "image": "/images/cay/diep-ha-chau.webp",
-  "description": "Diệp hạ châu hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Diệp hạ châu (Phyllanthus urinaria) là dược liệu thu lá, thường thu hoạch 6 tháng sau trồng. Cây hợp đất đồi feralit thoát nước nhanh, pH 5.4 – 6.7; năng suất khoảng 6 – 8 tấn khô/ha/năm.",
   "bioCharacteristics": "Cây cao khoảng 40cm - 80cm. Thân cây nhẵn, lá nhỏ, mỏng. Hoa rất nhỏ, mọc ở các kẽ lá. Quả (hạt) có hình cầu, rất nhỏ.",
   "usageValue": "Lá của Diệp hạ châu được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -24,8 +24,8 @@
       "value": "Lá"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất đồi feralit thoát nước nhanh"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -121,6 +121,5 @@
     "fresh": "Cây cao khoảng 40cm - 80cm. Thân cây nhẵn, lá nhỏ, mỏng. Hoa rất nhỏ, mọc ở các kẽ lá. Quả (hạt) có hình cầu, rất nhỏ.",
     "dry": "Cây cao khoảng 30-70cm, thân gần như nhẵn. Phiến lá dài 5 mm - 15 mm. Hoa màu trắng mọc ở dưới lá. Hoa không có cuống hoặc có cuống rất ngắn. Quả nang hình cầu, đường kính có thể tới 2 mm, sần sùi, nằm sát dưới lá. Quả có sáu hạt. Hạt hình tam giác màu nâu nhạt."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

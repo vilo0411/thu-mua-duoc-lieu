@@ -27,8 +27,8 @@
       "value": "Cành, vỏ thân"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -152,6 +152,5 @@
     "fresh": "Cành quế (quế chi): Quế chi tươi là phần cành non của cây quế, hình trụ tròn, dài trên 1m, đường kính 0,5 - 1,5 cm, vỏ màu nâu đỏ hoặc nâu xám, mùi thơm nồng đặc trưng và vị cay, ngọt, đắng nhẹ Vỏ quế (quế nhục): Vỏ dày, dài 20 - 60 cm, dày 0,3 - 1 cm. Mặt ngoài thô, có màu nâu xám hoặc nâu sẫm, đôi khi có các vết rạn nứt tự nhiên. Vỏ quế nhục tươi nặng, chứa nhiều nhựa cây và nước. Khi bẻ gãy, vết bẻ có nhựa dính và có thể nhìn thấy rõ các lớp dầu bên trong.",
     "dry": "Cành quế (quế chi): Cành hình trụ tròn, thường chặt khúc dài 2 - 4cm, đường kính 0,3 - 1cm. Mặt ngoài màu nâu đến màu nâu đỏ, có nhiều vết nhăn dọc nhỏ và các vết sẹo cành, sẹo của chồi và nhiều lỗ vỏ. Chất cứng giòn, dễ gãy. Trên bề mặt vết cắt thấy: lớp vỏ màu nâu, bên trong có gỗ màu vàng nhạt tới nâu vàng, ruột gần tròn. Mùi thơm nhẹ, vị ngọt và hơi cay. Vỏ quế (quế nhục): Mảnh vỏ thường được cuộn tròn thành ống, dài 5 – 50 cm, ngang 1,5 – 10 cm, dày 1 – 8 mm. Mặt ngoài màu nâu đến nâu xám, có các lỗ vỏ và vết cuống lá (không nhìn thấy ở vỏ đã hóa bần dày). Mặt trong màu nâu đỏ đến nâu sẫm, nhẵn hoặc hơi gồ ghề. Chất cứng và giòn, dễ bẻ gãy; mặt bẻ không nhẵn, có xơ. Mặt cắt ngang có hai lớp: lớp ngoài màu vàng nâu, hơi thô ráp, lớp trong màu nâu đỏ, có xơ ngắn; Có một vòng màu nâu hơi vàng giữa hai lớp. Mùi thơm, vị cay ngọt, sau tê nhẹ.\nỞ loài quế C. zeylanicum, vỏ thường mỏng hơn vỏ của loài C. cassia, lớp trong màu nâu vàng, mùi thơm nhẹ.\nỞ loài quế C. loureirii, lớp bần màu nâu ngoài cùng có thể bị cạo bỏ nên chỉ còn một lớp màu nâu hơi đỏ hay nâu sẫm, mùi rất thơm, thể chất giòn, dễ bẻ, vết bẻ có xơ."
   },
-  "demandQuantity": "50 kg/tháng mỗi loại",
   "priorityLevel": "hot"
 }

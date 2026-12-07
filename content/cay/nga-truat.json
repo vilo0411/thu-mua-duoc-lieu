@@ -13,9 +13,9 @@
     "gbif": "2757545"
   },
   "priceRange": "19.000 - 91.000 VNĐ/kg",
-  "shortDesc": "Nga truật — dược liệu đang được thu mua, thu củ, rễ, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Nga truật — dược liệu thu củ, rễ, thu hoạch 8 tháng sau trồng.",
   "image": "/images/cay/nga-truat.webp",
-  "description": "Nga truật hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Nga truật (Curcuma zedoaria) là dược liệu thu củ, rễ, thường thu hoạch 8 tháng sau trồng. Cây hợp đất đồi feralit thoát nước nhanh, pH 5.0 – 6.3; năng suất khoảng 2 – 6 tấn khô/ha/năm.",
   "bioCharacteristics": "Thân rễ hình nón hoặc hình trứng. dài 5 - 7 cm, đường kính 3 - 5 cm.  Vỏ củ: Màu vàng nhạt, nâu vàng đến màu nâu xám. Củ càng già, lớp vỏ có thể xuất hiện các vòng màu đen.",
   "usageValue": "Củ, rễ của Nga truật được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -24,8 +24,8 @@
       "value": "Củ, rễ"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất đồi feralit thoát nước nhanh"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -121,6 +121,5 @@
     "fresh": "Thân rễ hình nón hoặc hình trứng. dài 5 - 7 cm, đường kính 3 - 5 cm.  Vỏ củ: Màu vàng nhạt, nâu vàng đến màu nâu xám. Củ càng già, lớp vỏ có thể xuất hiện các vòng màu đen.",
     "dry": "Thân rễ hình trứng, dài 4 - 6 cm, đường kính 2,5 - 4 cm, mặt ngoài màu nâu, vàng xám đến màu nâu xám, có những mấu nhô lên, hình vòng, các đốt dài khoảng 5 - 8 mm có những vân nhăn dọc nhỏ, những vết sẹo của rễ đã loại đi và vết nhô ra của nhánh ngang. Nhìn qua kính lúp, thấy mặt ngoài thân rễ phủ những lông thô. Chất rắn như sừng, khó cắt. Mặt cắt ngang màu nâu xám, có một vòng nâu xám nhạt ở giữa, phân cách trụ dày với phần vỏ dày 2 - 5mm. Mùi thơm nhẹ, đặc biệt, vị mát lạnh, hăng, cay, đắng."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

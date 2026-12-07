@@ -12,9 +12,9 @@
     "gbif": "3125557"
   },
   "priceRange": "9.000 - 53.000 VNĐ/kg",
-  "shortDesc": "Cỏ ngọt — dược liệu đang được thu mua, thu toàn cây trên mặt đất, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Cỏ ngọt — dược liệu thu toàn cây trên mặt đất, thu hoạch 6 tháng sau trồng.",
   "image": "/images/cay/co-ngot.webp",
-  "description": "Cỏ ngọt hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Cỏ ngọt (Stevia rebaudiana) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 6 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 5.5 – 6.8; năng suất khoảng 4 – 8 tấn khô/ha/năm.",
   "bioCharacteristics": "Lá cây đều được bao phủ bởi một lớp lông tơ mịn. Lá hình mũi mác hoặc hình trứng, viền lá thường có răng cưa ở nửa phần ngọn. Vị rất ngọt",
   "usageValue": "Toàn cây trên mặt đất của Cỏ ngọt được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -23,8 +23,8 @@
       "value": "Toàn cây trên mặt đất"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -120,6 +120,5 @@
     "fresh": "Lá cây đều được bao phủ bởi một lớp lông tơ mịn. Lá hình mũi mác hoặc hình trứng, viền lá thường có răng cưa ở nửa phần ngọn. Vị rất ngọt",
     "dry": "Lá hình trái xoan hẹp hay hình trứng ngược, màu xanh lục vàng, dài từ 2,5 - 6,0 cm; rộng 1,0 - 1,8 cm. Hai mặt đều có lông mịn, mép lá khía răng cưa. Mặt trên lá có 3 gân nổi rõ cùng xuất phát từ cuống lá; gân phụ phân nhánh. Vị rất ngọt."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

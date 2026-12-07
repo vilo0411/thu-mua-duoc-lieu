@@ -27,8 +27,8 @@
       "value": "Củ (rễ củ)"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -152,6 +152,5 @@
     "fresh": "Sinh địa (củ sống): Rễ phát triển phình to thành củ dài, hơi dẹt hoặc thuôn, có nhiều đốt, thường dài khoảng 10 - 20 cm và đường kính từ 2 - 4 cm.  Vỏ mỏng, nhẵn hoặc hơi nhăn nheo. Củ rất mọng nước, khi bóp hoặc cắt ngang sẽ thấy dịch tiết ra ẩm ướt. Thục địa (đã chế biến): Thục địa có màu đen nhánh, bề mặt nhăn nheo sần sùi, chất mềm dẻo. Kích thước dược liệu không đều nhau, củ thường dài khoảng 10 - 20 cm và đường kính từ 1,5 - 3 cm.",
     "dry": "Sinh địa (củ sống): Sinh địa (Địa hoàng khô): Dược liệu là những khối hình dạng không đều hoặc hình thuôn, khoảng giữa phình to, hai đầu hơi nhỏ, dài 4 – 15 cm, đường kính 2 – 6 cm. Loại củ nhỏ hình dải, hơi bị ép dẹt, cong queo hoặc xoắn lại. Mặt ngoài màu nâu đen hoặc xám nâu, nhăn nheo nhiều, có các đường vân lượn cong nằm ngang không đều. Thể nặng, chất tương đối mềm, dai, khó bẻ gãy. Mặt cắt màu nâu đen hoặc đen bóng, dính. Mùi thơm nhẹ, vị hơi ngọt. Thục địa (đã chế biến): Rễ kích thước không đều. Mặt ngoài bóng. Chất mềm, dai, khó bẻ gãy. Mặt cắt ngang đen nhánh, mịn bóng. Không mùi, vị ngọt."
   },
-  "demandQuantity": "50 kg/tháng mỗi loại",
   "priorityLevel": "hot"
 }

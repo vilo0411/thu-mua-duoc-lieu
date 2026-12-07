@@ -13,9 +13,9 @@
     "gbif": "4195539"
   },
   "priceRange": "8.000 - 53.000 VNĐ/kg",
-  "shortDesc": "Cẩu tích — dược liệu đang được thu mua, thu toàn cây trên mặt đất, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Cẩu tích — dược liệu thu toàn cây trên mặt đất, thu hoạch 13 tháng sau trồng.",
   "image": "/images/cay/cau-tich.webp",
-  "description": "Cẩu tích hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Cẩu tích (Cibotium barometz) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 13 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 6.2 – 7.5; năng suất khoảng 7 – 11 tấn khô/ha/năm.",
   "bioCharacteristics": "Đoạn thân rễ đã loại bỏ lớp lông màu vàng nâu bên ngoài, mặt ngoài rất gồ ghề, khúc khuỷu, có những chỗ lồi lên thành mấu, màu nâu hoặc nâu hơi đỏ, đường kính 3-6 cm, dài 5-10 cm, rất cứng, khó cắt, khó bẻ gẫy; đôi khi còn sót lại ít lông màu vàng nâu.",
   "usageValue": "Toàn cây trên mặt đất của Cẩu tích được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -24,8 +24,8 @@
       "value": "Toàn cây trên mặt đất"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất phù sa giàu mùn, ẩm vừa"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -121,6 +121,5 @@
     "fresh": "Đoạn thân rễ đã loại bỏ lớp lông màu vàng nâu bên ngoài, mặt ngoài rất gồ ghề, khúc khuỷu, có những chỗ lồi lên thành mấu, màu nâu hoặc nâu hơi đỏ, đường kính 3-6 cm, dài 5-10 cm, rất cứng, khó cắt, khó bẻ gẫy; đôi khi còn sót lại ít lông màu vàng nâu.",
     "dry": "Đoạn thân rễ đã loại bỏ lớp lông màu vàng nâu bên ngoài, mặt ngoài rất gồ ghề, khúc khuỷu, có những chỗ lồi lên thành mấu, màu nâu hoặc nâu hơi đỏ, đường kính 2 - 5 cm, dài 4 - 10 cm, rất cứng, khó cắt, khó bẻ gẫy; đôi khi còn sót lại ít lông màu vàng nâu. Dược liệu khi dùng thường đã thái thành phiến mỏng hình dạng thay đổi, mặt cắt ngang nhẵn, màu nâu hồng hay nâu nhạt, có vân."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

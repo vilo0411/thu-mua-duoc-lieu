@@ -12,9 +12,9 @@
     "gbif": "3025442"
   },
   "priceRange": "15.000 - 80.000 VNĐ/kg",
-  "shortDesc": "Sơn tra — dược liệu đang được thu mua, thu củ, rễ, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Sơn tra — dược liệu thu củ, rễ, thu hoạch 12 tháng sau trồng.",
   "image": "/images/cay/son-tra.webp",
-  "description": "Sơn tra hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Sơn tra (Docynia indica) là dược liệu thu củ, rễ, thường thu hoạch 12 tháng sau trồng. Cây hợp đất pha cát ven đồi, tầng canh tác dày, pH 5.1 – 6.4; năng suất khoảng 6 – 8 tấn khô/ha/năm.",
   "bioCharacteristics": "Sơn tra tươi (táo mèo) Quả có hình cầu hoặc hơi dẹt. Đường kính khoảng 3 - 5 cm, vỏ quả nhẵn bóng. Thịt quả dày, chắc. Bên trong có chứa các hạt nhỏ màu nâu đen.",
   "usageValue": "Củ, rễ của Sơn tra được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -23,8 +23,8 @@
       "value": "Củ, rễ"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất pha cát ven đồi, tầng canh tác dày"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -120,6 +120,5 @@
     "fresh": "Sơn tra tươi (táo mèo) Quả có hình cầu hoặc hơi dẹt. Đường kính khoảng 3 - 5 cm, vỏ quả nhẵn bóng. Thịt quả dày, chắc. Bên trong có chứa các hạt nhỏ màu nâu đen.",
     "dry": "Quả thịt hình cầu, vỏ quả ngoài màu nâu bóng, nhăn nheo, phần thịt quả màu nâu, cứng chắc, ở giữa có 5 hạch cứng. Dược liệu khô là quả được cắt thành từng phiến dày khoảng 0,2 – 0,5 cm, đường kính khoảng 1,5 - 3,0 cm. Phiến có dạng tròn hay bầu dục, hơi cong queo, một số phiến mang cuống quả, một số phiến có hoặc không có hạch cứng tùy theo vị trí cắt. Hạt màu nâu đen, hình trứng nhăn nheo, nhân hạt màu trắng ngà."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

@@ -11,9 +11,9 @@
     "gbif": "3729076"
   },
   "priceRange": "9.000 - 68.000 VNĐ/kg",
-  "shortDesc": "Nhân trần — dược liệu đang được thu mua, thu hạt, quả chín, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Nhân trần — dược liệu thu hạt, quả chín, thu hoạch 13 tháng sau trồng.",
   "image": "/images/cay/nhan-tran.webp",
-  "description": "Nhân trần hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Nhân trần (Adenosma caeruleum) là dược liệu thu hạt, quả chín, thường thu hoạch 13 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 6.1 – 7.4; năng suất khoảng 3 – 7 tấn khô/ha/năm.",
   "bioCharacteristics": "Nhân trần tươi cao khoảng 0.5 - 1 mét, đường kính thân 0,3 - 0,8 cm thân thường có màu tím hoặc xanh tím, bao phủ bởi một lớp lông tơ mềm.",
   "usageValue": "Hạt, quả chín của Nhân trần được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -22,8 +22,8 @@
       "value": "Hạt, quả chín"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -119,6 +119,5 @@
     "fresh": "Nhân trần tươi cao khoảng 0.5 - 1 mét, đường kính thân 0,3 - 0,8 cm thân thường có màu tím hoặc xanh tím, bao phủ bởi một lớp lông tơ mềm.",
     "dry": "Thân hình trụ, rỗng ruột, màu nâu đen, có lông nhỏ, mịn. Lá mọc đối, nhăn nheo, hình trái xoan, dài 3,5 - 4,5 cm, rộng 2 - 3 cm. Mặt trên lá màu nâu sẫm, mặt dưới màu nâu nhạt, hai mặt đều có lông. Mép lá khía răng cưa tù. Gân lá hình lông chim. Cuống lá dài 0,3 - 0,5 cm. Cụm hoa chùm hoặc bông ở kẽ lá. Cánh hoa thường rụng, còn sót lá bắc và đài xẻ 5 thuỳ. Quả nang, nhiều hạt nhỏ (ít gặp). Dược liệu có màu tím nâu, mùi thơm nhẹ, vị cay mát, hơi đắng, hơi ngọt."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

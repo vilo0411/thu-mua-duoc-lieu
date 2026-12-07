@@ -13,9 +13,9 @@
     "gbif": "2705953"
   },
   "priceRange": "8.000 - 45.000 VNĐ/kg",
-  "shortDesc": "Cỏ Mần Trầu — dược liệu đang được thu mua, thu toàn cây trên mặt đất, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Cỏ Mần Trầu — dược liệu thu toàn cây trên mặt đất, thu hoạch 13 tháng sau trồng.",
   "image": "/images/cay/co-man-trau.webp",
-  "description": "Cỏ Mần Trầu hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Cỏ Mần Trầu (Eleusine indica) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 13 tháng sau trồng. Cây hợp đất đồi feralit thoát nước nhanh, pH 6.5 – 7.8; năng suất khoảng 7 – 7 tấn khô/ha/năm.",
   "bioCharacteristics": "Màu lục vàng nhạt, mùi thơm nhẹ; bao gồm đoạn trục mang cụm hoa, đoạn lá, thân, đốt thân mang lá, cụm thân và lá, cụm gốc thân và rễ.",
   "usageValue": "Toàn cây trên mặt đất của Cỏ Mần Trầu được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -24,8 +24,8 @@
       "value": "Toàn cây trên mặt đất"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất đồi feralit thoát nước nhanh"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -121,6 +121,5 @@
     "fresh": "Màu lục vàng nhạt, mùi thơm nhẹ; bao gồm đoạn trục mang cụm hoa, đoạn lá, thân, đốt thân mang lá, cụm thân và lá, cụm gốc thân và rễ.",
     "dry": "Dược liệu được cắt thành đoạn dài 4 cm đến 6 cm, màu lục vàng nhạt, mùi thơm nhẹ; bao gồm đoạn trục mang cụm hoa, đoạn lá, thân, đốt thân mang lá, cụm thân và lá, cụm gốc thân và rễ."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

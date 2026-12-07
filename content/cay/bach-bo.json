@@ -13,9 +13,9 @@
     "gbif": "2863358"
   },
   "priceRange": "8.000 - 61.000 VNĐ/kg",
-  "shortDesc": "Bách bộ — dược liệu đang được thu mua, thu toàn cây trên mặt đất, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Bách bộ — dược liệu thu toàn cây trên mặt đất, thu hoạch 14 tháng sau trồng.",
   "image": "/images/cay/bach-bo.webp",
-  "description": "Bách bộ hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Bách bộ (Stemona tuberosa) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 14 tháng sau trồng. Cây hợp đất pha cát ven đồi, tầng canh tác dày, pH 5.3 – 6.6; năng suất khoảng 2 – 10 tấn khô/ha/năm.",
   "bioCharacteristics": "Rễ mọc thành chùm, thường từ 10 - 30 củ. Củ hình con thoi, dài khoảng 12 - 22 cm, phần giữa phồng to, hai đầu nhỏ lại. Vỏ ngoài củ tươi có màu vàng nhạt, bên trong màu trắng.",
   "usageValue": "Toàn cây trên mặt đất của Bách bộ được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -24,8 +24,8 @@
       "value": "Toàn cây trên mặt đất"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất pha cát ven đồi, tầng canh tác dày"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -121,6 +121,5 @@
     "fresh": "Rễ mọc thành chùm, thường từ 10 - 30 củ. Củ hình con thoi, dài khoảng 12 - 22 cm, phần giữa phồng to, hai đầu nhỏ lại. Vỏ ngoài củ tươi có màu vàng nhạt, bên trong màu trắng.",
     "dry": "Rễ (còn gọi là củ) hình trụ cong queo, dài 10 - 20 cm, đường kính 1 - 2 cm. Thường để nguyên cả rễ củ hoặc cắt đôi theo chiều ngang. Đầu trên đôi khi còn vết tích của cổ rễ, đầu dưới thuôn nhỏ. Bên ngoài màu vàng nâu nhạt, có nhiều nếp nhăn dọc. Mặt cắt ngang thấy lớp ngoài cùng của vỏ màu xám, tiếp theo là lớp thịt củ (mô mềm vỏ) khá dày, màu vàng nhạt đến vàng nâu; lõi gỗ ở giữa màu trắng ngà."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

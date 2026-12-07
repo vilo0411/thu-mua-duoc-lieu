@@ -8,9 +8,9 @@
   ],
   "group": "hoa-la",
   "priceRange": "8.000 - 57.000 VNĐ/kg",
-  "shortDesc": "Ngải diệp — dược liệu đang được thu mua, thu lá, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Ngải diệp — dược liệu thu lá, thu hoạch 14 tháng sau trồng.",
   "image": "/images/cay/ngai-diep.webp",
-  "description": "Ngải diệp hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Ngải diệp () là dược liệu thu lá, thường thu hoạch 14 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 5.0 – 6.3; năng suất khoảng 2 – 8 tấn khô/ha/năm.",
   "bioCharacteristics": "Ngọn ngải cứu tươi dài 30 - 40 cm, hai mặt lá có màu sắc khác biệt rõ rệt (mặt trên xanh đậm, mặt dưới trắng bạc phủ đầy lông mịn).",
   "usageValue": "Lá của Ngải diệp được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -19,8 +19,8 @@
       "value": "Lá"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất phù sa giàu mùn, ẩm vừa"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -116,6 +116,5 @@
     "fresh": "Ngọn ngải cứu tươi dài 30 - 40 cm, hai mặt lá có màu sắc khác biệt rõ rệt (mặt trên xanh đậm, mặt dưới trắng bạc phủ đầy lông mịn).",
     "dry": "Ngọn thân dài không quá 30 cm, có khía dọc, màu vàng nâu hay nâu xám, có lông tơ. Mặt trên lá màu xám đến xanh đen, nhẵn hay có rất ít lông tơ, mặt dưới lá màu tro trắng, có rất nhiều lông tơ trắng."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

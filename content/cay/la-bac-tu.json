@@ -13,9 +13,9 @@
     "gbif": "7678610"
   },
   "priceRange": "7.000 - 46.000 VNĐ/kg",
-  "shortDesc": "La Bạc tử — dược liệu đang được thu mua, thu hạt, quả chín, nhu cầu 50 kg/tháng.",
+  "shortDesc": "La Bạc tử — dược liệu thu hạt, quả chín, thu hoạch 7 tháng sau trồng.",
   "image": "/images/cay/la-bac-tu.webp",
-  "description": "La Bạc tử hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "La Bạc tử (Raphanus sativus) là dược liệu thu hạt, quả chín, thường thu hoạch 7 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 6.7 – 7.1; năng suất khoảng 3 – 11 tấn khô/ha/năm.",
   "bioCharacteristics": "Hạt già của cây cải củ. Hạt nhỏ hình trứng tròn hoặc bầu dục, hơi dẹt. Chiều dài khoảng 2.5 mm đến 4 mm, rộng khoảng 2 mm đến 3 mm.",
   "usageValue": "Hạt, quả chín của La Bạc tử được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -24,8 +24,8 @@
       "value": "Hạt, quả chín"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -121,6 +121,5 @@
     "fresh": "Hạt già của cây cải củ. Hạt nhỏ hình trứng tròn hoặc bầu dục, hơi dẹt. Chiều dài khoảng 2.5 mm đến 4 mm, rộng khoảng 2 mm đến 3 mm.",
     "dry": "Hạt nhỏ hình trứng tròn hoặc hình bầu dục hơi dẹt, dài 2,5 - 4 mm, rộng 2 - 3 mm. Mặt ngoài màu  nâu vàng, nâu đỏ hoặc nâu xám, ở một đầu có rốn hạt hình tròn, màu nâu sẫm; đầu kia có mấy rãnh dọc. Vỏ hạt mỏng và giòn, bên trong có hai lá mầm màu trắng vàng, có dầu. Không mùi, vị nhạt hơi đắng, cay."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

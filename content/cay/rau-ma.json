@@ -13,9 +13,9 @@
     "gbif": "3034128"
   },
   "priceRange": "7.000 - 55.000 VNĐ/kg",
-  "shortDesc": "Rau má — dược liệu đang được thu mua, thu toàn cây trên mặt đất, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Rau má — dược liệu thu toàn cây trên mặt đất, thu hoạch 12 tháng sau trồng.",
   "image": "/images/cay/rau-ma.webp",
-  "description": "Rau má hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Rau má (Centella asiatica) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 12 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 5.7 – 6.1; năng suất khoảng 6 – 8 tấn khô/ha/năm.",
   "bioCharacteristics": "Thân gầy, rễ mọc thẳng đứng bám sâu xuống đất, có các mấu ở đốt. Có cuống lá dài. Phiến lá hình thận hoặc hình quạt/mắt chim, rìa lá có khía lượn sóng (tai bèo). Hoa rất nhỏ, thường có màu trắng hoặc phớt đỏ, mọc thành tán đơn ở kẽ lá.",
   "usageValue": "Toàn cây trên mặt đất của Rau má được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -24,8 +24,8 @@
       "value": "Toàn cây trên mặt đất"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất phù sa giàu mùn, ẩm vừa"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -121,6 +121,5 @@
     "fresh": "Thân gầy, rễ mọc thẳng đứng bám sâu xuống đất, có các mấu ở đốt. Có cuống lá dài. Phiến lá hình thận hoặc hình quạt/mắt chim, rìa lá có khía lượn sóng (tai bèo). Hoa rất nhỏ, thường có màu trắng hoặc phớt đỏ, mọc thành tán đơn ở kẽ lá.",
     "dry": "Rau má là loại cỏ mọc bò, có rễ ở các mấu. Lá hình mắt chim, rộng 2 - 4 cm, khía tai bèo,  cuống lá dài 2 - 4 cm ở những nhánh mang hoa và 8 - 12 cm ở những nhánh thường. Cụm hoa là một tán đơn ngắn, hình tán đơn, mọc ở nách lá. \nDược liệu khô thường cuộn lại thành khối. Rễ dài 2 - 4 cm, đường kính 1 - 1,5 mm; mặt ngoài màu nâu vàng nhạt hoặc màu vàng xám. Thân dài nhỏ, cong queo, màu vàng nâu, có vân nhăn dọc, trên mấu thường thấy rễ. Phiến lá có nhiều vết nhăn rách, đường kính 1 - 4 cm, màu lục xám, mép có răng thô. Cuống lá dài 3 - 6 cm, cong queo."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

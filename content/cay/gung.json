@@ -27,8 +27,8 @@
       "value": "Củ (thân rễ)"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất phù sa giàu mùn, ẩm vừa"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -153,6 +153,5 @@
     "fresh": "Gừng tươi (sinh khương): Là thân rễ (củ) mọc phình lên, phân nhiều nhánh không đều, dẹt, có nhiều đốt. Vỏ ngoài màu vàng nhạt hoặc nâu vàng, có vân ngang; ruột củ màu vàng tươi, nhiều xơ và có vị cay nồng, thơm hắc. Vị cay. Gừng khô (can khương): Thân rễ (quen gọi là củ) không có hình dạng nhất định, thường phân nhánh, dài 3 - 7 cm, dày 1,5 -2,5 cm. Mặt ngoài màu trắng tro hay vàng nhạt, có vết nhăn dọc. Vết bẻ màu trắng tro hoặc ngà vàng, vân tròn rõ. Mặt cắt ngang có sợi thưa.",
     "dry": "Gừng khô (can khương): Thân rễ (quen gọi là củ) không có hình dạng nhất định, thường phân nhánh, dài 3 - 7 cm, dày 0,5 -1,5 cm. Mặt ngoài màu trắng tro hay vàng nhạt, có vết nhăn dọc. Đỉnh các nhánh có đỉnh sinh trưởng của thân rễ. Vết bẻ màu trắng tro hoặc ngà vàng, có bột, vân tròn rõ. Mặt cắt ngang có sợi thưa."
   },
-  "demandQuantity": "50 kg/tháng mỗi loại",
   "priorityLevel": "hot"
 }

@@ -11,9 +11,9 @@
     "gbif": "2967806"
   },
   "priceRange": "12.000 - 59.000 VNĐ/kg",
-  "shortDesc": "Kim tiền thảo — dược liệu đang được thu mua, thu toàn cây trên mặt đất, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Kim tiền thảo — dược liệu thu toàn cây trên mặt đất, thu hoạch 15 tháng sau trồng.",
   "image": "/images/cay/kim-tien-thao.webp",
-  "description": "Kim tiền thảo hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Kim tiền thảo (Desmodium styracifolium) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 15 tháng sau trồng. Cây hợp đất pha cát ven đồi, tầng canh tác dày, pH 6.8 – 7.2; năng suất khoảng 7 – 9 tấn khô/ha/năm.",
   "bioCharacteristics": "Thân dài khoảng 1m, đường kính khoảng 0,3-0,4cm. Ngọn dẹt, có nhiều khía và phủ lớp lông tơ màu trắng. Mặt trên lá màu xanh lục, mặt dưới phủ lông tơ mềm màu trắng bạc.",
   "usageValue": "Toàn cây trên mặt đất của Kim tiền thảo được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -22,8 +22,8 @@
       "value": "Toàn cây trên mặt đất"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất pha cát ven đồi, tầng canh tác dày"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -119,6 +119,5 @@
     "fresh": "Thân dài khoảng 1m, đường kính khoảng 0,3-0,4cm. Ngọn dẹt, có nhiều khía và phủ lớp lông tơ màu trắng. Mặt trên lá màu xanh lục, mặt dưới phủ lông tơ mềm màu trắng bạc.",
     "dry": "Thân hình trụ, cắt ngắn thành đoạn dài 3 - 5 cm, đường kính khoảng 0,2 - 0,3 cm, phủ đầy lông mềm, ngắn, màu vàng. Chất hơi giòn, mặt bẻ lởm chởm. Lá đường kính 2 - 4 cm, mặt trên màu lục hơi vàng hoặc màu lục xám, nhẵn; mặt dưới hơi trắng, có lông."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

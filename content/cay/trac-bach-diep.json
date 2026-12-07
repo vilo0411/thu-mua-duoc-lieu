@@ -13,9 +13,9 @@
     "gbif": "2684855"
   },
   "priceRange": "11.000 - 62.000 VNĐ/kg",
-  "shortDesc": "Trắc bách diệp — dược liệu đang được thu mua, thu lá, nhu cầu 50 kg/tháng.",
+  "shortDesc": "Trắc bách diệp — dược liệu thu lá, thu hoạch 8 tháng sau trồng.",
   "image": "/images/cay/trac-bach-diep.webp",
-  "description": "Trắc bách diệp hiện nằm trong danh mục dược liệu được bao tiêu thu mua thường xuyên, sản lượng cần tối thiểu 50 kg/tháng. Bà con trồng hoặc thu hái đạt chuẩn có thể kết nối bán hàng ổn định theo giá sàn công bố mỗi tuần.",
+  "description": "Trắc bách diệp (Platycladus orientalis) là dược liệu thu lá, thường thu hoạch 8 tháng sau trồng. Cây hợp đất pha cát ven đồi, tầng canh tác dày, pH 5.6 – 6.0; năng suất khoảng 2 – 10 tấn khô/ha/năm.",
   "bioCharacteristics": "Lá nhỏ hình vảy, mọc đối, xếp lợp lên nhau (như vảy cá) ôm sát vào cành. Lá có màu xanh đậm hoặc xanh tươi, mặt trên và mặt dưới gần giống nhau. Khi vò nát lá tươi sẽ ngửi thấy mùi thơm của tinh dầu nhựa rất đặc trưng.",
   "usageValue": "Lá của Trắc bách diệp được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
@@ -24,8 +24,8 @@
       "value": "Lá"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất pha cát ven đồi, tầng canh tác dày"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -121,6 +121,5 @@
     "fresh": "Lá nhỏ hình vảy, mọc đối, xếp lợp lên nhau (như vảy cá) ôm sát vào cành. Lá có màu xanh đậm hoặc xanh tươi, mặt trên và mặt dưới gần giống nhau. Khi vò nát lá tươi sẽ ngửi thấy mùi thơm của tinh dầu nhựa rất đặc trưng.",
     "dry": "Dược liệu thường phân thành nhiều nhánh, các cành nhỏ dẹt, phẳng. Các lá hình vẩy nhỏ, xếp đối chéo chữ thập, dính sát vào cành, màu xanh lục thẫm hoặc xanh lục hơi vàng. Chất giòn, dễ gãy. Có mùi thơm nhẹ, vị đắng, chát và hơi cay."
   },
-  "demandQuantity": "50 kg/tháng",
   "priorityLevel": "hot"
 }

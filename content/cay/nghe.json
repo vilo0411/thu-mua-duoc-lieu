@@ -27,8 +27,8 @@
       "value": "Củ (thân rễ và rễ củ)"
     },
     {
-      "label": "Nhu cầu thu mua",
-      "value": "50 kg/tháng"
+      "label": "Đất trồng thích hợp",
+      "value": "Đất phù sa giàu mùn, ẩm vừa"
     },
     {
       "label": "Thời gian thu hoạch",
@@ -153,6 +153,5 @@
     "fresh": "Củ nghệ cái (khương hoàng): Củ cái (thân rễ chính) to, chắc, nặng tay, mập mạp, thường phân nhánh thành các củ hình bầu dục hoặc hình thoi, dài 3 - 7 cm, đường kính 1,5 - 4cm. Vỏ ngoài có màu vàng nhạt hoặc xám nâu. Ruột bên trong đặc ruột, có màu vàng cam, vàng nghệ hoặc đỏ cam. Màu sắc càng đậm chứng tỏ hàm lượng hoạt chất Curcumin càng cao. Củ nghệ con (uất kim): Củ thường có hình thoi hoặc hình trứng, kích thước nhỏ hơn củ nghệ cái, dài 3-6cm, đường kính 1,5-3,5cm.  Khi cắt ngang hoặc bẻ đôi, phần thịt bên trong có màu vàng nhạt.",
     "dry": "Củ nghệ cái (khương hoàng): Thân rễ hình trụ, thẳng hoặc hơi cong, đôi khi phân nhánh ngắn dạng chữ Y, dài 2 - 5 cm, đường kính 1 - 3 cm. Mặt ngoài màu xám nâu, nhăn nheo, có những vòng ngang sít nhau, đôi khi còn vết tích của các nhánh và rễ. Mặt cắt ngang thấy rõ 2 vùng vỏ và trụ giữa; trụ giữa chiếm gần 2/3 đường kính. Chất chắc và nặng. Mặt bẻ bóng, có màu vàng cam. Mùi thơm hắc, vị hơi đắng, hơi cay. Củ nghệ con (uất kim): Thân rễ hình trụ, thẳng hoặc hơi cong, đôi khi phân nhánh ngắn dạng chữ Y, dài 2 - 5 cm, đường kính 1 - 3 cm. Mặt ngoài màu xám nâu, nhăn nheo, có những vòng ngang sít nhau, đôi khi còn vết tích của các nhánh và rễ. Mặt cắt ngang thấy rõ 2 vùng vỏ và trụ giữa; trụ giữa chiếm gần 2/3 đường kính. Chất chắc và nặng. Mặt bẻ bóng, có màu vàng cam. Mùi thơm hắc, vị hơi đắng, hơi cay."
   },
-  "demandQuantity": "50 kg/tháng mỗi loại",
   "priorityLevel": "hot"
 }
