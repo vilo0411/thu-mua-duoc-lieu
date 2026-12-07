@@ -13,27 +13,15 @@
     "gbif": "3116861"
   },
   "priceRange": "7.000 - 45.000 VNĐ/kg",
-  "shortDesc": "Sài đất Nam — dược liệu thu toàn cây trên mặt đất, thu hoạch 11 tháng sau trồng.",
+  "shortDesc": "Sài đất Nam — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/sai-dat-nam.webp",
-  "description": "Sài đất Nam (Sphagneticola calendulacea) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 11 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 6.6 – 7.0; năng suất khoảng 5 – 7 tấn khô/ha/năm.",
+  "description": "Sài đất Nam (Sphagneticola calendulacea) là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: những đoạn thân ngắn không đều, mang lông cứng.",
   "bioCharacteristics": "Thân màu xanh, bò sát mặt đất, chiều dài thường từ 20 - 40 cm, chiều dài lá từ 2 cm - 6 cm, chiều rộng từ 0.8 cm - 2.5 cm, thân có nhiều lông trắng. Lá hình bầu dục, thuôn nhọn hai đầu, mọc đối xứng, không có cuống",
   "usageValue": "Toàn cây trên mặt đất của Sài đất Nam được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất phù sa giàu mùn, ẩm vừa"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "11 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "23°C - 33°C"
     }
   ],
   "prices": [

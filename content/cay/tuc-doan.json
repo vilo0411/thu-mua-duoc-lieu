@@ -12,27 +12,15 @@
     "gbif": "4103236"
   },
   "priceRange": "9.000 - 65.000 VNĐ/kg",
-  "shortDesc": "Tục đoạn — dược liệu thu toàn cây trên mặt đất, thu hoạch 8 tháng sau trồng.",
+  "shortDesc": "Tục đoạn — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/tuc-doan.webp",
-  "description": "Tục đoạn (Dipsacus asper) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 8 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 5.1 – 6.4; năng suất khoảng 6 – 8 tấn khô/ha/năm.",
+  "description": "Tục đoạn (Dipsacus asper) là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: rễ hình trụ, hơi cong queo, đầu trên to, đầu dưới thuôn nhỏ dần, dài 8 - 20 cm, đường kính 0,4 - 1 cm.",
   "bioCharacteristics": "Rễ có hình trụ hoặc hơi uốn cong. Phần đầu trên phình to, phía dưới thuôn nhỏ dần, chiều dài rễ thường dao động từ 8 cm đến 20 cm; đường kính phần củ to nhất khoảng từ 0,4 cm đến 1 cm. Vỏ ngoài có nhiều nếp nhăn, nhiều rãnh dọc và các lỗ bì nhỏ nằm ngang. Rễ khá dẻo dai và chắc chắn khi còn tươi.",
   "usageValue": "Toàn cây trên mặt đất của Tục đoạn được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "8 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "20°C - 34°C"
     }
   ],
   "prices": [

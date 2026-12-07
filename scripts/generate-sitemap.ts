@@ -6,10 +6,11 @@
  * cần cho từng môi trường deploy). Chỉ sinh combo cây × vùng CÓ THỰC — dựa trên
  * mảng regions của từng cây (PRD §11.2).
  */
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
+import { readFileSync, readdirSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { collectRoutes } from "./lib/routes";
+import { isHubIndexable } from "../src/lib/data/indexPolicy";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const CONTENT = join(ROOT, "content");
@@ -56,7 +57,18 @@ function urlset(paths: string[]): string {
 }
 
 const moneyPaths = routes.money;
-const wikiPaths = routes.wiki;
+// Hub bị noindex (src/lib/data/indexPolicy.ts) không đưa vào sitemap: sitemap chỉ
+// nên chứa URL muốn Google index, lệch nhau thì Search Console báo lỗi.
+// Nhận diện hub theo content/wiki-hub (không theo dáng URL: bài wiki
+// "ky-thuat-trong-cay-duoc-lieu" trùng tiền tố nhưng không phải hub).
+const noindexHubPaths = new Set(
+  readdirSync(join(CONTENT, "wiki-hub"))
+    .filter((f) => f.endsWith(".json"))
+    .map((f) => JSON.parse(readFileSync(join(CONTENT, "wiki-hub", f), "utf8")).herbSlug as string)
+    .filter((slug) => !isHubIndexable(slug))
+    .map((slug) => `/kien-thuc/ky-thuat-trong-${slug}`),
+);
+const wikiPaths = routes.wiki.filter((p) => !noindexHubPaths.has(p));
 const staticPaths = routes.static;
 
 if (!existsSync(DIST)) mkdirSync(DIST, { recursive: true });

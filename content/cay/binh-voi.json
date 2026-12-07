@@ -12,27 +12,15 @@
     "gbif": "5592764"
   },
   "priceRange": "11.000 - 62.000 VNĐ/kg",
-  "shortDesc": "Bình vôi — dược liệu thu vỏ, thu hoạch 9 tháng sau trồng.",
+  "shortDesc": "Bình vôi — dược liệu thu vỏ.",
   "image": "/images/cay/binh-voi.webp",
-  "description": "Bình vôi (Stephania rotunda) là dược liệu thu vỏ, thường thu hoạch 9 tháng sau trồng. Cây hợp đất đồi feralit thoát nước nhanh, pH 6.7 – 7.1; năng suất khoảng 3 – 9 tấn khô/ha/năm.",
+  "description": "Bình vôi (Stephania rotunda) là dược liệu thu vỏ. Hàng khô nhận biết qua đặc điểm: phần gốc thân phát triển thành củ to, có củ rất to, hình dáng thay đổi tuỳ theo nơi củ phát triển.",
   "bioCharacteristics": "Có hình cầu hoặc bầu dục, nặng tới vài chục kg. Vỏ ngoài xù xì, màu nâu sẫm, khi cắt ngang ruột có màu trắng ngà hoặc vàng nhạt, thịt củ rất đắng và có mùi thơm nhẹ.",
   "usageValue": "Vỏ của Bình vôi được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Vỏ"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất đồi feralit thoát nước nhanh"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "9 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "21°C - 31°C"
     }
   ],
   "prices": [

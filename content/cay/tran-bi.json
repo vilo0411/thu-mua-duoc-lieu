@@ -13,27 +13,15 @@
     "gbif": "3190172"
   },
   "priceRange": "13.000 - 77.000 VNĐ/kg",
-  "shortDesc": "Trần bì — dược liệu thu vỏ, thu hoạch 12 tháng sau trồng.",
+  "shortDesc": "Trần bì — dược liệu thu vỏ.",
   "image": "/images/cay/tran-bi.webp",
-  "description": "Trần bì (Citrus reticulata) là dược liệu thu vỏ, thường thu hoạch 12 tháng sau trồng. Cây hợp đất đồi feralit thoát nước nhanh, pH 5.8 – 6.2; năng suất khoảng 4 – 4 tấn khô/ha/năm.",
+  "description": "Trần bì (Citrus reticulata) là dược liệu thu vỏ. Hàng khô nhận biết qua đặc điểm: vỏ cuốn lại hoặc quăn, dày 0,1 – 0,15 cm, có mảnh còn vết tích của cuống quả.",
   "bioCharacteristics": "Trần bì tươi (vỏ quýt tươi) là lớp vỏ ngoài của quả quýt chín, dày 0,1 - 0,2 cm. Mặt ngoài có màu xanh bóng hoặc vàng ươm (tùy độ chín của quýt). Mặt trong xốp, màu trắng ngà hoặc vàng nhạt.",
   "usageValue": "Vỏ của Trần bì được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Vỏ"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất đồi feralit thoát nước nhanh"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "12 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "20°C - 32°C"
     }
   ],
   "prices": [

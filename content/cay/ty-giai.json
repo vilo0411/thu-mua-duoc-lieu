@@ -6,27 +6,15 @@
   "otherNames": [],
   "group": "hoa-la",
   "priceRange": "11.000 - 70.000 VNĐ/kg",
-  "shortDesc": "Tỳ giải — dược liệu thu toàn cây trên mặt đất, thu hoạch 7 tháng sau trồng.",
+  "shortDesc": "Tỳ giải — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/ty-giai.webp",
-  "description": "Tỳ giải () là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 7 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 6.2 – 7.5; năng suất khoảng 7 – 7 tấn khô/ha/năm.",
+  "description": "Tỳ giải () là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: phiến vát không đều, cạnh không đều, kích thước thay đổi, dày 2 - 5 mm.",
   "bioCharacteristics": "Rễ củ phình to, không đều nhau, bề mặt củ thô ráp và thường có nhiều rễ con. Vỏ ngoài có màu vàng nâu hoặc nâu sẫm, phần thịt củ bên trong có màu trắng ngà hoặc vàng nhạt. Củ nặng tay, khá cứng và đặc dù ở trạng thái tươi.",
   "usageValue": "Toàn cây trên mặt đất của Tỳ giải được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất phù sa giàu mùn, ẩm vừa"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "7 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "23°C - 35°C"
     }
   ],
   "prices": [

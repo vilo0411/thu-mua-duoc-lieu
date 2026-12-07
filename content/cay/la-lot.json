@@ -13,27 +13,15 @@
     "gbif": "4188761"
   },
   "priceRange": "8.000 - 50.000 VNĐ/kg",
-  "shortDesc": "Lá lốt — dược liệu thu lá, thu hoạch 10 tháng sau trồng.",
+  "shortDesc": "Lá lốt — dược liệu thu lá.",
   "image": "/images/cay/la-lot.webp",
-  "description": "Lá lốt (Piper lolot) là dược liệu thu lá, thường thu hoạch 10 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 5.7 – 6.1; năng suất khoảng 6 – 6 tấn khô/ha/năm.",
+  "description": "Lá lốt (Piper lolot) là dược liệu thu lá. Hàng khô nhận biết qua đặc điểm: đoạn ngọn cành dài 20 – 30 cm.",
   "bioCharacteristics": "Đoạn ngọn cành có lá rộng khoảng 5-12 cm, dài khoảng 6-13 cm. Cả hai mặt lá đều có độ láng bóng tự nhiên, sờ vào thấy mềm.",
   "usageValue": "Lá của Lá lốt được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Lá"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất phù sa giàu mùn, ẩm vừa"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "10 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "22°C - 34°C"
     }
   ],
   "prices": [

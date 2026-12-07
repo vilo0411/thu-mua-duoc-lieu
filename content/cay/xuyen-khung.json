@@ -12,27 +12,15 @@
     "gbif": "3639592"
   },
   "priceRange": "9.000 - 53.000 VNĐ/kg",
-  "shortDesc": "Xuyên khung — dược liệu thu toàn cây trên mặt đất, thu hoạch 7 tháng sau trồng.",
+  "shortDesc": "Xuyên khung — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/xuyen-khung.webp",
-  "description": "Xuyên khung (Ligusticum chuanxiong) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 7 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 6.6 – 7.0; năng suất khoảng 5 – 7 tấn khô/ha/năm.",
+  "description": "Xuyên khung (Ligusticum chuanxiong) là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: thân rễ (quen gọi là củ) có hình khối méo mó, nhiều dạng, đường kính 2 - 5 cm, có nhiều u không đều nổi lên.",
   "bioCharacteristics": "Thân rễ có hình dạng khối méo mó, bất định, chia thùy hoặc có nhiều u cục không đều giống u bướu. Trên củ có các vết tích của rễ con.  Đường kính củ dao động từ 2 - 6 cm..Thể chất củ cứng chắc.",
   "usageValue": "Toàn cây trên mặt đất của Xuyên khung được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "7 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "23°C - 33°C"
     }
   ],
   "prices": [

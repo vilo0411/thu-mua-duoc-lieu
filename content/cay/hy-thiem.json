@@ -13,27 +13,15 @@
     "gbif": "3125901"
   },
   "priceRange": "10.000 - 64.000 VNĐ/kg",
-  "shortDesc": "Hy thiêm — dược liệu thu toàn cây trên mặt đất, thu hoạch 15 tháng sau trồng.",
+  "shortDesc": "Hy thiêm — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/hy-thiem.webp",
-  "description": "Hy thiêm (Sigesbeckia orientalis) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 15 tháng sau trồng. Cây hợp đất pha cát ven đồi, tầng canh tác dày, pH 6.6 – 7.0; năng suất khoảng 5 – 5 tấn khô/ha/năm.",
+  "description": "Hy thiêm (Sigesbeckia orientalis) là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: thân rỗng ở giữa, đường kính 0,2 - 0,5 cm.",
   "bioCharacteristics": "Thân cao 0.3 - 1m, đường kính 0,3-0,6 cm, nổi bật với thân rỗng có nhiều rãnh và lông, lá hình quả trám mọc đối xứng.",
   "usageValue": "Toàn cây trên mặt đất của Hy thiêm được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất pha cát ven đồi, tầng canh tác dày"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "15 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "21°C - 33°C"
     }
   ],
   "prices": [

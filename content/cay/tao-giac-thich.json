@@ -12,27 +12,15 @@
     "gbif": "2959479"
   },
   "priceRange": "11.000 - 63.000 VNĐ/kg",
-  "shortDesc": "Tạo giác thích — dược liệu thu thân, cành, thu hoạch 6 tháng sau trồng.",
+  "shortDesc": "Tạo giác thích — dược liệu thu thân, cành.",
   "image": "/images/cay/tao-giac-thich.webp",
-  "description": "Tạo giác thích (Gleditsia australis) là dược liệu thu thân, cành, thường thu hoạch 6 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 5.8 – 6.2; năng suất khoảng 4 – 8 tấn khô/ha/năm.",
+  "description": "Tạo giác thích (Gleditsia australis) là dược liệu thu thân, cành. Hàng khô nhận biết qua đặc điểm: gai phân nhánh, các gai chính to hơn và thường mang 1 đến 2 nhánh gai nhỏ.",
   "bioCharacteristics": "Tạo giác thích (gai cây bồ kết)  Gai thường mọc phân nhánh trên thân, các gai chính to dài và có thể mang 1-2 nhánh nhỏ. Gai chính hình nón dài, kích thước từ 3 cm đến 15 cm, đường kính 0,3 cm đến 1 cm. Mặt ngoài có màu nâu hoặc nâu tía.",
   "usageValue": "Thân, cành của Tạo giác thích được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Thân, cành"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "6 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "20°C - 32°C"
     }
   ],
   "prices": [

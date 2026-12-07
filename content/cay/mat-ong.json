@@ -12,19 +12,15 @@
     "gbif": "1341979"
   },
   "priceRange": "18.000 - 83.000 VNĐ/kg",
-  "shortDesc": "Mật ong — dược liệu thu mật ong nguyên chất, thu hoạch thu gom và sơ chế quanh năm.",
+  "shortDesc": "Mật ong — dược liệu thu mật ong nguyên chất.",
   "image": "/images/cay/mat-ong.webp",
-  "description": "Mật ong (Apis cerana) là dược liệu thu mật ong nguyên chất, thường thu hoạch thu gom và sơ chế quanh năm. Cây hợp không áp dụng (khoáng vật/động vật), pH Không áp dụng; năng suất khoảng Phụ thuộc nguồn khai thác tự nhiên.",
+  "description": "Mật ong (Apis cerana) là dược liệu thu mật ong nguyên chất.",
   "bioCharacteristics": "Chất lỏng đặc sánh, hơi trong và dính nhớt, có màu trắng đến màu vàng nhạt hoặc vàng cam đến nâu hơi vàng. Khi để lâu hoặc để lạnh sẽ có những tinh thể dạng hạt dần dần tách ra. Mùi thơm, vị rất ngọt.",
   "usageValue": "Mật ong nguyên chất của Mật ong được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Mật ong nguyên chất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Không áp dụng (khoáng vật/động vật)"
     },
     {
       "label": "Nguồn gốc",

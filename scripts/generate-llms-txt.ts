@@ -8,6 +8,7 @@
 import { readFileSync, readdirSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { isHubIndexable } from "../src/lib/data/indexPolicy";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const CONTENT = join(ROOT, "content");
@@ -37,7 +38,7 @@ const link = (name: string, path: string, desc: string) =>
   `- [${name}](${ORIGIN}${path})${desc ? `: ${oneLine(desc)}` : ""}`;
 
 const herbs = readDir("cay").sort((a, b) => String(a.name).localeCompare(String(b.name), "vi"));
-const hubs = readDir("wiki-hub").sort((a, b) =>
+const hubs = readDir("wiki-hub").filter((h) => isHubIndexable(String(h.herbSlug))).sort((a, b) =>
   String(a.herbName).localeCompare(String(b.herbName), "vi"),
 );
 const articles = readDir("wiki");

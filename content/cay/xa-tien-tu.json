@@ -13,27 +13,15 @@
     "gbif": "3189775"
   },
   "priceRange": "9.000 - 53.000 VNĐ/kg",
-  "shortDesc": "Xa tiền tử — dược liệu thu hạt, quả chín, thu hoạch 7 tháng sau trồng.",
+  "shortDesc": "Xa tiền tử — dược liệu thu hạt, quả chín.",
   "image": "/images/cay/xa-tien-tu.webp",
-  "description": "Xa tiền tử (Plantago asiatica) là dược liệu thu hạt, quả chín, thường thu hoạch 7 tháng sau trồng. Cây hợp đất đồi feralit thoát nước nhanh, pH 6.0 – 7.3; năng suất khoảng 5 – 11 tấn khô/ha/năm.",
+  "description": "Xa tiền tử (Plantago asiatica) là dược liệu thu hạt, quả chín. Hàng khô nhận biết qua đặc điểm: hạt rất nhỏ, hình bầu dục, hơi dẹt, dài rộng khoảng 1 mm.",
   "bioCharacteristics": "Hạt có hình bầu dục dẹt hoặc hơi giống hình trứng không đều. Hạt rất nhỏ, chiều dài chỉ khoảng 1 đến 1,5mm. Mặt ngoài hạt có màu nâu đen",
   "usageValue": "Hạt, quả chín của Xa tiền tử được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Hạt, quả chín"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất đồi feralit thoát nước nhanh"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "7 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "23°C - 33°C"
     }
   ],
   "prices": [

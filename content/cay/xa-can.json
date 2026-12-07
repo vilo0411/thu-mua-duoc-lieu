@@ -11,27 +11,15 @@
     "gbif": "2748796"
   },
   "priceRange": "11.000 - 67.000 VNĐ/kg",
-  "shortDesc": "Xạ can — dược liệu thu toàn cây trên mặt đất, thu hoạch 12 tháng sau trồng.",
+  "shortDesc": "Xạ can — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/xa-can.webp",
-  "description": "Xạ can (Belamcanda chinensis) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 12 tháng sau trồng. Cây hợp đất pha cát ven đồi, tầng canh tác dày, pH 5.5 – 6.8; năng suất khoảng 4 – 4 tấn khô/ha/năm.",
+  "description": "Xạ can (Belamcanda chinensis) là dược liệu thu toàn cây trên mặt đất.",
   "bioCharacteristics": "Xạ can tươi (còn gọi là cây rẻ quạt) có bộ lá hình mác mọc thẳng đứng xếp thành hai dãy xòe như chiếc quạt. Lá màu xanh tươi, Mỗi lá dài khoảng 20 - 40 cm và rộng 1.5 - 2 cm, thân rễ mọc bò dưới đất dài 1,5 - 5,5 cm, rộng 1,5 - 2,5 cm, dày 0,3 - 1 cm. Phần rễ tươi có mùi thơm hắc nhẹ.",
   "usageValue": "Toàn cây trên mặt đất của Xạ can được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất pha cát ven đồi, tầng canh tác dày"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "12 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "20°C - 32°C"
     }
   ],
   "prices": [

@@ -12,27 +12,15 @@
     "gbif": "3038331"
   },
   "priceRange": "12.000 - 63.000 VNĐ/kg",
-  "shortDesc": "Ngũ gia bì chân chim — dược liệu thu vỏ, thu hoạch 15 tháng sau trồng.",
+  "shortDesc": "Ngũ gia bì chân chim — dược liệu thu vỏ.",
   "image": "/images/cay/ngu-gia-bi-chan-chim.webp",
-  "description": "Ngũ gia bì chân chim (Schefflera heptaphylla) là dược liệu thu vỏ, thường thu hoạch 15 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 6.5 – 7.8; năng suất khoảng 7 – 7 tấn khô/ha/năm.",
+  "description": "Ngũ gia bì chân chim (Schefflera heptaphylla) là dược liệu thu vỏ. Hàng khô nhận biết qua đặc điểm: mảnh vỏ hơi cong kiểu hình máng, dài 20 - 50 cm, rộng 3 - 10 cm, dày khoảng 0,3 - 1 cm.",
   "bioCharacteristics": "Vỏ tươi ngũ gia bì có bề mặt ngoài màu xám nâu nhạt, vỏ mỏng, mềm và có nhiều nứt dọc, đôi khi có các nốt sần sùi (lỗ vỏ) hoặc đốm màu nâu nhạt, dài 25 - 60 cm, rộng 4 - 12 cm, dày khoảng 0,4 - 1,2 cm. Lớp ngoài cùng mỏng, bên trong mặt bẻ lởm chởm, có thể thấy các hạt tinh thể nhỏ lấp lánh và các sợi mô cứng.",
   "usageValue": "Vỏ của Ngũ gia bì chân chim được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Vỏ"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất phù sa giàu mùn, ẩm vừa"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "15 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "23°C - 35°C"
     }
   ],
   "prices": [

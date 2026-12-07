@@ -11,27 +11,15 @@
     "gbif": "2916128"
   },
   "priceRange": "8.000 - 47.000 VNĐ/kg",
-  "shortDesc": "Bạch hoa xà thiệt thảo — dược liệu thu hoa, thu hoạch 15 tháng sau trồng.",
+  "shortDesc": "Bạch hoa xà thiệt thảo — dược liệu thu hoa.",
   "image": "/images/cay/bach-hoa-xa-thiet-thao.webp",
-  "description": "Bạch hoa xà thiệt thảo (Hedyotis diffusa) là dược liệu thu hoa, thường thu hoạch 15 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 6.4 – 7.7; năng suất khoảng 3 – 9 tấn khô/ha/năm.",
+  "description": "Bạch hoa xà thiệt thảo (Hedyotis diffusa) là dược liệu thu hoa. Hàng khô nhận biết qua đặc điểm: loài cỏ nhỏ.",
   "bioCharacteristics": "Thân non vuông có 4 cạnh, lá tươi có chiều dài khoảng 1,5 - 3,5cm nhưng chiều ngang rất hẹp, chỉ từ 1 - 3mm.",
   "usageValue": "Hoa của Bạch hoa xà thiệt thảo được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Hoa"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "15 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "21°C - 31°C"
     }
   ],
   "prices": [

@@ -12,27 +12,15 @@
     "gbif": "3830295"
   },
   "priceRange": "12.000 - 76.000 VNĐ/kg",
-  "shortDesc": "Dây đau xương — dược liệu thu thân, cành, thu hoạch 15 tháng sau trồng.",
+  "shortDesc": "Dây đau xương — dược liệu thu thân, cành.",
   "image": "/images/cay/day-dau-xuong.webp",
-  "description": "Dây đau xương (Tinospora sinensis) là dược liệu thu thân, cành, thường thu hoạch 15 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 6.3 – 7.6; năng suất khoảng 5 – 7 tấn khô/ha/năm.",
+  "description": "Dây đau xương (Tinospora sinensis) là dược liệu thu thân, cành. Hàng khô nhận biết qua đặc điểm: thường thái vát thành phiến dày.",
   "bioCharacteristics": "Thuộc dạng thân leo, dài khoảng 7-8m. Thân non có màu xanh và phủ nhiều lông, khi già chuyển sang màu xám, lớp vỏ có nhiều nốt sần",
   "usageValue": "Thân, cành của Dây đau xương được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Thân, cành"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất phù sa giàu mùn, ẩm vừa"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "15 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "23°C - 33°C"
     }
   ],
   "prices": [

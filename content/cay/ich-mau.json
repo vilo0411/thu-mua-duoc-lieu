@@ -13,27 +13,15 @@
     "gbif": "6410563"
   },
   "priceRange": "12.000 - 74.000 VNĐ/kg",
-  "shortDesc": "Ích mẫu — dược liệu thu toàn cây trên mặt đất, thu hoạch 10 tháng sau trồng.",
+  "shortDesc": "Ích mẫu — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/ich-mau.webp",
-  "description": "Ích mẫu (Leonurus japonicus) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 10 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 5.8 – 6.2; năng suất khoảng 4 – 4 tấn khô/ha/năm.",
+  "description": "Ích mẫu (Leonurus japonicus) là dược liệu thu toàn cây trên mặt đất.",
   "bioCharacteristics": "Thân vuông, dài 0,6-1 m, đường kính 0,3-1,2cm, hoa mọc vòng. Thân hình vuông đặc trưng, bên ngoài có phủ một lớp lông nhỏ, mịn. Hoa nhỏ, thường có màu trắng hồng hoặc tím hồng.",
   "usageValue": "Toàn cây trên mặt đất của Ích mẫu được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "10 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "20°C - 32°C"
     }
   ],
   "prices": [

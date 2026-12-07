@@ -13,27 +13,15 @@
     "gbif": "3172622"
   },
   "priceRange": "12.000 - 74.000 VNĐ/kg",
-  "shortDesc": "Vừng đen — dược liệu thu toàn cây trên mặt đất, thu hoạch 10 tháng sau trồng.",
+  "shortDesc": "Vừng đen — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/vung-den.webp",
-  "description": "Vừng đen (Sesamum indicum) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 10 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 5.2 – 6.5; năng suất khoảng 4 – 10 tấn khô/ha/năm.",
+  "description": "Vừng đen (Sesamum indicum) là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: hạt dẹt, hình trứng dài, 1 đầu nhọn, 1 đầu tròn, dài chừng 3 mm (có khi tới 5 mm), rộng 2 mm.",
   "bioCharacteristics": "Vừng đen tươi (mè đen) là hạt nhỏ, mẩy, dẹt, kích thước đều nhau, vỏ ngoài có màu đen tuyền hoặc đen sẫm và bóng. Khi cắn đôi hạt hoặc dùng móng tay bấm nhẹ, bên trong nhân hạt có màu trắng sữa hoặc trắng ngà, không bị lép và chứa nhiều tinh dầu. Mùi thơm nhẹ.",
   "usageValue": "Toàn cây trên mặt đất của Vừng đen được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất phù sa giàu mùn, ẩm vừa"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "10 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "22°C - 32°C"
     }
   ],
   "prices": [

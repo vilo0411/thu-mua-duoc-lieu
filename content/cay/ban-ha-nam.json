@@ -14,27 +14,15 @@
     "gbif": "2869559"
   },
   "priceRange": "19.000 - 90.000 VNĐ/kg",
-  "shortDesc": "Bán hạ nam — dược liệu thu củ, thân rễ, thu hoạch 14 tháng sau trồng.",
+  "shortDesc": "Bán hạ nam — dược liệu thu củ, thân rễ.",
   "image": "/images/cay/ban-ha-nam.webp",
-  "description": "Bán hạ nam (Typhonium trilobatum) là dược liệu thu củ, thân rễ, thường thu hoạch 14 tháng sau trồng. Cây hợp đất đồi feralit thoát nước nhanh, pH 5.1 – 6.4; năng suất khoảng 6 – 8 tấn khô/ha/năm.",
+  "description": "Bán hạ nam (Typhonium trilobatum) là dược liệu thu củ, thân rễ. Hàng khô nhận biết qua đặc điểm: phiến có hình nón, hình trứng, hình bầu dục dài, đường kính thường là 0,5 cm đến 3 cm, ít khi đến 4 cm.",
   "bioCharacteristics": "Củ có dạng hình cầu, đường kính từ 1 đến 2 cm. Vỏ ngoài mỏng, màu vàng nhạt hoặc trắng ngà. Bên trong đặc, màu trắng đục, chứa nhiều nhớt và tinh bột.",
   "usageValue": "Củ, thân rễ của Bán hạ nam được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Củ, thân rễ"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất đồi feralit thoát nước nhanh"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "14 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "20°C - 34°C"
     }
   ],
   "prices": [

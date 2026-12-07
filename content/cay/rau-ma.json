@@ -13,27 +13,15 @@
     "gbif": "3034128"
   },
   "priceRange": "7.000 - 55.000 VNĐ/kg",
-  "shortDesc": "Rau má — dược liệu thu toàn cây trên mặt đất, thu hoạch 12 tháng sau trồng.",
+  "shortDesc": "Rau má — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/rau-ma.webp",
-  "description": "Rau má (Centella asiatica) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 12 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 5.7 – 6.1; năng suất khoảng 6 – 8 tấn khô/ha/năm.",
+  "description": "Rau má (Centella asiatica) là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: rau má là loại cỏ mọc bò, có rễ ở các mấu.",
   "bioCharacteristics": "Thân gầy, rễ mọc thẳng đứng bám sâu xuống đất, có các mấu ở đốt. Có cuống lá dài. Phiến lá hình thận hoặc hình quạt/mắt chim, rìa lá có khía lượn sóng (tai bèo). Hoa rất nhỏ, thường có màu trắng hoặc phớt đỏ, mọc thành tán đơn ở kẽ lá.",
   "usageValue": "Toàn cây trên mặt đất của Rau má được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất phù sa giàu mùn, ẩm vừa"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "12 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "20°C - 34°C"
     }
   ],
   "prices": [

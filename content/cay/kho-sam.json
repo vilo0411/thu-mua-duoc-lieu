@@ -12,27 +12,15 @@
     "gbif": "3060156"
   },
   "priceRange": "18.000 - 82.000 VNĐ/kg",
-  "shortDesc": "Khổ sâm — dược liệu thu củ, rễ, thu hoạch 11 tháng sau trồng.",
+  "shortDesc": "Khổ sâm — dược liệu thu củ, rễ.",
   "image": "/images/cay/kho-sam.webp",
-  "description": "Khổ sâm (Croton tonkinensis) là dược liệu thu củ, rễ, thường thu hoạch 11 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 6.7 – 7.1; năng suất khoảng 3 – 11 tấn khô/ha/năm.",
+  "description": "Khổ sâm (Croton tonkinensis) là dược liệu thu củ, rễ.",
   "bioCharacteristics": "Cây nhỏ, chiều cao từ 0.7 – 1.5 mét, cành non thường mảnh và có phủ lông. Lá màu xám lục, mặt dưới có rất nhiều lông tơ mịn màu trắng bạc.",
   "usageValue": "Củ, rễ của Khổ sâm được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Củ, rễ"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất phù sa giàu mùn, ẩm vừa"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "11 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "23°C - 31°C"
     }
   ],
   "prices": [

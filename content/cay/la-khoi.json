@@ -12,27 +12,15 @@
     "gbif": "7330958"
   },
   "priceRange": "11.000 - 65.000 VNĐ/kg",
-  "shortDesc": "Lá khôi — dược liệu thu lá, thu hoạch 14 tháng sau trồng.",
+  "shortDesc": "Lá khôi — dược liệu thu lá.",
   "image": "/images/cay/la-khoi.webp",
-  "description": "Lá khôi (Ardisia silvestris) là dược liệu thu lá, thường thu hoạch 14 tháng sau trồng. Cây hợp đất pha cát ven đồi, tầng canh tác dày, pH 5.4 – 6.7; năng suất khoảng 6 – 10 tấn khô/ha/năm.",
+  "description": "Lá khôi (Ardisia silvestris) là dược liệu thu lá.",
   "bioCharacteristics": "Lá dài khoảng 25 - 40cm và chiều rộng từ 8 - 12cm. Lá hình bầu dục hoặc thon dài, mép lá có nhiều đường răng cưa nông.",
   "usageValue": "Lá của Lá khôi được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Lá"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất pha cát ven đồi, tầng canh tác dày"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "14 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "22°C - 34°C"
     }
   ],
   "prices": [

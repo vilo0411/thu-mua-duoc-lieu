@@ -15,27 +15,15 @@
     "gbif": "2984359"
   },
   "priceRange": "16.000 - 81.000 VNĐ/kg",
-  "shortDesc": "Củ gai — dược liệu thu củ, thân rễ, thu hoạch 9 tháng sau trồng.",
+  "shortDesc": "Củ gai — dược liệu thu củ, thân rễ.",
   "image": "/images/cay/cu-gai.webp",
-  "description": "Củ gai (Boehmeria nivea) là dược liệu thu củ, thân rễ, thường thu hoạch 9 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 6.0 – 7.3; năng suất khoảng 5 – 5 tấn khô/ha/năm.",
+  "description": "Củ gai (Boehmeria nivea) là dược liệu thu củ, thân rễ. Hàng khô nhận biết qua đặc điểm: rễ hình trụ, hơi cong queo, dài 8 - 25 cm, đường kính 0,8 - 2 cm.",
   "bioCharacteristics": "Rễ có hình trụ hoặc hình thoi, hơi cong. Chiều dài dao động từ 9cm - 27cm và đường kính từ 1cm - 4cm. Vỏ củ có màu nâu sẫm.  Lõi củ thường có màu trắng hoặc vàng nhạt, vị hơi nhạt và khi nhai sẽ thấy cảm giác dính vào răng.",
   "usageValue": "Củ, thân rễ của Củ gai được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Củ, thân rễ"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất phù sa giàu mùn, ẩm vừa"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "9 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "21°C - 33°C"
     }
   ],
   "prices": [

@@ -13,27 +13,15 @@
     "gbif": "3085168"
   },
   "priceRange": "16.000 - 81.000 VNĐ/kg",
-  "shortDesc": "Cỏ xước — dược liệu thu rễ, thu hoạch 10 tháng sau trồng.",
+  "shortDesc": "Cỏ xước — dược liệu thu rễ.",
   "image": "/images/cay/co-xuoc.webp",
-  "description": "Cỏ xước (Achyranthes aspera) là dược liệu thu rễ, thường thu hoạch 10 tháng sau trồng. Cây hợp đất đồi feralit thoát nước nhanh, pH 5.1 – 6.4; năng suất khoảng 6 – 4 tấn khô/ha/năm.",
+  "description": "Cỏ xước (Achyranthes aspera) là dược liệu thu rễ. Hàng khô nhận biết qua đặc điểm: rễ nhỏ cong queo, bé dần từ cổ rễ tới chóp rễ, dài 10 - 15 cm, đường kính 0,2 - 0,5 cm.",
   "bioCharacteristics": "Rễ nhỏ cong queo, bé dần từ cổ rễ tới chóp rễ, dài 10 - 15 cm, đường kính 0,2 - 0,5 cm. Mặt ngoài màu nâu nhạt, nhẵn, đôi khi hơi nhăn. Mặt cắt ngang màu nâu nhạt hơn.",
   "usageValue": "Rễ của Cỏ xước được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Rễ"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất đồi feralit thoát nước nhanh"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "10 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "20°C - 34°C"
     }
   ],
   "prices": [

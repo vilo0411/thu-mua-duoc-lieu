@@ -13,27 +13,15 @@
     "gbif": "7293745"
   },
   "priceRange": "13.000 - 78.000 VNĐ/kg",
-  "shortDesc": "Chè dây — dược liệu thu thân, cành, thu hoạch 9 tháng sau trồng.",
+  "shortDesc": "Chè dây — dược liệu thu thân, cành.",
   "image": "/images/cay/che-day.webp",
-  "description": "Chè dây (Ampelopsis cantoniensis) là dược liệu thu thân, cành, thường thu hoạch 9 tháng sau trồng. Cây hợp đất pha cát ven đồi, tầng canh tác dày, pH 6.7 – 7.1; năng suất khoảng 3 – 11 tấn khô/ha/năm.",
+  "description": "Chè dây (Ampelopsis cantoniensis) là dược liệu thu thân, cành.",
   "bioCharacteristics": "Lá kép, màu tía, dài 3-8 cm. Mặt trên lá xanh thẫm, nhẵn bóng, dài 4-13 cm; mặt dưới có màu xanh nhạt. Lá non có màu hơi đỏ, khi già chuyển hẳn sang màu xanh, lá thường được phủ một lớp phấn trắng.",
   "usageValue": "Thân, cành của Chè dây được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Thân, cành"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất pha cát ven đồi, tầng canh tác dày"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "9 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "23°C - 31°C"
     }
   ],
   "prices": [

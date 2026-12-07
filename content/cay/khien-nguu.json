@@ -8,27 +8,15 @@
   ],
   "group": "hoa-la",
   "priceRange": "11.000 - 53.000 VNĐ/kg",
-  "shortDesc": "Khiên ngưu — dược liệu thu toàn cây trên mặt đất, thu hoạch 13 tháng sau trồng.",
+  "shortDesc": "Khiên ngưu — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/khien-nguu.webp",
-  "description": "Khiên ngưu () là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 13 tháng sau trồng. Cây hợp đất pha cát ven đồi, tầng canh tác dày, pH 6.0 – 7.3; năng suất khoảng 5 – 9 tấn khô/ha/năm.",
+  "description": "Khiên ngưu () là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: hạt gần giống một phần năm khối cầu.",
   "bioCharacteristics": "Hình dáng gần giống khối cầu, kích thước nhỏ dài. Hạt có mặt lưng lồi (có rãnh dọc nông), mặt bụng thuôn phẳng. Vỏ hạt tươi rất cứng, nhẵn, màu trắng ngà (bạch sửu) hoặc đen/nâu đen",
   "usageValue": "Toàn cây trên mặt đất của Khiên ngưu được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất pha cát ven đồi, tầng canh tác dày"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "13 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "21°C - 33°C"
     }
   ],
   "prices": [

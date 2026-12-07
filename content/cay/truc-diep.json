@@ -12,27 +12,15 @@
     "gbif": "4129475"
   },
   "priceRange": "10.000 - 51.000 VNĐ/kg",
-  "shortDesc": "Trúc diệp — dược liệu thu lá, thu hoạch 11 tháng sau trồng.",
+  "shortDesc": "Trúc diệp — dược liệu thu lá.",
   "image": "/images/cay/truc-diep.webp",
-  "description": "Trúc diệp (Lophatherum gracile) là dược liệu thu lá, thường thu hoạch 11 tháng sau trồng. Cây hợp đất đồi feralit thoát nước nhanh, pH 6.1 – 7.4; năng suất khoảng 3 – 7 tấn khô/ha/năm.",
+  "description": "Trúc diệp (Lophatherum gracile) là dược liệu thu lá. Hàng khô nhận biết qua đặc điểm: có màu xanh xám, xanh lục nhạt hoặc vàng úa.",
   "bioCharacteristics": "Trúc diệp tươi lá mềm, mọc so le, phiến lá thuôn dài hình mũi mác, chóp lá nhọn.  Mặt trên màu lục sẫm, mặt dưới nhạt hơn. Khi vò nát có mùi thơm nhẹ, vị hơi đắng hoặc ngọt nhạt.",
   "usageValue": "Lá của Trúc diệp được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Lá"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất đồi feralit thoát nước nhanh"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "11 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "23°C - 31°C"
     }
   ],
   "prices": [

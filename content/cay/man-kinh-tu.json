@@ -13,27 +13,15 @@
     "gbif": "2925561"
   },
   "priceRange": "9.000 - 63.000 VNĐ/kg",
-  "shortDesc": "Mạn kinh tử — dược liệu thu hạt, quả chín, thu hoạch 8 tháng sau trồng.",
+  "shortDesc": "Mạn kinh tử — dược liệu thu hạt, quả chín.",
   "image": "/images/cay/man-kinh-tu.webp",
-  "description": "Mạn kinh tử (Vitex trifolia) là dược liệu thu hạt, quả chín, thường thu hoạch 8 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 5.4 – 6.7; năng suất khoảng 6 – 10 tấn khô/ha/năm.",
+  "description": "Mạn kinh tử (Vitex trifolia) là dược liệu thu hạt, quả chín.",
   "bioCharacteristics": "Quả hình cầu, hơi dẹt hoặc hình trứng, đường kính từ 3- 7 mm. Mặt ngoài quả tươi có màu từ xanh sẫm, nâu đỏ đến đen, bên ngoài thường phủ một lớp phấn hoặc lông mịn màu trắng tro.",
   "usageValue": "Hạt, quả chín của Mạn kinh tử được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Hạt, quả chín"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất phù sa giàu mùn, ẩm vừa"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "8 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "22°C - 34°C"
     }
   ],
   "prices": [

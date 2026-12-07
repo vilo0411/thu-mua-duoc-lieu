@@ -12,27 +12,15 @@
     "gbif": "5304576"
   },
   "priceRange": "13.000 - 76.000 VNĐ/kg",
-  "shortDesc": "Huyết giác — dược liệu thu thân, cành, thu hoạch 8 tháng sau trồng.",
+  "shortDesc": "Huyết giác — dược liệu thu thân, cành.",
   "image": "/images/cay/huyet-giac.webp",
-  "description": "Huyết giác (Dracaena cambodiana) là dược liệu thu thân, cành, thường thu hoạch 8 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 5.3 – 6.6; năng suất khoảng 2 – 6 tấn khô/ha/năm.",
+  "description": "Huyết giác (Dracaena cambodiana) là dược liệu thu thân, cành. Hàng khô nhận biết qua đặc điểm: lõi gỗ hình trụ rỗng ở giữa hoặc đôi khi là những mảnh gỗ có hình dạng và kích thước khác nhau, màu đỏ nâu.",
   "bioCharacteristics": "Thân cây gỗ, cao từ 1.5 - 4 m (thậm chí đến 10 m), phần gốc có thể to khoảng 30 cm. Thể chất cứng chắc.",
   "usageValue": "Thân, cành của Huyết giác được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Thân, cành"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất phù sa giàu mùn, ẩm vừa"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "8 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "22°C - 30°C"
     }
   ],
   "prices": [

@@ -13,27 +13,15 @@
     "gbif": "3066919"
   },
   "priceRange": "8.000 - 53.000 VNĐ/kg",
-  "shortDesc": "Cỏ sữa lá nhỏ — dược liệu thu lá, thu hoạch 13 tháng sau trồng.",
+  "shortDesc": "Cỏ sữa lá nhỏ — dược liệu thu lá.",
   "image": "/images/cay/co-sua-la-nho.webp",
-  "description": "Cỏ sữa lá nhỏ (Euphorbia thymifolia) là dược liệu thu lá, thường thu hoạch 13 tháng sau trồng. Cây hợp đất đồi feralit thoát nước nhanh, pH 6.2 – 7.5; năng suất khoảng 7 – 11 tấn khô/ha/năm.",
+  "description": "Cỏ sữa lá nhỏ (Euphorbia thymifolia) là dược liệu thu lá. Hàng khô nhận biết qua đặc điểm: dạng rễ cọc, rễ có màu nâu, hơi đỏ, to hơn thân mang chùm nhánh.",
   "bioCharacteristics": "Thân màu đỏ tím, lá nhỏ hình bầu dục mọc đối xứng và đặc trưng bởi nhựa mủ trắng như sữa tiết ra khi bị bẻ gãy. Toàn cây thường dài từ 10 cm - 20 cm và có phủ lớp lông mịn",
   "usageValue": "Lá của Cỏ sữa lá nhỏ được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Lá"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất đồi feralit thoát nước nhanh"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "13 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "23°C - 35°C"
     }
   ],
   "prices": [

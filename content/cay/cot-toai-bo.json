@@ -10,27 +10,15 @@
     "powo": "urn:lsid:ipni.org:names:17091170-1"
   },
   "priceRange": "17.000 - 70.000 VNĐ/kg",
-  "shortDesc": "Cốt toái bổ — dược liệu thu củ, rễ, thu hoạch 7 tháng sau trồng.",
+  "shortDesc": "Cốt toái bổ — dược liệu thu củ, rễ.",
   "image": "/images/cay/cot-toai-bo.webp",
-  "description": "Cốt toái bổ (Drynaria fortunei) là dược liệu thu củ, rễ, thường thu hoạch 7 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 6.6 – 7.0; năng suất khoảng 5 – 7 tấn khô/ha/năm.",
+  "description": "Cốt toái bổ (Drynaria fortunei) là dược liệu thu củ, rễ.",
   "bioCharacteristics": "Dạng rễ bò dài, mập, đường kính khoảng 1,5 - 2,5 cm. Bên ngoài củ được bao phủ bởi các lớp vảy mỏng màu nâu hoặc vàng nâu. Khi cạo sạch lớp vảy và bẻ đôi, phần thịt bên trong có màu từ vàng nhạt đến đỏ hồng hoặc nâu sẫm, rất nhiều nhựa, hơi dính. Thân rễ có mùi thơm nhẹ đặc trưng của dược liệu, vị hơi đắng hoặc chát.",
   "usageValue": "Củ, rễ của Cốt toái bổ được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Củ, rễ"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "7 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "23°C - 33°C"
     }
   ],
   "prices": [

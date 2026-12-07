@@ -13,27 +13,15 @@
     "gbif": "5371724"
   },
   "priceRange": "18.000 - 82.000 VNĐ/kg",
-  "shortDesc": "Hoàng đằng — dược liệu thu thân, cành, thu hoạch 12 tháng sau trồng.",
+  "shortDesc": "Hoàng đằng — dược liệu thu thân, cành.",
   "image": "/images/cay/hoang-dang.webp",
-  "description": "Hoàng đằng (Fibraurea tinctoria) là dược liệu thu thân, cành, thường thu hoạch 12 tháng sau trồng. Cây hợp đất đồi feralit thoát nước nhanh, pH 5.8 – 6.2; năng suất khoảng 4 – 10 tấn khô/ha/năm.",
+  "description": "Hoàng đằng (Fibraurea tinctoria) là dược liệu thu thân, cành. Hàng khô nhận biết qua đặc điểm: đoạn thân và rễ hình trụ thẳng hoặc hơi cong, dài 10 - 30 cm, đường kính 0,6 - 3 cm.",
   "bioCharacteristics": "Thân to, cứng, có hình trụ với đường kính từ 5 - 10 cm, dài 10-30 cm. Vỏ ngoài thường có màu nâu, sần sùi và có thể bị nứt nẻ. Khi cắt ngang thân hoặc rễ, bên trong có màu vàng.",
   "usageValue": "Thân, cành của Hoàng đằng được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Thân, cành"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất đồi feralit thoát nước nhanh"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "12 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "22°C - 32°C"
     }
   ],
   "prices": [

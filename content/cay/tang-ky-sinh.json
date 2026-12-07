@@ -12,27 +12,15 @@
     "gbif": "4001208"
   },
   "priceRange": "8.000 - 54.000 VNĐ/kg",
-  "shortDesc": "Tang ký sinh — dược liệu thu toàn cây trên mặt đất, thu hoạch 10 tháng sau trồng.",
+  "shortDesc": "Tang ký sinh — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/tang-ky-sinh.webp",
-  "description": "Tang ký sinh (Taxillus chinensis) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 10 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 5.1 – 6.4; năng suất khoảng 6 – 8 tấn khô/ha/năm.",
+  "description": "Tang ký sinh (Taxillus chinensis) là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: những đoạn thân, cành hình trụ, dài 3 - 4 cm, đường kính 0,3 - 0,7 cm.",
   "bioCharacteristics": "Đoạn thân cành có hình trụ, dài 0,8 - 1 m, đường kính 0,4 - 0,8 cm, lá dài từ 3 - 8 cm, rộng từ 2 - 2,5 cm, nhiều cành. Mặt ngoài thân có màu xanh lục hoặc nâu xám, lớp gỗ bên trong có màu trắng ngà hoặc hơi vàng",
   "usageValue": "Toàn cây trên mặt đất của Tang ký sinh được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "10 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "20°C - 34°C"
     }
   ],
   "prices": [

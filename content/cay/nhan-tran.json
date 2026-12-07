@@ -11,27 +11,15 @@
     "gbif": "3729076"
   },
   "priceRange": "9.000 - 68.000 VNĐ/kg",
-  "shortDesc": "Nhân trần — dược liệu thu hạt, quả chín, thu hoạch 13 tháng sau trồng.",
+  "shortDesc": "Nhân trần — dược liệu thu hạt, quả chín.",
   "image": "/images/cay/nhan-tran.webp",
-  "description": "Nhân trần (Adenosma caeruleum) là dược liệu thu hạt, quả chín, thường thu hoạch 13 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 6.1 – 7.4; năng suất khoảng 3 – 7 tấn khô/ha/năm.",
+  "description": "Nhân trần (Adenosma caeruleum) là dược liệu thu hạt, quả chín. Hàng khô nhận biết qua đặc điểm: thân hình trụ, rỗng ruột, màu nâu đen, có lông nhỏ, mịn.",
   "bioCharacteristics": "Nhân trần tươi cao khoảng 0.5 - 1 mét, đường kính thân 0,3 - 0,8 cm thân thường có màu tím hoặc xanh tím, bao phủ bởi một lớp lông tơ mềm.",
   "usageValue": "Hạt, quả chín của Nhân trần được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Hạt, quả chín"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "13 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "23°C - 31°C"
     }
   ],
   "prices": [

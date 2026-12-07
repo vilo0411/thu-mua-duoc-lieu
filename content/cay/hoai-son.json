@@ -12,27 +12,15 @@
     "gbif": "2754654"
   },
   "priceRange": "16.000 - 78.000 VNĐ/kg",
-  "shortDesc": "Hoài sơn — dược liệu thu củ, rễ, thu hoạch 6 tháng sau trồng.",
+  "shortDesc": "Hoài sơn — dược liệu thu củ, rễ.",
   "image": "/images/cay/hoai-son.webp",
-  "description": "Hoài sơn (Dioscorea persimilis) là dược liệu thu củ, rễ, thường thu hoạch 6 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 5.8 – 6.2; năng suất khoảng 4 – 6 tấn khô/ha/năm.",
+  "description": "Hoài sơn (Dioscorea persimilis) là dược liệu thu củ, rễ.",
   "bioCharacteristics": "Củ thuôn dài hoặc hình trụ, dài từ 0,8-1,2m, đường kính 1-3cm, củ to có thể tới 10cm, vỏ ngoài màu nâu vàng, thịt bên trong màu trắng đục.",
   "usageValue": "Củ, rễ của Hoài sơn được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Củ, rễ"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất phù sa giàu mùn, ẩm vừa"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "6 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "22°C - 32°C"
     }
   ],
   "prices": [

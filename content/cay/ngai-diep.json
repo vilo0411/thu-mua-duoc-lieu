@@ -8,27 +8,15 @@
   ],
   "group": "hoa-la",
   "priceRange": "8.000 - 57.000 VNĐ/kg",
-  "shortDesc": "Ngải diệp — dược liệu thu lá, thu hoạch 14 tháng sau trồng.",
+  "shortDesc": "Ngải diệp — dược liệu thu lá.",
   "image": "/images/cay/ngai-diep.webp",
-  "description": "Ngải diệp () là dược liệu thu lá, thường thu hoạch 14 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 5.0 – 6.3; năng suất khoảng 2 – 8 tấn khô/ha/năm.",
+  "description": "Ngải diệp () là dược liệu thu lá. Hàng khô nhận biết qua đặc điểm: ngọn thân dài không quá 30 cm, có khía dọc, màu vàng nâu hay nâu xám, có lông tơ.",
   "bioCharacteristics": "Ngọn ngải cứu tươi dài 30 - 40 cm, hai mặt lá có màu sắc khác biệt rõ rệt (mặt trên xanh đậm, mặt dưới trắng bạc phủ đầy lông mịn).",
   "usageValue": "Lá của Ngải diệp được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Lá"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất phù sa giàu mùn, ẩm vừa"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "14 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "20°C - 30°C"
     }
   ],
   "prices": [

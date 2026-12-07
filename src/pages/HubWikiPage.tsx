@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Bug, ChevronDown, Coins, Droplets, HelpCircle, Leaf, Package, Sprout } from "lucide-react";
 import { Link } from "react-router-dom";
-import { HERBS_DATA, WIKI_HUBS } from "../lib/data";
+import { HERBS_DATA, WIKI_HUBS, isHubIndexable } from "../lib/data";
 import { Breadcrumb, FaqAccordion, GrowthTimeline, PestList, ProcessSteps, SourceList, StickyToc, TechConditionCards } from "../components/ui";
 import { paths, asset } from "../lib/paths";
 import { lastModified, formatVnDate } from "../lib/data/lastmod";
@@ -194,7 +194,7 @@ export const HubWikiPage: React.FC<{ herbSlug: string }> = ({ herbSlug }) => {
   return (
     // <article>: cẩm nang kỹ thuật của một cây là một tài liệu độc lập.
     <article className="space-y-8 animate-fade-in">
-      <Seo {...hubSeo(hub, herb)} />
+      <Seo {...hubSeo(hub, herb)} noindex={!isHubIndexable(hub.herbSlug)} />
       <Breadcrumb items={[
         { label: "Trang chủ", href: paths.home() },
         { label: "Kiến thức", href: paths.knowledge() },

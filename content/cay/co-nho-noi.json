@@ -13,27 +13,15 @@
     "gbif": "5384950"
   },
   "priceRange": "11.000 - 53.000 VNĐ/kg",
-  "shortDesc": "Cỏ nhọ nồi — dược liệu thu toàn cây trên mặt đất, thu hoạch 12 tháng sau trồng.",
+  "shortDesc": "Cỏ nhọ nồi — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/co-nho-noi.webp",
-  "description": "Cỏ nhọ nồi (Eclipta prostrata) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 12 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 5.8 – 6.2; năng suất khoảng 4 – 10 tấn khô/ha/năm.",
+  "description": "Cỏ nhọ nồi (Eclipta prostrata) là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: thân hình trụ, dài khoảng 30 – 50 cm, đường kính 2 – 5 mm.",
   "bioCharacteristics": "Thân hình trụ, dài khoảng 30 – 50 cm, đường kính 2,5 - 5,5 mm. Mặt ngòai thân màu nâu tím nhạt và mang lông cứng, trắng. Lá hình mũi mác, màu xám đen và nhăn nheo. Hai mặt đều có lông cứng ngắn, màu trắng.",
   "usageValue": "Toàn cây trên mặt đất của Cỏ nhọ nồi được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất phù sa giàu mùn, ẩm vừa"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "12 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "22°C - 32°C"
     }
   ],
   "prices": [

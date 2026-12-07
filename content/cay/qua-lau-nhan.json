@@ -13,27 +13,15 @@
     "gbif": "3624240"
   },
   "priceRange": "10.000 - 51.000 VNĐ/kg",
-  "shortDesc": "Qua lâu nhân — dược liệu thu hạt, quả chín, thu hoạch 10 tháng sau trồng.",
+  "shortDesc": "Qua lâu nhân — dược liệu thu hạt, quả chín.",
   "image": "/images/cay/qua-lau-nhan.webp",
-  "description": "Qua lâu nhân (Trichosanthes kirilowii) là dược liệu thu hạt, quả chín, thường thu hoạch 10 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 5.0 – 6.3; năng suất khoảng 2 – 8 tấn khô/ha/năm.",
+  "description": "Qua lâu nhân (Trichosanthes kirilowii) là dược liệu thu hạt, quả chín. Hàng khô nhận biết qua đặc điểm: hạt qua lâu hình bầu dục dẹt, phẳng, dài 12 – 15 mm, rộng 6 – 10 mm, dày 3,5 mm.",
   "bioCharacteristics": "Là hạt lấy từ quả qua lâu (dưa núi, dưa trời). Hạt tươi có hình bầu dục dẹt, dài khoảng 0,2 - 0,3 cm, rộng 0,7 - 1,2 cm, bề mặt nhẵn bóng, vỏ ngoài màu nâu nhạt hoặc nâu vàng.",
   "usageValue": "Hạt, quả chín của Qua lâu nhân được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Hạt, quả chín"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "10 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "20°C - 30°C"
     }
   ],
   "prices": [

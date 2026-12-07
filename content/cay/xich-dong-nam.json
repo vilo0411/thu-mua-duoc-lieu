@@ -12,27 +12,15 @@
     "gbif": "2925348"
   },
   "priceRange": "10.000 - 53.000 VNĐ/kg",
-  "shortDesc": "Xích đồng nam — dược liệu thu toàn cây trên mặt đất, thu hoạch 9 tháng sau trồng.",
+  "shortDesc": "Xích đồng nam — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/xich-dong-nam.webp",
-  "description": "Xích đồng nam (Clerodendrum japonicum) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 9 tháng sau trồng. Cây hợp đất đồi feralit thoát nước nhanh, pH 6.5 – 7.8; năng suất khoảng 7 – 7 tấn khô/ha/năm.",
+  "description": "Xích đồng nam (Clerodendrum japonicum) là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: rễ hình trụ, thẳng hoặc hơi cong, dài 10 cm đến 30 cm, đường kính 0,5 cm đến 2 cm và có nhiều rễ con.",
   "bioCharacteristics": "Rễ hình trụ, mọc thẳng hoặc hơi cong, phân nhiều rễ con. Chiều dài từ 10 - 30 cm, đường kính khoảng 0,5 - 2 cm. ặt ngoài rễ có màu vàng xám với các vết nhăn dọc, mặt cắt ngang bên trong có màu vàng nhạt.",
   "usageValue": "Toàn cây trên mặt đất của Xích đồng nam được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất đồi feralit thoát nước nhanh"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "9 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "23°C - 35°C"
     }
   ],
   "prices": [

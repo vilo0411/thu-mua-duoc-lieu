@@ -13,27 +13,15 @@
     "gbif": "2757545"
   },
   "priceRange": "19.000 - 91.000 VNĐ/kg",
-  "shortDesc": "Nga truật — dược liệu thu củ, rễ, thu hoạch 8 tháng sau trồng.",
+  "shortDesc": "Nga truật — dược liệu thu củ, rễ.",
   "image": "/images/cay/nga-truat.webp",
-  "description": "Nga truật (Curcuma zedoaria) là dược liệu thu củ, rễ, thường thu hoạch 8 tháng sau trồng. Cây hợp đất đồi feralit thoát nước nhanh, pH 5.0 – 6.3; năng suất khoảng 2 – 6 tấn khô/ha/năm.",
+  "description": "Nga truật (Curcuma zedoaria) là dược liệu thu củ, rễ.",
   "bioCharacteristics": "Thân rễ hình nón hoặc hình trứng. dài 5 - 7 cm, đường kính 3 - 5 cm.  Vỏ củ: Màu vàng nhạt, nâu vàng đến màu nâu xám. Củ càng già, lớp vỏ có thể xuất hiện các vòng màu đen.",
   "usageValue": "Củ, rễ của Nga truật được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Củ, rễ"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất đồi feralit thoát nước nhanh"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "8 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "22°C - 30°C"
     }
   ],
   "prices": [

@@ -18,7 +18,7 @@ export interface SeoProps {
    * `@graph` duy nhất — xem quy ước ở đầu lib/seo/jsonLd.ts.
    */
   graph?: (Record<string, unknown> | undefined | null | false)[];
-  /** Đặt true cho các trang không muốn index (ví dụ trang 404). */
+  /** Đặt true cho trang không muốn index (404, hub chưa đạt chuẩn). Vẫn `follow` để link nội bộ có tác dụng. */
   noindex?: boolean;
 }
 
@@ -55,7 +55,7 @@ export const Seo: React.FC<SeoProps> = ({
       <title>{title}</title>
       <meta name="description" content={description} />
       <link rel="canonical" href={url} />
-      {noindex && <meta name="robots" content="noindex, nofollow" />}
+      {noindex && <meta name="robots" content="noindex, follow" />}
 
       {/* Open Graph */}
       <meta property="og:type" content={type} />

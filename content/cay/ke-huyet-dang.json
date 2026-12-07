@@ -12,27 +12,15 @@
     "gbif": "2977075"
   },
   "priceRange": "12.000 - 60.000 VNĐ/kg",
-  "shortDesc": "Kê huyết đắng — dược liệu thu thân, cành, thu hoạch 6 tháng sau trồng.",
+  "shortDesc": "Kê huyết đắng — dược liệu thu thân, cành.",
   "image": "/images/cay/ke-huyet-dang.webp",
-  "description": "Kê huyết đắng (Spatholobus suberectus) là dược liệu thu thân, cành, thường thu hoạch 6 tháng sau trồng. Cây hợp đất pha cát ven đồi, tầng canh tác dày, pH 5.4 – 6.7; năng suất khoảng 6 – 4 tấn khô/ha/năm.",
+  "description": "Kê huyết đắng (Spatholobus suberectus) là dược liệu thu thân, cành. Hàng khô nhận biết qua đặc điểm: hình trụ to, dài, hoặc phiến thái vát hình bầu dục không đều, dày 0,3 - 0,8 cm.",
   "bioCharacteristics": "Thân dây leo. Thân hình trụ tròn hoặc hơi dẹt, đường kính từ 0,4 – 1 cm.",
   "usageValue": "Thân, cành của Kê huyết đắng được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Thân, cành"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất pha cát ven đồi, tầng canh tác dày"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "6 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "20°C - 34°C"
     }
   ],
   "prices": [

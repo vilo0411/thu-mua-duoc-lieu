@@ -13,27 +13,15 @@
     "gbif": "2952236"
   },
   "priceRange": "8.000 - 53.000 VNĐ/kg",
-  "shortDesc": "Bạch biển đậu — dược liệu thu toàn cây trên mặt đất, thu hoạch 14 tháng sau trồng.",
+  "shortDesc": "Bạch biển đậu — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/bach-bien-dau.webp",
-  "description": "Bạch biển đậu (Lablab purpureus) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 14 tháng sau trồng. Cây hợp đất đồi feralit thoát nước nhanh, pH 5.6 – 6.0; năng suất khoảng 2 – 6 tấn khô/ha/năm.",
+  "description": "Bạch biển đậu (Lablab purpureus) là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: hạt hình bầu dục hoặc hình trứng, dẹt, dài 8 - 13 mm, rộng 6 - 9 mm, dày 4 mm.",
   "bioCharacteristics": "Bạch biển đậu (hạt đậu ván trắng) Hạt có hình trứng tròn hoặc bầu dục, dẹt. Chiều dài khoảng 8 - 15 mm, rộng 6 - 8 mm và dày 2 - 4 mm. Vỏ hạt màu trắng ngà hoặc trắng đục, bề mặt nhẵn bóng.",
   "usageValue": "Toàn cây trên mặt đất của Bạch biển đậu được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất đồi feralit thoát nước nhanh"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "14 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "22°C - 30°C"
     }
   ],
   "prices": [

@@ -12,27 +12,15 @@
     "gbif": "3025442"
   },
   "priceRange": "15.000 - 80.000 VNĐ/kg",
-  "shortDesc": "Sơn tra — dược liệu thu củ, rễ, thu hoạch 12 tháng sau trồng.",
+  "shortDesc": "Sơn tra — dược liệu thu củ, rễ.",
   "image": "/images/cay/son-tra.webp",
-  "description": "Sơn tra (Docynia indica) là dược liệu thu củ, rễ, thường thu hoạch 12 tháng sau trồng. Cây hợp đất pha cát ven đồi, tầng canh tác dày, pH 5.1 – 6.4; năng suất khoảng 6 – 8 tấn khô/ha/năm.",
+  "description": "Sơn tra (Docynia indica) là dược liệu thu củ, rễ. Hàng khô nhận biết qua đặc điểm: quả thịt hình cầu, vỏ quả ngoài màu nâu bóng, nhăn nheo, phần thịt quả màu nâu, cứng chắc, ở giữa có 5 hạch cứng.",
   "bioCharacteristics": "Sơn tra tươi (táo mèo) Quả có hình cầu hoặc hơi dẹt. Đường kính khoảng 3 - 5 cm, vỏ quả nhẵn bóng. Thịt quả dày, chắc. Bên trong có chứa các hạt nhỏ màu nâu đen.",
   "usageValue": "Củ, rễ của Sơn tra được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Củ, rễ"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất pha cát ven đồi, tầng canh tác dày"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "12 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "20°C - 34°C"
     }
   ],
   "prices": [

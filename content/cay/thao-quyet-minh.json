@@ -13,27 +13,15 @@
     "gbif": "2957728"
   },
   "priceRange": "9.000 - 54.000 VNĐ/kg",
-  "shortDesc": "Thảo quyết minh — dược liệu thu toàn cây trên mặt đất, thu hoạch 13 tháng sau trồng.",
+  "shortDesc": "Thảo quyết minh — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/thao-quyet-minh.webp",
-  "description": "Thảo quyết minh (Senna tora) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 13 tháng sau trồng. Cây hợp đất pha cát ven đồi, tầng canh tác dày, pH 6.1 – 7.4; năng suất khoảng 3 – 7 tấn khô/ha/năm.",
+  "description": "Thảo quyết minh (Senna tora) là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: hạt hình trụ, đôi khi hình tháp, hai đầu vát chéo, dài 3 - 6 mm, đường kính 1 - 2,5 mm.",
   "bioCharacteristics": "Hạt có hình trụ xiên hoặc hình tháp, hai đầu vát chéo. Kích thước hạt dài khoảng 3 mm - 7 mm, đường kính 1 mm - 3 mm. Vỏ ngoài nhẵn bóng, màu nâu vàng đến nâu lục.",
   "usageValue": "Toàn cây trên mặt đất của Thảo quyết minh được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất pha cát ven đồi, tầng canh tác dày"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "13 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "23°C - 31°C"
     }
   ],
   "prices": [

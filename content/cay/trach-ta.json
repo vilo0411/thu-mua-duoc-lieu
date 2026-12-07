@@ -13,27 +13,15 @@
     "gbif": "2865100"
   },
   "priceRange": "8.000 - 56.000 VNĐ/kg",
-  "shortDesc": "Trạch tả — dược liệu thu toàn cây trên mặt đất, thu hoạch 9 tháng sau trồng.",
+  "shortDesc": "Trạch tả — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/trach-ta.webp",
-  "description": "Trạch tả (Alisma plantago-aquatica) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 9 tháng sau trồng. Cây hợp đất pha cát ven đồi, tầng canh tác dày, pH 6.6 – 7.0; năng suất khoảng 5 – 7 tấn khô/ha/năm.",
+  "description": "Trạch tả (Alisma plantago-aquatica) là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: thân rễ hình cầu, hình trứng hay hình con quay, dài 2 - 7 cm, đường kính 2 - 6 cm.",
   "bioCharacteristics": "Củ có hình cầu, hình trứng hoặc hình con quay, củ có đường kính khoảng 2,5 - 6,5 cm và chiều dài trung bình từ 3 - 8 cm. Phần thịt bên trong rất nạc, nhiều bột",
   "usageValue": "Toàn cây trên mặt đất của Trạch tả được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất pha cát ven đồi, tầng canh tác dày"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "9 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "23°C - 33°C"
     }
   ],
   "prices": [

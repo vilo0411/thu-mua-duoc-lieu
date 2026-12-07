@@ -11,27 +11,15 @@
     "gbif": "2967806"
   },
   "priceRange": "12.000 - 59.000 VNĐ/kg",
-  "shortDesc": "Kim tiền thảo — dược liệu thu toàn cây trên mặt đất, thu hoạch 15 tháng sau trồng.",
+  "shortDesc": "Kim tiền thảo — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/kim-tien-thao.webp",
-  "description": "Kim tiền thảo (Desmodium styracifolium) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 15 tháng sau trồng. Cây hợp đất pha cát ven đồi, tầng canh tác dày, pH 6.8 – 7.2; năng suất khoảng 7 – 9 tấn khô/ha/năm.",
+  "description": "Kim tiền thảo (Desmodium styracifolium) là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: thân hình trụ, cắt ngắn thành đoạn dài 3 - 5 cm, đường kính khoảng 0,2 - 0,3 cm, phủ đầy lông mềm, ngắn, màu vàng.",
   "bioCharacteristics": "Thân dài khoảng 1m, đường kính khoảng 0,3-0,4cm. Ngọn dẹt, có nhiều khía và phủ lớp lông tơ màu trắng. Mặt trên lá màu xanh lục, mặt dưới phủ lông tơ mềm màu trắng bạc.",
   "usageValue": "Toàn cây trên mặt đất của Kim tiền thảo được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất pha cát ven đồi, tầng canh tác dày"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "15 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "21°C - 35°C"
     }
   ],
   "prices": [

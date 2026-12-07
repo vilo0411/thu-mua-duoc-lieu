@@ -13,27 +13,15 @@
     "gbif": "7317960"
   },
   "priceRange": "9.000 - 57.000 VNĐ/kg",
-  "shortDesc": "Giảo cổ lam — dược liệu thu toàn cây trên mặt đất, thu hoạch 8 tháng sau trồng.",
+  "shortDesc": "Giảo cổ lam — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/giao-co-lam.webp",
-  "description": "Giảo cổ lam (Gynostemma pentaphyllum) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 8 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 5.1 – 6.4; năng suất khoảng 6 – 6 tấn khô/ha/năm.",
+  "description": "Giảo cổ lam (Gynostemma pentaphyllum) là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: phần trên mặt đất có dạng dây leo.",
   "bioCharacteristics": "Cây thảo thân leo, mảnh, màu xanh, có các tua cuốn mọc ở nách lá. Độ dài mỗi phân đốt từ 6 - 10 cm. lá kép, xẻ chân vịt sâu, cây có thể có 3, 5 hoặc 7 lá/cành, nhưng loại 5 lá được sử dụng nhiều hơn do dược tính cao nhất",
   "usageValue": "Toàn cây trên mặt đất của Giảo cổ lam được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "8 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "22°C - 34°C"
     }
   ],
   "prices": [

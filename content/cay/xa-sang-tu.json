@@ -13,27 +13,15 @@
     "gbif": "3034720"
   },
   "priceRange": "11.000 - 73.000 VNĐ/kg",
-  "shortDesc": "Xa sàng tử — dược liệu thu hạt, quả chín, thu hoạch 13 tháng sau trồng.",
+  "shortDesc": "Xa sàng tử — dược liệu thu hạt, quả chín.",
   "image": "/images/cay/xa-sang-tu.webp",
-  "description": "Xa sàng tử (Cnidium monnieri) là dược liệu thu hạt, quả chín, thường thu hoạch 13 tháng sau trồng. Cây hợp đất đồi feralit thoát nước nhanh, pH 6.0 – 7.3; năng suất khoảng 5 – 7 tấn khô/ha/năm.",
+  "description": "Xa sàng tử (Cnidium monnieri) là dược liệu thu hạt, quả chín. Hàng khô nhận biết qua đặc điểm: quả hình trứng hoặc hình bầu dục nhỏ, hai đầu hơi dẹt, dài khoảng 2 - 4 mm, rộng khoảng 1 - 2 mm.",
   "bioCharacteristics": "Quả nhỏ hình trứng hoặc bầu dục, rất bé (chiều dài chỉ khoảng 2 - 4 mm). Vỏ quả thường chia thành nhiều múi hoặc chẻ đôi thành hai phân quả, có các đường vân dọc nổi lên rõ rệt. Quả tươi khi vò nát có mùi thơm hắc rất đặc trưng của tinh dầu. Nếm thử sẽ thấy vị cay, tê và hơi đắng nhẹ.",
   "usageValue": "Hạt, quả chín của Xa sàng tử được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Hạt, quả chín"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất đồi feralit thoát nước nhanh"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "13 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "23°C - 33°C"
     }
   ],
   "prices": [

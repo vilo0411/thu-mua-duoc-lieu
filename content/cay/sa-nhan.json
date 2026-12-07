@@ -13,27 +13,15 @@
     "gbif": "5301710"
   },
   "priceRange": "18.000 - 90.000 VNĐ/kg",
-  "shortDesc": "Sa nhân — dược liệu thu hạt, quả chín, thu hoạch 11 tháng sau trồng.",
+  "shortDesc": "Sa nhân — dược liệu thu hạt, quả chín.",
   "image": "/images/cay/sa-nhan.webp",
-  "description": "Sa nhân (Amomum villosum) là dược liệu thu hạt, quả chín, thường thu hoạch 11 tháng sau trồng. Cây hợp đất pha cát ven đồi, tầng canh tác dày, pH 6.4 – 7.7; năng suất khoảng 3 – 5 tấn khô/ha/năm.",
+  "description": "Sa nhân (Amomum villosum) là dược liệu thu hạt, quả chín. Hàng khô nhận biết qua đặc điểm: hình bầu dục hay hình trứng, dài 1,5 - 2 cm, đường kính 1 - 1,5 cm, màu nâu nhạt hay nâu sẫm, có 3 gờ tù (vách ngăn).",
   "bioCharacteristics": "Quả sa nhân hình bầu dục hoặc hình cầu,  Dài khoảng 1.5 - 2.5 cm, rộng 1.2 - 1.5 cm. Hình cầu hoặc hình trứng. Lớp vỏ ngoài sần sùi có phủ một lớp lông hoặc gai mềm nhỏ.",
   "usageValue": "Hạt, quả chín của Sa nhân được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Hạt, quả chín"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất pha cát ven đồi, tầng canh tác dày"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "11 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "21°C - 31°C"
     }
   ],
   "prices": [

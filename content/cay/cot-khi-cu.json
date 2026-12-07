@@ -13,27 +13,15 @@
     "gbif": "2889173"
   },
   "priceRange": "15.000 - 78.000 VNĐ/kg",
-  "shortDesc": "Cốt khí củ — dược liệu thu củ, thân rễ, thu hoạch 13 tháng sau trồng.",
+  "shortDesc": "Cốt khí củ — dược liệu thu củ, thân rễ.",
   "image": "/images/cay/cot-khi-cu.webp",
-  "description": "Cốt khí củ (Reynoutria japonica) là dược liệu thu củ, thân rễ, thường thu hoạch 13 tháng sau trồng. Cây hợp đất đồi feralit thoát nước nhanh, pH 6.8 – 7.2; năng suất khoảng 7 – 7 tấn khô/ha/năm.",
+  "description": "Cốt khí củ (Reynoutria japonica) là dược liệu thu củ, thân rễ. Hàng khô nhận biết qua đặc điểm: rễ (quen gọi là củ) hình trụ cong queo, vỏ sần sùi, nhăn nheo, màu nâu xám, có các đốt lồi lên chia củ thành từng gióng.",
   "bioCharacteristics": "Thân rễ thô, to, hình trụ công queo. Lớp vỏ mỏng bên ngoài màu nâu đen, khi bẻ hoặc cắt đôi sẽ thấy bên trong màu vàng tươi rất sáng. Chắc nịch, có nhiều bột, lõi thường có vân hướng tâm. Có thể to bằng ngón tay cái hoặc bắp tay tùy thuộc vào độ tuổi của cây",
   "usageValue": "Củ, thân rễ của Cốt khí củ được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Củ, thân rễ"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất đồi feralit thoát nước nhanh"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "13 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "23°C - 35°C"
     }
   ],
   "prices": [

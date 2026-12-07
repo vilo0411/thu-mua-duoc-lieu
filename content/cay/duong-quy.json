@@ -6,27 +6,15 @@
   "otherNames": ["Đương quy Bắc", "Đương quy Nhật", "Tần quy", "Vân quy", "Đương quy Nhật Bản"],
   "group": "hoa-la",
   "priceRange": "7.000 - 70.000 VNĐ/kg",
-  "shortDesc": "Đương quy (Đương quy Bắc & Đương quy Nhật) — dược liệu thu toàn cây trên mặt đất, thu hoạch 6 – 9 tháng sau trồng.",
+  "shortDesc": "Đương quy (Đương quy Bắc & Đương quy Nhật) — dược liệu thu rễ.",
   "image": "/images/cay/duong-quy.webp",
-  "description": "Đương quy (bao gồm giống Đương quy Bắc - Angelica sinensis và Đương quy Nhật - Angelica acutiloba) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 6 – 9 tháng sau trồng. Cây hợp đất pha cát ven đồi hoặc đất thịt nhẹ pha cát tơi xốp, thoát nước tốt, pH 5.3 – 7.4; năng suất khoảng 2 – 10 tấn khô/ha/năm.",
+  "description": "Đương quy (bao gồm giống Đương quy Bắc - Angelica sinensis và Đương quy Nhật - Angelica acutiloba) là dược liệu thu rễ. Hàng khô nhận biết qua đặc điểm: rễ củ to, dài 10 - 20 cm, đường kính 2-4 cm trở lên, có nhiều rễ nhánh dài 14 – 18 cm, đường kính 0,2-0,3 cm trở lên.",
   "bioCharacteristics": "Đương quy Bắc có rễ củ to mọng nước dài 10 - 20 cm, đường kính 3-5 cm. Đương quy Nhật có rễ chính ngắn mập dài 15 - 25 cm, rễ nhánh dài 20-25 cm. Cả hai giống đều có mùi thơm đặc trưng, chứa hàm lượng tinh dầu và hoạt chất bổ huyết cực kỳ dồi dào.",
-  "usageValue": "Toàn cây trên mặt đất của Đương quy (cả giống Bắc và Nhật) được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
+  "usageValue": "Rễ của Đương quy (cả giống Bắc và Nhật) được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
-      "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất pha cát ven đồi hoặc đất thịt nhẹ pha cát tơi xốp, thoát nước tốt"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "6 - 9 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "22°C - 31°C"
+      "value": "Rễ"
     }
   ],
   "prices": [
@@ -133,7 +121,7 @@
   "faq": [
     {
       "question": "Cần chuẩn bị gì trước khi chào bán lô Đương quy?",
-      "answer": "Mức nhận tối thiểu và tiêu chuẩn do từng đầu mối tự đặt, nên hỏi trước khi giao. Nhìn chung, nhà máy chế biến ưu tiên lô Đương quy khô, sạch, đúng phẩm cấp toàn cây trên mặt đất và có sản lượng đều qua các tháng. Thị trường phân biệt Đương quy Bắc và Đương quy Nhật, nên ghi rõ dòng giống khi chào hàng. Bà con nên gửi mẫu kèm thông số lô (khối lượng, độ ẩm, thời điểm thu hoạch) cho vài đầu mối để so báo giá."
+      "answer": "Mức nhận tối thiểu và tiêu chuẩn do từng đầu mối tự đặt, nên hỏi trước khi giao. Nhìn chung, nhà máy chế biến ưu tiên lô Đương quy khô, sạch, đúng phẩm cấp rễ và có sản lượng đều qua các tháng. Thị trường phân biệt Đương quy Bắc và Đương quy Nhật, nên ghi rõ dòng giống khi chào hàng. Bà con nên gửi mẫu kèm thông số lô (khối lượng, độ ẩm, thời điểm thu hoạch) cho vài đầu mối để so báo giá."
     }
   ],
   "identification": {

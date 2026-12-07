@@ -13,27 +13,15 @@
     "gbif": "5302199"
   },
   "priceRange": "17.000 - 76.000 VNĐ/kg",
-  "shortDesc": "Riềng phiến — dược liệu thu củ, rễ, thu hoạch 8 tháng sau trồng.",
+  "shortDesc": "Riềng phiến — dược liệu thu củ, rễ.",
   "image": "/images/cay/rieng-phien.webp",
-  "description": "Riềng phiến (Alpinia officinarum) là dược liệu thu củ, rễ, thường thu hoạch 8 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 5.1 – 6.4; năng suất khoảng 6 – 10 tấn khô/ha/năm.",
+  "description": "Riềng phiến (Alpinia officinarum) là dược liệu thu củ, rễ. Hàng khô nhận biết qua đặc điểm: thân rễ hình trụ, thường cong và phân nhánh nhiều, dài 5 - 9 cm hoặc hơn, đường kính 2 - 4 cm.",
   "bioCharacteristics": "Rễ củ, dài 6- 10 cm, đường kính 3 - 5 cm, củ chia thành nhiều đốt phình to với các kích thước không đều nhau, có nhiều rễ con xung quanh.",
   "usageValue": "Củ, rễ của Riềng phiến được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Củ, rễ"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất phù sa giàu mùn, ẩm vừa"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "8 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "22°C - 34°C"
     }
   ],
   "prices": [

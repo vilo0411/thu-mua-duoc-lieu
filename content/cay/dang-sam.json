@@ -12,27 +12,15 @@
     "gbif": "5412879"
   },
   "priceRange": "15.000 - 81.000 VNĐ/kg",
-  "shortDesc": "Đảng sâm — dược liệu thu củ, rễ, thu hoạch 6 tháng sau trồng.",
+  "shortDesc": "Đảng sâm — dược liệu thu củ, rễ.",
   "image": "/images/cay/dang-sam.webp",
-  "description": "Đảng sâm (Codonopsis javanica) là dược liệu thu củ, rễ, thường thu hoạch 6 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 5.0 – 6.3; năng suất khoảng 2 – 6 tấn khô/ha/năm.",
+  "description": "Đảng sâm (Codonopsis javanica) là dược liệu thu củ, rễ. Hàng khô nhận biết qua đặc điểm: rễ nạc hình trụ, có khi phân nhánh, đường kính 0,3 – 1,5 cm, dài 15-25 cm.",
   "bioCharacteristics": "Củ có hình trụ dài thuôn nhỏ dần về phía đuôi, thường dài từ 15 cm đến 30 cm, đường kính khoảng 1 cm đến 3 cm. Một số củ rừng lâu năm có thể xù xì và ngắn hơn.",
   "usageValue": "Củ, rễ của Đảng sâm được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Củ, rễ"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "6 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "22°C - 30°C"
     }
   ],
   "prices": [

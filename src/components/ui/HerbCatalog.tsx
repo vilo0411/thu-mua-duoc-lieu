@@ -309,8 +309,6 @@ export const HerbCatalog: React.FC = () => {
                           <div className="mt-2 text-sm text-gray-400 font-sans italic">Giá theo thoả thuận</div>
                         )}
 
-                        <span className="text-[13px] text-gray-500 font-sans mt-1.5">Thu hoạch: {h.technique.harvestTime}</span>
-
                         <span className="inline-flex items-center gap-1 text-sm font-sans font-bold text-[#B85037] mt-3">
                           Xem giá &amp; nơi bán
                           <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />

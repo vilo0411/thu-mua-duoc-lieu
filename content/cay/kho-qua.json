@@ -13,27 +13,15 @@
     "gbif": "2874581"
   },
   "priceRange": "9.000 - 61.000 VNĐ/kg",
-  "shortDesc": "Khổ qua — dược liệu thu toàn cây trên mặt đất, thu hoạch 8 tháng sau trồng.",
+  "shortDesc": "Khổ qua — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/kho-qua.webp",
-  "description": "Khổ qua (Momordica charantia) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 8 tháng sau trồng. Cây hợp đất đồi feralit thoát nước nhanh, pH 5.1 – 6.4; năng suất khoảng 6 – 10 tấn khô/ha/năm.",
+  "description": "Khổ qua (Momordica charantia) là dược liệu thu toàn cây trên mặt đất.",
   "bioCharacteristics": "Quả thuôn dài, kích thước dao động từ 15 - 20 cm, đường kính từ 4-6cm. Vỏ có nhiều nếp nhăn, sần sùi với các u gai. Lớp thịt quả bao quanh một khoang rỗng chứa hạt dẹt, xốp và có màu trắng hoặc vàng nhạt khi còn tươi.",
   "usageValue": "Toàn cây trên mặt đất của Khổ qua được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất đồi feralit thoát nước nhanh"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "8 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "22°C - 34°C"
     }
   ],
   "prices": [

@@ -13,27 +13,15 @@
     "gbif": "5414399"
   },
   "priceRange": "9.000 - 50.000 VNĐ/kg",
-  "shortDesc": "Mã tiền chế — dược liệu thu toàn cây trên mặt đất, thu hoạch 13 tháng sau trồng.",
+  "shortDesc": "Mã tiền chế — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/ma-tien-che.webp",
-  "description": "Mã tiền chế (Strychnos nux-vomica) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 13 tháng sau trồng. Cây hợp đất pha cát ven đồi, tầng canh tác dày, pH 6.4 – 7.7; năng suất khoảng 3 – 9 tấn khô/ha/năm.",
+  "description": "Mã tiền chế (Strychnos nux-vomica) là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: hạt hình đĩa dẹt, hơi dày lên ở mép.",
   "bioCharacteristics": "Hạt dẹt, hình nút hoặc đĩa dẹt. Đường kính khoảng 1,2 - 3 cm, dày 0,4 - 0,7 cm. Phủ một lớp lông tơ bóng mượt màu xám nhạt đến xám vàng, tỏa ra từ tâm hạt. Nội nhũ màu vàng nhạt, sừng và dày, bên trong có khoảng trống và phôi hình trái tim. Rất cứng, khó vỡ.",
   "usageValue": "Toàn cây trên mặt đất của Mã tiền chế được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất pha cát ven đồi, tầng canh tác dày"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "13 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "21°C - 31°C"
     }
   ],
   "prices": [

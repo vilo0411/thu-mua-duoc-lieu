@@ -11,27 +11,15 @@
     "gbif": "2873797"
   },
   "priceRange": "7.000 - 56.000 VNĐ/kg",
-  "shortDesc": "Thạch xương bồ — dược liệu thu toàn cây trên mặt đất, thu hoạch 6 tháng sau trồng.",
+  "shortDesc": "Thạch xương bồ — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/thach-xuong-bo.webp",
-  "description": "Thạch xương bồ (Acorus tatarinowii) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 6 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 5.3 – 6.6; năng suất khoảng 2 – 10 tấn khô/ha/năm.",
+  "description": "Thạch xương bồ (Acorus tatarinowii) là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: thân rễ hình trụ dẹt, thường khúc khuỷu và phân nhánh, đường kính 0,3-1cm, có nhiều đốt ngắn.",
   "bioCharacteristics": "Thân rễ to khoảng 5 - 8mm, mọc bò ngang, phần nhánh bò ngang dài từ 5 - 30 cm, phân nhiều nhánh và nhiều đốt.",
   "usageValue": "Toàn cây trên mặt đất của Thạch xương bồ được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "6 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "22°C - 30°C"
     }
   ],
   "prices": [

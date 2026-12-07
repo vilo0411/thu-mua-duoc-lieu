@@ -13,27 +13,15 @@
     "gbif": "3152634"
   },
   "priceRange": "11.000 - 67.000 VNĐ/kg",
-  "shortDesc": "Cối xay — dược liệu thu toàn cây trên mặt đất, thu hoạch 14 tháng sau trồng.",
+  "shortDesc": "Cối xay — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/coi-xay.webp",
-  "description": "Cối xay (Abutilon indicum) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 14 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 5.4 – 6.7; năng suất khoảng 6 – 6 tấn khô/ha/năm.",
+  "description": "Cối xay (Abutilon indicum) là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: đoạn thân, cành, lá, hoa, quả.",
   "bioCharacteristics": "Thân dài khoảng 1-1,5 m, toàn thân và lá phủ lớp lông mềm. Lá hình tim, mép răng cưa. Hoa màu vàng mọc đơn độc ở kẽ lá. Quả có hình dáng giống chiếc cối xay thu nhỏ",
   "usageValue": "Toàn cây trên mặt đất của Cối xay được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất phù sa giàu mùn, ẩm vừa"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "14 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "22°C - 34°C"
     }
   ],
   "prices": [

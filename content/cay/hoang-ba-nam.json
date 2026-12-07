@@ -8,27 +8,15 @@
   ],
   "group": "vo",
   "priceRange": "14.000 - 71.000 VNĐ/kg",
-  "shortDesc": "Hoàng bá nam — dược liệu thu vỏ, thu hoạch 15 tháng sau trồng.",
+  "shortDesc": "Hoàng bá nam — dược liệu thu vỏ.",
   "image": "/images/cay/hoang-ba-nam.webp",
-  "description": "Hoàng bá nam () là dược liệu thu vỏ, thường thu hoạch 15 tháng sau trồng. Cây hợp đất pha cát ven đồi, tầng canh tác dày, pH 6.2 – 7.5; năng suất khoảng 7 – 11 tấn khô/ha/năm.",
+  "description": "Hoàng bá nam () là dược liệu thu vỏ. Hàng khô nhận biết qua đặc điểm: vỏ cuộn lại thành hình ống hay hình cung, dày 0,6 - 1,3 cm, dài ngắn không nhất định.",
   "bioCharacteristics": "Vỏ thân bóc ra cuộn lại thành hình ống hay hình cung, dày 0,8 - 1,5 cm, dài ngắn không nhất định. Mặt ngoài nhăn nheo màu vàng nâu nhạt, mặt trong nhẵn màu vàng xám hoặc vàng lục. Vị vỏ rất đắng, không mùi, màu vàng nhạt hoặc vàng chanh.",
   "usageValue": "Vỏ của Hoàng bá nam được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Vỏ"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất pha cát ven đồi, tầng canh tác dày"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "15 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "23°C - 35°C"
     }
   ],
   "prices": [

@@ -12,27 +12,15 @@
     "gbif": "3125557"
   },
   "priceRange": "9.000 - 53.000 VNĐ/kg",
-  "shortDesc": "Cỏ ngọt — dược liệu thu toàn cây trên mặt đất, thu hoạch 6 tháng sau trồng.",
+  "shortDesc": "Cỏ ngọt — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/co-ngot.webp",
-  "description": "Cỏ ngọt (Stevia rebaudiana) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 6 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 5.5 – 6.8; năng suất khoảng 4 – 8 tấn khô/ha/năm.",
+  "description": "Cỏ ngọt (Stevia rebaudiana) là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: lá hình trái xoan hẹp hay hình trứng ngược, màu xanh lục vàng, dài từ 2,5 - 6,0 cm.",
   "bioCharacteristics": "Lá cây đều được bao phủ bởi một lớp lông tơ mịn. Lá hình mũi mác hoặc hình trứng, viền lá thường có răng cưa ở nửa phần ngọn. Vị rất ngọt",
   "usageValue": "Toàn cây trên mặt đất của Cỏ ngọt được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "6 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "20°C - 32°C"
     }
   ],
   "prices": [

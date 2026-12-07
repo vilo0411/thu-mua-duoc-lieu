@@ -13,27 +13,15 @@
     "gbif": "3140510"
   },
   "priceRange": "11.000 - 73.000 VNĐ/kg",
-  "shortDesc": "Bồ công anh — dược liệu thu toàn cây trên mặt đất, thu hoạch 14 tháng sau trồng.",
+  "shortDesc": "Bồ công anh — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/bo-cong-anh.webp",
-  "description": "Bồ công anh (Lactuca indica) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 14 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 5.1 – 6.4; năng suất khoảng 6 – 6 tấn khô/ha/năm.",
+  "description": "Bồ công anh (Lactuca indica) là dược liệu thu toàn cây trên mặt đất.",
   "bioCharacteristics": "Thân nhỏ, mọc thẳng, nhẵn, ít phân cành và đôi khi có đốm màu tía, chiều cao từ 0,5m đến 1m (có thể cao đến 3m). Lá không có cuống, phiến lá dài (thường dài 15 - 30cm, rộng 3 - 6cm). Mặt trên lá màu xanh lục, mặt dưới màu xanh xám.",
   "usageValue": "Toàn cây trên mặt đất của Bồ công anh được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất phù sa giàu mùn, ẩm vừa"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "14 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "22°C - 34°C"
     }
   ],
   "prices": [

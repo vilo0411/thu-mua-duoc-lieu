@@ -13,27 +13,15 @@
     "gbif": "2927075"
   },
   "priceRange": "11.000 - 74.000 VNĐ/kg",
-  "shortDesc": "Kinh giới — dược liệu thu toàn cây trên mặt đất, thu hoạch 9 tháng sau trồng.",
+  "shortDesc": "Kinh giới — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/kinh-gioi.webp",
-  "description": "Kinh giới (Elsholtzia ciliata) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 9 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 6.4 – 7.7; năng suất khoảng 3 – 9 tấn khô/ha/năm.",
+  "description": "Kinh giới (Elsholtzia ciliata) là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: đoạn thân hoặc cành dài 30 – 40 cm, thân vuông, có lông mịn.",
   "bioCharacteristics": "Thân hình vuông đặc trưng, cao từ 30 - 60cm, có lông mịn, lá dài 4-10cm.",
   "usageValue": "Toàn cây trên mặt đất của Kinh giới được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "9 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "21°C - 31°C"
     }
   ],
   "prices": [

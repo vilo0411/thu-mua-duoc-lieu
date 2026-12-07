@@ -13,27 +13,15 @@
     "gbif": "3709190"
   },
   "priceRange": "12.000 - 70.000 VNĐ/kg",
-  "shortDesc": "Mật nhân — dược liệu thu hạt, quả chín, thu hoạch 10 tháng sau trồng.",
+  "shortDesc": "Mật nhân — dược liệu thu hạt, quả chín.",
   "image": "/images/cay/mat-nhan.webp",
-  "description": "Mật nhân (Eurycoma longifolia) là dược liệu thu hạt, quả chín, thường thu hoạch 10 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 5.8 – 6.2; năng suất khoảng 4 – 8 tấn khô/ha/năm.",
+  "description": "Mật nhân (Eurycoma longifolia) là dược liệu thu hạt, quả chín. Hàng khô nhận biết qua đặc điểm: rễ hình trụ tròn, đường kính từ 2,0 cm đến 8,5 cm, hơi cong, bị chặt thành từng đoạn 40 cm đến 50 cm.",
   "bioCharacteristics": "Rễ mật nhân tươi rất to, đường kính từ 3 - 9 cm, cắm sâu vào lòng đất, vỏ rễ màu vàng nhạt, lõi màu trắng hoặc vàng ngà",
   "usageValue": "Hạt, quả chín của Mật nhân được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Hạt, quả chín"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "10 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "20°C - 32°C"
     }
   ],
   "prices": [

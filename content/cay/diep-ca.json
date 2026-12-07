@@ -13,27 +13,15 @@
     "gbif": "5384931"
   },
   "priceRange": "11.000 - 67.000 VNĐ/kg",
-  "shortDesc": "Diếp cá — dược liệu thu toàn cây trên mặt đất, thu hoạch 13 tháng sau trồng.",
+  "shortDesc": "Diếp cá — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/diep-ca.webp",
-  "description": "Diếp cá (Houttuynia cordata) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 13 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 6.3 – 7.6; năng suất khoảng 5 – 7 tấn khô/ha/năm.",
+  "description": "Diếp cá (Houttuynia cordata) là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: thân hình trụ tròn hay dẹt, cong, dài 20 – 35 cm, đường kính 2 – 3 mm.",
   "bioCharacteristics": "Thân cao 20 - 40 cm,đường kính 3-4mm, thân nhẵn, hình trái tim, đầu nhọn. Mặt trên lá màu lục sẫm, mặt dưới có màu tím. Cụm hoa nhỏ màu vàng nhạt, mọc ở ngọn, tất cả các bộ phận đều chứa tinh dầu.",
   "usageValue": "Toàn cây trên mặt đất của Diếp cá được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "13 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "23°C - 33°C"
     }
   ],
   "prices": [

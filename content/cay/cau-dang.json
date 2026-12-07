@@ -13,27 +13,15 @@
     "gbif": "5338182"
   },
   "priceRange": "11.000 - 56.000 VNĐ/kg",
-  "shortDesc": "Câu đằng — dược liệu thu thân, cành, thu hoạch 11 tháng sau trồng.",
+  "shortDesc": "Câu đằng — dược liệu thu thân, cành.",
   "image": "/images/cay/cau-dang.webp",
-  "description": "Câu đằng (Uncaria rhynchophylla) là dược liệu thu thân, cành, thường thu hoạch 11 tháng sau trồng. Cây hợp đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt, pH 6.8 – 7.2; năng suất khoảng 7 – 5 tấn khô/ha/năm.",
+  "description": "Câu đằng (Uncaria rhynchophylla) là dược liệu thu thân, cành. Hàng khô nhận biết qua đặc điểm: thân vuông, màu nâu thẫm, được cắt đoạn 2 - 3 cm, đường kính 2 - 5 mm.",
   "bioCharacteristics": "Đốt thân hoặc nách lá thường mọc ra các móc câu cong vút (từ 1 đến 2 cái). Đây là bộ phận chứa nhiều dược tính nhất của cây.",
   "usageValue": "Thân, cành của Câu đằng được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Thân, cành"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất thịt nhẹ pha cát, tơi xốp, thoát nước tốt"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "11 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "21°C - 35°C"
     }
   ],
   "prices": [

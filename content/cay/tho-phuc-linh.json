@@ -13,27 +13,15 @@
     "gbif": "5295506"
   },
   "priceRange": "10.000 - 56.000 VNĐ/kg",
-  "shortDesc": "Thổ phục linh — dược liệu thu toàn cây trên mặt đất, thu hoạch 14 tháng sau trồng.",
+  "shortDesc": "Thổ phục linh — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/tho-phuc-linh.webp",
-  "description": "Thổ phục linh (Smilax glabra) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 14 tháng sau trồng. Cây hợp đất pha cát ven đồi, tầng canh tác dày, pH 5.2 – 6.5; năng suất khoảng 4 – 8 tấn khô/ha/năm.",
+  "description": "Thổ phục linh (Smilax glabra) là dược liệu thu toàn cây trên mặt đất. Hàng khô nhận biết qua đặc điểm: các đoạn có hình trụ hơi dẹt hoặc khối dài ngắn không đều, mang các mấu chồi, dài 5 - 22 cm, đường kính 2 - 7 cm.",
   "bioCharacteristics": "Thân rễ hình trụ hoặc khối dài/ngắn không đều, thường dài từ 6 - 25 cm, đường kính từ 2,5 - 8 cm, hơi dẹt, có nhiều u cục, sẹo thân lồi lên và các mấu chồi. Vỏ ngoài có thể còn sót lại các rễ con hoặc rễ sợi cứng.",
   "usageValue": "Toàn cây trên mặt đất của Thổ phục linh được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất pha cát ven đồi, tầng canh tác dày"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "14 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "20°C - 32°C"
     }
   ],
   "prices": [

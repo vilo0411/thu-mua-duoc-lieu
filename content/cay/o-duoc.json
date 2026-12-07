@@ -13,27 +13,15 @@
     "gbif": "7304587"
   },
   "priceRange": "9.000 - 66.000 VNĐ/kg",
-  "shortDesc": "Ô dược — dược liệu thu toàn cây trên mặt đất, thu hoạch 13 tháng sau trồng.",
+  "shortDesc": "Ô dược — dược liệu thu toàn cây trên mặt đất.",
   "image": "/images/cay/o-duoc.webp",
-  "description": "Ô dược (Lindera aggregata) là dược liệu thu toàn cây trên mặt đất, thường thu hoạch 13 tháng sau trồng. Cây hợp đất phù sa giàu mùn, ẩm vừa, pH 6.1 – 7.4; năng suất khoảng 3 – 5 tấn khô/ha/năm.",
+  "description": "Ô dược (Lindera aggregata) là dược liệu thu toàn cây trên mặt đất.",
   "bioCharacteristics": "Rễ thường có hình thoi hoặc hơi cong, nhọn ở hai đầu, kích thước lớn nhỏ không đều, có thể dài 8 - 18 cm, đường kính 1,5 - 3,5 cm. Vỏ ngoài có màu nâu vàng nhạt, bên trong có màu trắng ngà.",
   "usageValue": "Toàn cây trên mặt đất của Ô dược được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Toàn cây trên mặt đất"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất phù sa giàu mùn, ẩm vừa"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "13 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "21°C - 31°C"
     }
   ],
   "prices": [

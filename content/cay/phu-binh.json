@@ -8,27 +8,15 @@
   ],
   "group": "hoa-la",
   "priceRange": "7.000 - 41.000 VNĐ/kg",
-  "shortDesc": "Phù bình — dược liệu thu vỏ, thu hoạch 11 tháng sau trồng.",
+  "shortDesc": "Phù bình — dược liệu thu vỏ.",
   "image": "/images/cay/phu-binh.webp",
-  "description": "Phù bình () là dược liệu thu vỏ, thường thu hoạch 11 tháng sau trồng. Cây hợp đất pha cát ven đồi, tầng canh tác dày, pH 6.0 – 7.3; năng suất khoảng 5 – 9 tấn khô/ha/năm.",
+  "description": "Phù bình () là dược liệu thu vỏ. Hàng khô nhận biết qua đặc điểm: toàn cây đã bỏ rễ, lá mọc quanh gốc thành hình hoa thị, nhăn nheo, thường mọc thành cụm.",
   "bioCharacteristics": "Toàn cây đã bỏ rễ, lá mọc chụm lại ở gốc thành hình hoa thị (giống bông hoa đang nở). Phiến lá hình trứng ngược, rộng từ 4 cm - 10 cm, đầu lá tù hoặc hơi tròn. Mặt trên lá nhẵn, màu lục sẫm; mặt dưới nhạt hơn. Toàn thân lá được bao phủ bởi một lớp lông mịn màu trắng, không thấm nước.",
   "usageValue": "Vỏ của Phù bình được thu mua làm nguyên liệu bào chế cao, trà và thuốc y học cổ truyền; hàng đạt chuẩn khô sạch cho giá tốt nhất.",
   "stats": [
     {
       "label": "Bộ phận thu hoạch",
       "value": "Vỏ"
-    },
-    {
-      "label": "Đất trồng thích hợp",
-      "value": "Đất pha cát ven đồi, tầng canh tác dày"
-    },
-    {
-      "label": "Thời gian thu hoạch",
-      "value": "11 tháng sau trồng"
-    },
-    {
-      "label": "Nhiệt độ lý tưởng",
-      "value": "21°C - 33°C"
     }
   ],
   "prices": [
